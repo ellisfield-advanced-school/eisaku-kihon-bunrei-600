@@ -1087,7 +1087,7 @@ function loadQuestion() {
    const progressLabel = (sessionMode === "random" || sessionMode === "review")
         ? `${sessionMode === "random" ? "🎲" : "🔁"} ${currentIndex + 1}/${currentQuestions.length}　`
         : (sessionMode === "search" ? `🔍 ${currentIndex + 1}/${currentQuestions.length}　` : ((sessionMode === "newall" || sessionMode === "newdate") ? `NEW ${currentIndex + 1}/${currentQuestions.length}　` : ""));
-    document.getElementById("quiz-meta-pos").innerText = `${progressLabel}${posLabel(q)}`;
+    document.getElementById("quiz-meta-pos").innerText = `${progressLabel}${posLabelUnit(q)}`;
     document.getElementById("quiz-meta-new").classList.toggle("hidden", !isNewQuestion(q));
 
    // 4choice のときの表示を「選択問題」に変更
@@ -1387,7 +1387,7 @@ let cleanCorrect = normalizeText(q.answer);
    }
 
     // 問題画面と同じ「p.○ No.○」を、解説画面にも表示する
-    document.getElementById("res-pos").innerText = posLabel(q);
+    document.getElementById("res-pos").innerText = posLabelUnit(q);
 
     // 新規（NEW）の問題なら、バッジを表示する
     document.getElementById("res-new").classList.toggle("hidden", !isNewQuestion(q));
@@ -1839,6 +1839,12 @@ function posLabel(q) {
   if (q.page === null) return `補充 No.${no}`;
   const page = (q.page !== undefined) ? q.page : "?";
   return `p.${page} No.${no}`;
+}
+
+// 単元名つきの位置表示: 「仮定法 p.67 No.6-8」のように、ページ番号の前に単元名（カテゴリ）を付ける
+function posLabelUnit(q) {
+  const unit = (q && q.category) ? String(q.category).trim() : "";
+  return unit ? `${unit} ${posLabel(q)}` : posLabel(q);
 }
 
 function esc(str) {
@@ -2567,7 +2573,7 @@ function renderSearchResults() {
             head.appendChild(sp);
         };
 
-        addSpan("sr-pos", posLabel(q));
+        addSpan("sr-pos", posLabelUnit(q));
         addSpan("sr-tag", questionTypeLabel(q));
         if (q.difficulty) addSpan("sr-diff", q.difficulty, SR_DIFF_COLOR[q.difficulty] || "#95a5a6");
         if (isNewQuestion(q)) addSpan("sr-new", "NEW");
