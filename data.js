@@ -9549,6 +9549,14 @@ const quizDataset = [
     difficulty: "標準", school: "鹿児島大" },
 
   { page: 49, no: "2-6", category: "比較（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Things are ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) they seem.<br><small>事態は見かけほど悪くはありません。</small>",
+    words: ["so", "as", "bad", "not"],
+    answer: "not so bad as", audioText: "Things are not so bad as they seem.",
+    translation: "事態は見かけほど悪くはありません。",
+    explanation: "「～ほど…ではない」は ＜not so ＋ 原級 ＋ as ～＞ で表します。ここでは、「見かけほど悪くない」なので、not so bad as they seem（見かけほど悪くはない）となります。Things are not so bad as they seem. の順に並べます。",
+    difficulty: "標準", school: "駒澤大", added: "2026-11-29"  },
+
+  { page: 49, no: "2-7", category: "比較（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) .<br><small>彼は昔ほどなまけ者ではありません。<span class='fuyou-note'>〔1語不要〕</span></small>",
     words: ["as", "be", "he", "he", "is", "lazy", "not", "so", "to", "used", "would"],
     answer: "He is not so lazy as he used to be", audioText: "He is not so lazy as he used to be.",
@@ -15240,7 +15248,15 @@ const quizDataset = [
       explanation: "＜But for ～＞（もし〜がなければ）の形で、空所には But が入ります。主節の would have been unable は、過去の事実に反する仮定を表す仮定法過去完了（would have ＋ 過去分詞）です。Without は後ろに for を続けた形にならず、Unless は後ろに節が続く接続詞で、for your help とはつながりません。Had は Had it not been for ～ の形なら使えますが、Had for ～ とは言えません。",
       difficulty: "標準", school: "熊本保健科学大"   },
 
-  {  page: 67, no: "3-e", category: "仮定法", type: "sort",
+  { page: 67, no: "3-e", category: "仮定法", type: "4choice",
+    question: "I would have been in real trouble if it hadn't been for your support.<br>➔ ( &nbsp; &nbsp; &nbsp; ) your support, I would have been in real trouble.<br><small>同意文完成</small>",
+    choices: ["Because of", "With", "Instead of", "But for"],
+    answer: "But for", audioText: "But for your support, I would have been in real trouble.",
+    translation: "あなたの支えがなかったら、私は本当に困ったことになっていただろう。",
+    explanation: "＜But for ～＞ は「～がなかったならば」という意味の表現で、If it had not been for ～ と言い換えられます。ここでは、過去の事実に反する仮定を表す仮定法過去完了の文で、主節は ＜would ＋ have ＋ 過去分詞＞ の形になっています。Because of は「～のために」、With は「～があれば」、Instead of は「～の代わりに」という意味で、いずれも「～がなかったら」という意味になりません。",
+    difficulty: "標準", school: "駒澤大", added: "2026-11-29"  },
+
+  {  page: 67, no: "3-f", category: "仮定法", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) the ground.<br><small>重力がなければ、私たちは地面の上を歩くことができないだろう。</small>",
       words: ["for", "gravity", "but", "not", "we", "could", "walk", "on"],
       answer: "but for gravity we could not walk on", audioText: "But for gravity, we could not walk on the ground.",
@@ -15248,7 +15264,7 @@ const quizDataset = [
       explanation: "「もし〜がなければ」を表す慣用表現 ＜But for ～＞ を文頭に置き、But for gravity（重力がなければ）とします。カンマのあとに主節 we could not walk on the ground（仮定法過去）をつなげて、But for gravity, we could not walk on the ground. となります。not は助動詞 could の直後に置きます。",
       difficulty: "標準", school: "同志社大"   },
 
-  { page: 67, no: "3-f", category: "仮定法", type: "sort",
+  { page: 67, no: "3-g", category: "仮定法", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>With ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) the problem.<br><small>君はもう少しの辛抱でその問題が解けたのに。<span class='fuyou-note'>〔1語不要〕</span></small>",
     words: ["a", "been", "could", "have", "little", "more", "patience", "solved", "you"],
     answer: "a little more patience, you could have solved", audioText: "With a little more patience, you could have solved the problem.",
@@ -15256,7 +15272,7 @@ const quizDataset = [
     explanation: "If のない仮定法で、With A は「もし A があれば」という意味です。With a little more patience（もう少しの辛抱があれば）の後ろに、仮定法過去完了の主節 you could have solved（解けただろうに）が続きます。could have ＋ 過去分詞の形なので、been は不要語です。したがって、a little more patience, you could have solved の語順になります。",
     difficulty: "応用", school: "金城学院大", added: "2026-11-03", round: 2  },
 
-  { page: 67, no: "3-g", category: "仮定法", type: "sort",
+  { page: 67, no: "3-h", category: "仮定法", type: "sort",
     question: "<small class='instruction-note'>次の語句を並び替えなさい。</small><br>Science would make ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) ideas.",
     words: ["much less progress", "the computer networks", "to exchange", "used by many scientists", "without"],
     answer: "much less progress without the computer networks used by many scientists to exchange", audioText: "Science would make much less progress without the computer networks used by many scientists to exchange ideas.",
@@ -15472,7 +15488,15 @@ const quizDataset = [
       explanation: "主節が would have been（〜だっただろうに）なので、過去の事実と反対の仮定（仮定法過去完了）です。if節は＜had＋過去分詞＞で、had left（出ていたら）が正解です。have left は had がない形です。should leave は未来についての万一の仮定を表すので、過去の仮定には合いません。was left は受け身で「残された」という意味になり、leave は現在形で、いずれも不適切です。",
       difficulty: "基礎", school: "亜細亜大"   },
 
-  {  page: 67, no: "6-6", category: "仮定法", type: "4choice",
+  { page: 67, no: "6-6", category: "仮定法", type: "4choice",
+    question: "If you ( &nbsp; &nbsp; &nbsp; ) in my place, what would you have done?",
+    choices: ["are", "will be", "have been", "had been"],
+    answer: "had been", audioText: "If you had been in my place, what would you have done?",
+    translation: "もしあなたが私の立場だったら、どうしていたでしょうか。",
+    explanation: "主節が ＜would ＋ have ＋ 過去分詞＞（would have done）の形なので、過去の事実に反する仮定を表す仮定法過去完了の文です。if 節の動詞は ＜had ＋ 過去分詞＞ になるので、had been が入ります。are と will be は現在・未来の内容を表す形で、have been は現在完了の形なので、仮定法過去完了の if 節にはなりません。",
+    difficulty: "標準", school: "駒澤大", added: "2026-11-29"  },
+
+  {  page: 67, no: "6-7", category: "仮定法", type: "4choice",
       question: "If you had not given me a ride, I ( &nbsp; &nbsp; &nbsp; ) the first train.",
       choices: ["miss", "missed", "would miss", "would have missed"],
       answer: "would have missed", audioText: "If you had not given me a ride, I would have missed the first train.",
@@ -15480,7 +15504,7 @@ const quizDataset = [
       explanation: "if節が had not given（＜had＋過去分詞＞）なので、過去の事実と反対の仮定（仮定法過去完了）です。この場合の主節は＜would＋have＋過去分詞＞になるので、would have missed（乗り遅れただろう）が正解です。miss と missed は仮定法の主節の形ではなく、would miss は現在や未来についての推量になるため、過去の仮定に合いません。",
       difficulty: "基礎", school: "立教大"   },
 
-  {  page: 67, no: "6-7", category: "仮定法", type: "4choice",
+  {  page: 67, no: "6-8", category: "仮定法", type: "4choice",
       question: "If we hadn't had your help, we ( &nbsp; &nbsp; &nbsp; ) in last month's project.",
       choices: ["failed", "were failing", "would fail", "would have failed"],
       answer: "would have failed", audioText: "If we hadn't had your help, we would have failed in last month's project.",
@@ -15488,7 +15512,7 @@ const quizDataset = [
       explanation: "if節が hadn't had（＜had＋過去分詞＞）で、last month's（先月の）という過去のことなので、仮定法過去完了です。主節は＜would＋have＋過去分詞＞にするので、would have failed（失敗していただろう）が正解です。failed は単なる過去形、were failing は過去進行形で、仮定の帰結を表す形ではありません。would fail は現在や未来についての推量なので、過去の仮定に合いません。",
       difficulty: "基礎", school: "東海大"   },
 
-  { page: 67, no: "6-8", category: "仮定法", type: "4choice",
+  { page: 67, no: "6-9", category: "仮定法", type: "4choice",
     question: "If I had known that the bus was going to be late, I ( &nbsp; &nbsp; &nbsp; ) home later.",
     choices: ["had left", "would have left", "should be leaving", "am going to leave"],
     answer: "would have left", audioText: "If I had known that the bus was going to be late, I would have left home later.",
@@ -15496,7 +15520,7 @@ const quizDataset = [
     explanation: "If I had known（過去完了）は、過去の事実に反する仮定を表す仮定法過去完了なので、主節は ＜would ＋ have ＋ 過去分詞＞ の形にします。would have left が入ります。had left は条件節の形で、主節には使えません。should be leaving と am going to leave は、仮定法過去完了の主節の形ではありません。",
     difficulty: "標準", school: "岩手医科大", added: "2026-11-16"  },
 
-  { page: 67, no: "6-9", category: "仮定法", type: "4choice",
+  { page: 67, no: "6-10", category: "仮定法", type: "4choice",
     question: "Takashi was badly injured in the car accident. If only he had left home five minutes later, he ( &nbsp; &nbsp; &nbsp; ) involved in it.",
     choices: ["would be", "would not be", "would have been", "would not have been"],
     answer: "would not have been", audioText: "Takashi was badly injured in the car accident. If only he had left home five minutes later, he would not have been involved in it.",
@@ -15504,7 +15528,7 @@ const quizDataset = [
     explanation: "＜If only ～＞ は「～でさえあればなあ」という仮定法で、ここでは過去の事実に反する内容を、If only he had left home ～（had ＋ 過去分詞）で表しています。主節は ＜would ＋ have ＋ 過去分詞＞ の形にします。「事故に巻き込まれた」という実際の事実と反対の内容になるので、否定の would not have been が入ります。would be と would not be は現在の内容を表し、would have been は文意が逆になります。",
     difficulty: "標準", school: "関東学院大", added: "2026-11-15", round: 2  },
 
-  { page: 67, no: "6-10", category: "仮定法", type: "sort",
+  { page: 67, no: "6-11", category: "仮定法", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>If he ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), he probably ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) office.<br><small>彼は辞職していなければ、解任されていただろう。</small>",
     words: ["would", "not", "from", "had", "resigned", "have", "removed", "been"],
     answer: "had not resigned would have been removed from", audioText: "If he had not resigned, he probably would have been removed from office.",
