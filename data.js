@@ -1684,6 +1684,14 @@ const quizDataset = [
     difficulty: "標準", school: "津田塾大"  },
 
   { page: 13, no: "5-4", category: "完了形（2）", type: "4choice",
+    question: "My niece ( &nbsp; &nbsp; &nbsp; ) English since she was seven years old.",
+    choices: ["learns", "learned", "has been learning", "will be learning"],
+    answer: "has been learning", audioText: "My niece has been learning English since she was seven years old.",
+    translation: "私のめいは、7 歳のときから英語を学んでいる。",
+    explanation: "＜since ～＞（～して以来）とともに、「7 歳のときからずっと学んでいる」という現在まで続いている動作を表すので、現在完了進行形 ＜have [has] been ＋ ～ing＞ を使います。主語が三人称単数の my niece なので、has been learning が入ります。learns は現在形、learned は過去形で、現在まで続く動作を表せません。will be learning は未来進行形で、since とは結びつきません。",
+    difficulty: "標準", school: "駒澤大", added: "2026-11-30"  },
+
+  { page: 13, no: "5-5", category: "完了形（2）", type: "4choice",
     question: "Americans love baseball because they ( &nbsp; &nbsp; &nbsp; ) it for more than 150 years.",
     choices: ["had played", "play", "are playing", "have been playing"],
     answer: "have been playing", audioText: "Americans love baseball because they have been playing it for more than 150 years.",
@@ -1691,7 +1699,7 @@ const quizDataset = [
     explanation: "for more than 150 years（150年以上にわたって）は、過去から現在まで続いている動作を表すので、現在完了進行形 have been playing が正解です。had played は過去完了形で、現在までの継続を表せません。play は現在形、are playing は現在進行形で、for ～ years とは結びつきません。",
     difficulty: "標準", school: "摂南大", added: "2026-11-10"  },
 
-  { page: 13, no: "5-5", category: "完了形（2）", type: "4choice",
+  { page: 13, no: "5-6", category: "完了形（2）", type: "4choice",
     question: "<br>Mr. Suzuki ( &nbsp; &nbsp; &nbsp; ) here ever since he came to Kyoto 25 years ago.",
     choices: ["has been teaching", "is teaching", "was teaching", "would have taught"],
     answer: "has been teaching", 
@@ -8863,6 +8871,14 @@ const quizDataset = [
     difficulty: "基礎", school: "東海大", added: "2026-10-25" },
 
   { page: 45, no: "11-4", category: "分詞（2）", type: "4choice",
+    question: "I didn't know John's address. So I wasn't able to contact him.<br>➔ ( &nbsp; &nbsp; &nbsp; ) John's address, I wasn't able to contact him.<br><small>同意文完成</small>",
+    choices: ["Not to know", "Not known", "Not knowing", "No knowing"],
+    answer: "Not knowing", audioText: "Not knowing John's address, I wasn't able to contact him.",
+    translation: "ジョンの住所を知らなかったので、私は彼に連絡することができなかった。",
+    explanation: "「ジョンの住所を知らなかったので」という理由を、分詞構文で表した文です（Because I didn't know John's address）。分詞構文の否定は、否定語を分詞の直前に置いて ＜Not ＋ 現在分詞＞ とするので、Not knowing が入ります。Not to know は不定詞、Not known は過去分詞で、いずれも分詞構文の形になりません。No knowing も形が誤りです。",
+    difficulty: "基礎", school: "駒澤大", added: "2026-11-30"  },
+
+  { page: 45, no: "11-5", category: "分詞（2）", type: "4choice",
     question: "Mary, ( &nbsp; &nbsp; &nbsp; ) where to put the vase, left it on the table.",
     choices: ["never having known", "never to know", "not knowing", "not to have known"],
     answer: "not knowing", audioText: "Mary, not knowing where to put the vase, left it on the table.",
@@ -8870,7 +8886,7 @@ const quizDataset = [
     explanation: "「花瓶をどこに置いてよいかわからなかったので」という理由を、分詞構文で表した文です（Because she didn't know where to put the vase）。分詞構文の否定は、否定語を分詞の直前に置いて not knowing とします。never having known は「一度も知らなかった」という意味になり、文意に合いません。never to know と not to have known は不定詞なので、分詞構文の働きができません。",
     difficulty: "基礎", school: "実践女子大", added: "2026-11-14"  },
 
-  { page: 45, no: "11-5", category: "分詞（2）", type: "rewrite",
+  { page: 45, no: "11-6", category: "分詞（2）", type: "rewrite",
     question: "Because I didn’t know her phone number, I couldn’t call her back.<br>➔ ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) her phone number, I couldn’t call her back.<br><small>同意文完成</small>",
     blankCount: 2, answer: ["Not", "knowing"], audioText: "Not knowing her phone number, I couldn't call her back.", 
     translation: "彼女の電話番号を知らなかったので、折り返し電話することができなかった。",
@@ -12551,7 +12567,15 @@ const quizDataset = [
       explanation: "＜As soon as S ＋ V ～, ...＞（〜するとすぐに…）は、＜No sooner ＋ had ＋ S ＋ 過去分詞 ～ than ...＞と書き換えることができます。no sooner が文頭に出ると倒置が起こるので、had he gone の語順になります。",
       difficulty: "応用", school: "東京経済大"   },
 
-  {  page: 57, no: "16-l", category: "接続詞（1）", type: "4choice",
+  { page: 57, no: "16-l", category: "接続詞（1）", type: "4choice",
+    question: "As soon as he got in the train, he fell asleep.<br>➔ No sooner had he got in the train ( &nbsp; &nbsp; &nbsp; ) he fell asleep.<br><small>同意文完成</small>",
+    choices: ["than", "when", "as", "then"],
+    answer: "than", audioText: "No sooner had he got in the train than he fell asleep.",
+    translation: "彼は電車に乗るとすぐに眠ってしまった。",
+    explanation: "＜No sooner ＋ had ＋ S ＋ 過去分詞 ～ than ＋ S ＋ 過去形 …＞ は「～するとすぐに…」という意味で、As soon as ～ と同じ意味を表す倒置の表現です。No sooner は、比較級の sooner（より早く）を含んでいるので、後ろには than が続きます。when は hardly / scarcely とセットで使う語で、as と then は No sooner とは結びつきません。",
+    difficulty: "応用", school: "駒澤大", added: "2026-11-30"  },
+
+  {  page: 57, no: "16-m", category: "接続詞（1）", type: "4choice",
       question: "No sooner had we got up on deck ( &nbsp; &nbsp; &nbsp; ) a native gave a loud shout.",
       choices: ["when", "than", "where", "that"],
       answer: "than", audioText: "No sooner had we got up on deck than a native gave a loud shout.",
@@ -12559,7 +12583,7 @@ const quizDataset = [
       explanation: "＜No sooner ＋ had ＋ S ＋ 過去分詞 ～ than ...＞（〜するとすぐに…）の形なので、than が入ります。hardly や scarcely は when と対応しますが、no sooner は than と対応する点に注意しましょう。",
       difficulty: "応用", school: "龍谷大"   },
 
-  { page: 57, no: "16-m", category: "接続詞（1）", type: "4choice",
+  { page: 57, no: "16-n", category: "接続詞（1）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) had she gone to bed than the doorbell rang.",
     choices: ["Soon after", "No sooner", "Earlier", "No earlier"],
     answer: "No sooner", audioText: "No sooner had she gone to bed than the doorbell rang.",
@@ -12567,7 +12591,7 @@ const quizDataset = [
     explanation: "＜No sooner had S ＋ 過去分詞 ～ than ...＞ は「～するとすぐに…した」という意味を表します。否定の意味を持つ No sooner が文頭に出るので、後ろは had she gone の倒置の語順になり、than と対応します。Soon after は than と対応しません。Earlier と No earlier は、このような形の表現がありません。",
     difficulty: "応用", school: "東海大（医）", added: "2026-10-26" },
 
-  { page: 57, no: "16-n", category: "接続詞（1）", type: "4choice",
+  { page: 57, no: "16-o", category: "接続詞（1）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) had the idea occurred to him than Tom called his friends together to put it into practice.",
     choices: ["Hardly", "No sooner", "Not until", "Scarcely"],
     answer: "No sooner", audioText: "No sooner had the idea occurred to him than Tom called his friends together to put it into practice.",
@@ -12575,14 +12599,14 @@ const quizDataset = [
     explanation: "後ろに than があるので、＜No sooner had S ＋ 過去分詞 ～ than ...＞「～するとすぐに…した」の形になります。Hardly と Scarcely は、than ではなく when や before と対応します。Not until は「～して初めて」という意味で、than と対応しません。",
     difficulty: "応用", school: "日本女子大", added: "2026-10-26" },
 
-  {  page: 57, no: "16-o", category: "接続詞（1）", type: "rewrite",
+  {  page: 57, no: "16-p", category: "接続詞（1）", type: "rewrite",
       question: "No sooner had I entered the room ( &nbsp; &nbsp; &nbsp; ) he left it.<br><small>私が部屋に入るとすぐに彼は部屋を出て行った。</small>",
       blankCount: 1, answer: ["than"], audioText: "No sooner had I entered the room than he left it.",
       translation: "私が部屋に入るとすぐに彼は部屋を出て行った。",
       explanation: "＜No sooner ＋ had ＋ S ＋ 過去分詞 ～ than ...＞（〜するとすぐに…）の形なので、than が入ります。hardly ～ when、scarcely ～ when と混同しないようにしましょう。",
       difficulty: "応用", school: "京都大"   },
 
-  {  page: 57, no: "16-p", category: "接続詞（1）", type: "sort",
+  {  page: 57, no: "16-q", category: "接続詞（1）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>No ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) he ran away.<br><small>彼は私を見るとすぐに逃げ出した。</small>",
       words: ["than", "had", "he", "sooner", "me", "seen"],
       answer: "sooner had he seen me than", audioText: "No sooner had he seen me than he ran away.",
