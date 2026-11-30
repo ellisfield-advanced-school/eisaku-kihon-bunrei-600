@@ -477,7 +477,7 @@ h2[style*="8e44ad"]{color:#7a5cff!important}
             </div>
 <div id="new-top-box" class="hidden new-only-box" style="margin:14px 0 4px 0;">
 <button class="btn-action" style="background-color:#e67e22;" onclick="startNewAll()"><span class="new-pill">NEW</span>の問題だけ解く（<span id="new-top-count">0</span>問）</button>
-<p class="new-only-note">追加収録してから 2 週間以内の問題です。</p>
+<p class="new-only-note">追加収録してから 4 週間以内の問題です。</p>
 </div>
             <div class="mode-row">
                 <button class="btn-mode" style="background-color:#e67e22;" onclick="openRandomSetup()">🎲 ランダム10問テスト</button>
@@ -591,7 +591,7 @@ h2[style*="8e44ad"]{color:#7a5cff!important}
 
        <div id="new-only-box" class="hidden new-only-box">
            <button class="btn-action" style="background-color:#e67e22;" onclick="startNewOnly()"><span class="new-pill">NEW</span>の問題だけ解く（<span id="new-only-count">0</span>問）</button>
-           <p class="new-only-note">追加収録してから 2 週間以内の問題です。</p>
+           <p class="new-only-note">追加収録してから 4 週間以内の問題です。</p>
        </div>
        
        <div class="action-container" style="margin-top: 30px;">
@@ -662,7 +662,7 @@ h2[style*="8e44ad"]{color:#7a5cff!important}
         <div id="wrong-note" class="wrong-note hidden"></div>
         
        
-        <div id="res-new" class="hidden" style="text-align:center; margin-bottom:8px;"><span class="new-badge">NEW</span> <span style="color:#7f8c8d; font-size:0.85rem;">追加収録から 2 週間以内の問題です</span></div>
+        <div id="res-new" class="hidden" style="text-align:center; margin-bottom:8px;"><span class="new-badge">NEW</span> <span style="color:#7f8c8d; font-size:0.85rem;">追加収録から 4 週間以内の問題です</span></div>
        <div class="review-panel">
            <div class="review-item">
                 <div class="review-label">あなたの解答:</div>
@@ -844,7 +844,7 @@ const DOM = {
 // ==========================================
 // 「新規（NEW）」の判定: data.js の added: "YYYY-MM-DD"（追加収録日）から NEW_DAYS 日以内の問題
 // ==========================================
-const NEW_DAYS = 14;
+const NEW_DAYS = 28;
 function isNewQuestion(q) {
     if (!q || !q.added) return false;
     const m = String(q.added).match(/^(\d{4})-(\d{2})-(\d{2})$/);
