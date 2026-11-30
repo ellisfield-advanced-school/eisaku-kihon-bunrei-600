@@ -4950,19 +4950,27 @@ const quizDataset = [
     explanation: "far from ～ は「決して～ではない」「～とはほど遠い」という意味で、far from ideal は「理想的とはとても言えない」となります。short は short of ～（～に足りない）の形で使い、from とは結びつきません。different from ～ は「～と異なる」で、「理想と違う」では文意が合いません。away from ～ は物理的に離れていることを表すので、ここでは不自然です。",
     difficulty: "標準", school: "上智大", added: "2026-10-27" },
 
-  { page: 29, no: "14-3", category: "否定表現（1）", type: "rewrite",
-    question: "He is far from a gentleman.<br>➔ He is ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) a gentleman.<br><small>同意文完成</small>",
-    blankCount: 2, answer: ["anything", "but"], audioText: "He is anything but a gentleman.", translation: "彼は決して紳士ではない。",
-    explanation: "far from ~（決して〜ではない）は、＜anything but ~＞ で言い換えられます。anything but は「〜以外なら何でも（ありうる）」から転じて、「決して〜ではない」という意味になります。He is anything but a gentleman. がその例です。（※ 形が似た nothing but は「〜にすぎない」の意味で、反対の内容になります。）",
-    difficulty: "標準", school: "鹿児島大" },
-
-  { page: 29, no: "14-a", category: "否定表現（1）", type: "4choice",
+  { page: 29, no: "14-3", category: "否定表現（1）", type: "4choice",
     question: "Far from ( &nbsp; &nbsp; &nbsp; ) satisfied with the results, the coach demanded further effort from the players.",
     choices: ["being", "not being", "having", "to being"],
     answer: "being", audioText: "Far from being satisfied with the results, the coach demanded further effort from the players.",
     translation: "その結果に満足するどころか、コーチは選手たちにさらなる努力を求めた。",
     explanation: "far from ～ は「～どころか、決して～ではない」という意味です。この from は前置詞なので、後ろには名詞か動名詞が続き、Far from being satisfied となります。not being を入れると「満足していないどころか」となり、意味が逆になって、さらなる努力を求めた文脈に合いません。having は having satisfied の形になり、受け身を表す been が必要です。to being は、前置詞 from の後ろに to を重ねることになり、誤りです。",
     difficulty: "標準", school: "上智大（改）", added: "2026-10-28" },
+
+  { page: 29, no: "14-4", category: "否定表現（1）", type: "rewrite",
+    question: "He is far from a gentleman.<br>➔ He is ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) a gentleman.<br><small>同意文完成</small>",
+    blankCount: 2, answer: ["anything", "but"], audioText: "He is anything but a gentleman.", translation: "彼は決して紳士ではない。",
+    explanation: "far from ~（決して〜ではない）は、＜anything but ~＞ で言い換えられます。anything but は「〜以外なら何でも（ありうる）」から転じて、「決して〜ではない」という意味になります。He is anything but a gentleman. がその例です。（※ 形が似た nothing but は「〜にすぎない」の意味で、反対の内容になります。）",
+    difficulty: "標準", school: "鹿児島大" },
+
+  { page: 29, no: "14-a", category: "否定表現（1）", type: "4choice",
+    question: "He is ( &nbsp; &nbsp; &nbsp; ) deceiving us, so we should trust him.",
+    choices: ["above", "no", "over", "without"],
+    answer: "above", audioText: "He is above deceiving us, so we should trust him.",
+    translation: "彼は私たちをだますような人ではないので、信頼してよい。",
+    explanation: "＜be above ～ing＞ は「～するようなことはしない、～するほど卑しくない」という意味の表現で、He is above deceiving us. で「彼は私たちをだますようなことはしない」となります。no、over、without は、He is ... deceiving us の形では、このような意味になりません。",
+    difficulty: "標準", school: "畿央大", added: "2026-11-30"  },
 
   { page: 29, no: "15-1", category: "否定表現（1）", type: "4choice",
     question: "He’d be the ( &nbsp; &nbsp; &nbsp; ) person to do such a thing.",
@@ -6768,7 +6776,15 @@ const quizDataset = [
     explanation: "不定詞の結果用法 ＜grow up to be ～＞ で、「成長して〜になる」という意味を表します。in order to be や so as to be は「〜になるために」という目的の意味になり、文意に合いません。so that は後ろに節（S ＋ V）が続く接続詞の表現で、to be とは続きません。",
     difficulty: "標準", school: "北海学園大" },
 
-  { page: 37, no: "8-b", category: "不定詞（3）", type: "4choice",
+  { page: 37, no: "8-b", category: "不定詞（3）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>The girl ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) and well-educated woman.<br><small>その少女は、美しく教養のある女性に成長した。<span class='fuyou-note'>〔1語不要〕</span></small>",
+    words: ["a beautiful", "to", "up", "was", "grew", "be"],
+    answer: "grew up to be a beautiful", audioText: "The girl grew up to be a beautiful and well-educated woman.",
+    translation: "その少女は、美しく教養のある女性に成長した。",
+    explanation: "「成長して～になる」は ＜grow up to be ～＞ で表します（結果を表す不定詞）。grew up to be a beautiful and well-educated woman の順に並べます。was は不要語です。The girl grew up to be a beautiful and well-educated woman. の順に並べます。",
+    difficulty: "基礎", school: "畿央大", added: "2026-11-30"  },
+
+  { page: 37, no: "8-c", category: "不定詞（3）", type: "4choice",
     question: "I woke up this morning ( &nbsp; &nbsp; &nbsp; ) find the whole place covered with snow.",
     choices: ["and", "but", "in order to", "to"],
     answer: "to", audioText: "I woke up this morning to find the whole place covered with snow.", 
@@ -6776,7 +6792,7 @@ const quizDataset = [
     explanation: "不定詞の結果用法 ＜wake up to find ～＞ で、「目を覚ますと〜だとわかる」という意味を表します。「発見するために目を覚ます」という目的ではなく、目を覚ました結果を表すので、to が入ります。and を入れると、find は過去形 found にしなければならず、and find は誤りです。but は逆接の意味になり、文意に合いません。in order to は目的を表すので、日本文に合いません。",
     difficulty: "標準", school: "広島修道大" },
 
-  { page: 37, no: "8-c", category: "不定詞（3）", type: "sort",
+  { page: 37, no: "8-d", category: "不定詞（3）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>He woke up ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>彼は目が覚めてみると、床の上に横たわっていた。</small>",
     words: ["himself", "find", "lying", "to", "on the floor"],
     answer: "to find himself lying on the floor", audioText: "He woke up to find himself lying on the floor.", 
@@ -6784,7 +6800,7 @@ const quizDataset = [
     explanation: "不定詞の結果用法 ＜wake up to do＞ に、＜find ＋ O ＋ C（現在分詞）＞（Oが〜しているのに気づく）を組み合わせた表現です。目が覚めた結果、「自分が（himself）床の上に横たわっている（lying）のに気づいた」となり、He woke up to find himself lying on the floor. の順に並べます。",
     difficulty: "標準", school: "流通経済大" },
 
-  { page: 37, no: "8-d", category: "不定詞（3）", type: "4choice",
+  { page: 37, no: "8-e", category: "不定詞（3）", type: "4choice",
     question: "I went to his house in the rain, ( &nbsp; &nbsp; &nbsp; ) find him out.",
     choices: ["enough to", "as to", "for to", "only to"],
     answer: "only to", audioText: "I went to his house in the rain, only to find him out.", 
@@ -6792,7 +6808,7 @@ const quizDataset = [
     explanation: "＜only ＋ to 不定詞＞ は、「（〜したが）結局…しただけだった」という結果を表す不定詞の表現です。find ＋ 人 ＋ out は、ここでは「（訪問先で）人が不在だとわかる」という意味で、雨の中を出かけたのに不在だったという落胆を表します。enough to は「〜するのに十分」、as to は so ... as to の形で使い、for to は形として成り立たず、いずれも日本文に合いません。",
     difficulty: "標準", school: "沖縄国際大" },
 
-  { page: 37, no: "8-e", category: "不定詞（3）", type: "sort",
+  { page: 37, no: "8-f", category: "不定詞（3）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I hurried ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) was empty.<br><small>急いで帰宅しましたが、家には誰もいませんでした。</small>",
     words: ["find", "to", "house", "that", "my", "home", "only"],
     answer: "home only to find that my house", audioText: "I hurried home only to find that my house was empty.", 
@@ -6800,7 +6816,7 @@ const quizDataset = [
     explanation: "動詞 hurry に、副詞 home（家へ）を続け、結果を表す ＜only to find ＋ that 節＞（〜したものの、結局…だとわかっただけだった）をつなげます。that 節の主語に my house を置き、I hurried home only to find that my house was empty. の順に並べます。",
     difficulty: "標準", school: "東海大" },
 
-  { page: 37, no: "8-f", category: "不定詞（3）", type: "sort",
+  { page: 37, no: "8-g", category: "不定詞（3）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>One day she ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) the town, ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) be ( &nbsp; &nbsp; &nbsp; ) again.<br><small>ある日彼女は町から姿を消し、二度と見られる事はなかった。</small>",
     words: ["from", "seen", "to", "never", "disappeared"],
     answer: "disappeared from never to seen", audioText: "One day she disappeared from the town, never to be seen again.", 
@@ -6808,7 +6824,7 @@ const quizDataset = [
     explanation: "「町から姿を消す」は disappeared from the town とします。後半は、結果を表す ＜never ＋ to 不定詞＞（〜して二度と…しなかった）に、受動態 be seen を組み合わせた never to be seen again です。空欄は順に disappeared / from、never / to、seen となります。",
     difficulty: "応用", school: "亜細亜大" },
 
-  { page: 37, no: "8-g", category: "不定詞（3）", type: "sort",
+  { page: 37, no: "8-h", category: "不定詞（3）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I arrived ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) .<br><small>駅に着くと列車は出た直後でした。</small>",
     words: ["only", "had", "at", "to", "train", "the", "find", "station", "left", "the", "that"],
     answer: "at the station only to find that the train had left", audioText: "I arrived at the station only to find that the train had left.",
@@ -8538,6 +8554,14 @@ const quizDataset = [
     explanation: "＜hear ＋ O ＋ 過去分詞＞は「O が～されるのを耳にする」という意味の形で、ここでは it が形式目的語になっています。it は that honesty is the best policy（正直は最良の方策であること）を指し、これは「言われる」側なので、受け身の意味の過去分詞 said が正解です。says は、動詞の現在形なので、hear の後ろの補語になれません。saying は現在分詞で「言っている」という能動の意味になります。to be said は、知覚動詞の後ろに to 不定詞は続けられないので誤りです。",
     difficulty: "標準", school: "青山学院大", added: "2026-11-08"  },
 
+  { page: 43, no: "11-a", category: "分詞（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>We hope you will ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) about you or your classmates.<br><small>あなたやあなたのクラスメートについて何か知らせがあれば、私たちに絶えずお知らせください。<span class='fuyou-note'>〔1語不要〕</span></small>",
+    words: ["of", "inform", "us", "informed", "keep", "any news"],
+    answer: "keep us informed of any news", audioText: "We hope you will keep us informed of any news about you or your classmates.",
+    translation: "あなたやあなたのクラスメートについて何か知らせがあれば、私たちに絶えずお知らせください。",
+    explanation: "＜keep ＋ O ＋ 過去分詞＞ は「O を～された状態に保つ」という意味で、keep us informed of ～ で「私たちに～を絶えず知らせておく」を表します（keep 人 informed of ～）。inform は「知らせる」という動詞で、ここでは過去分詞 informed が keep の補語になるので、inform は不要語です。We hope you will keep us informed of any news about you or your classmates. の順に並べます。",
+    difficulty: "標準", school: "畿央大", added: "2026-11-30"  },
+
   { page: 43, no: "14-1", category: "分詞（1）", type: "rewrite",
     question: "There’s some water ( &nbsp; &nbsp; &nbsp; ) in the glass.<br><small>コップに水が残っている。</small>",
     blankCount: 1, answer: ["left"], audioText: "There's some water left in the glass.", 
@@ -9135,6 +9159,14 @@ const quizDataset = [
     difficulty: "基礎", school: "摂南大", added: "2026-11-11", round: 2  },
 
   { page: 47, no: "4-4", category: "形容詞・副詞", type: "4choice",
+    question: "The movie was ( &nbsp; &nbsp; &nbsp; ) to me, so I want to see it again.",
+    choices: ["to touch", "touched", "touch", "touching"],
+    answer: "touching", audioText: "The movie was touching to me, so I want to see it again.",
+    translation: "その映画は私には感動的だったので、もう一度見たい。",
+    explanation: "touch は「感動させる」という意味の動詞で、感情を引き起こす側（物・事柄）には現在分詞 touching（感動的な）を使い、感情を受ける側（人）には過去分詞 touched（感動した）を使います。The movie は感動を与える側なので、touching が入ります。人が主語の例：I was greatly touched by the story.（私はその話にとても感動した）、He looked surprised at the news.（彼はその知らせに驚いた様子だった）、I felt disappointed at the result.（私は結果にがっかりした）、He seemed satisfied with his salary.（彼は給料に満足しているようだった）。to touch と touch は、形容詞として使えません。",
+    difficulty: "基礎", school: "畿央大", added: "2026-11-30"  },
+
+  { page: 47, no: "4-5", category: "形容詞・副詞", type: "4choice",
     question: "We were ( &nbsp; &nbsp; &nbsp; ) at the game.",
     choices: ["to excite", "excited", "exciting", "excitement"],
     answer: "excited", audioText: "We were excited at the game.", 
@@ -10028,6 +10060,14 @@ const quizDataset = [
     explanation: "＜as many as ＋ 数詞＞ は、「〜もの（数）」と数の多さを強調する表現です。As many as 80,000 people died each year from smallpox. で「毎年8万人もの人が天然痘で亡くなった」となります。people は数えられる名詞なので many を使います。as much as は金額や量に使う形で、so many と so much は、この強調の形になりません。",
     difficulty: "標準",
     school: "摂南大" },
+
+  { page: 51, no: "1-a", category: "比較（2）", type: "4choice",
+    question: "This camera is very useful, but it costs as ( &nbsp; &nbsp; &nbsp; ) as fifty thousand yen.",
+    choices: ["far", "many", "much", "well"],
+    answer: "much", audioText: "This camera is very useful, but it costs as much as fifty thousand yen.",
+    translation: "このカメラはとても便利だが、5 万円もする。",
+    explanation: "＜as much as ～＞ は、金額や量の多さを強調して「～も」という意味を表します。ここでは、「5 万円もする」という意味で、金額には much を使います（many は数えられる名詞の数に使います）。far は as far as ～（～の範囲では）の形で使われ（as far as I know「私の知る範囲では」、as far as I'm concerned「私に関する限り」）、金額の多さを表せません。well は as well as ～（～と同様に）の形で、文意に合いません。",
+    difficulty: "基礎", school: "畿央大", added: "2026-11-30"  },
 
   { page: 51, no: "2-1", category: "比較（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>This stone is ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) that one.<br><small>この石はあの石の2倍の重さだ。</small>",
@@ -11521,7 +11561,15 @@ const quizDataset = [
       explanation: "whoever wants it（それを欲しい人は誰でも）が前置詞 to の目的語となる名詞節を作ります。whoever は節の中で wants の主語なので、主格の whoever が入ります。whom や anyone は、後ろに who などの関係代名詞がないと wants 以下の節を続けられません。whomever は目的格なので、主語が欠けたこの節には使えません。",
       difficulty: "基礎", school: "同志社大"   },
 
-  {  page: 55, no: "10-3", category: "関係詞（2）", type: "4choice",
+  { page: 55, no: "10-3", category: "関係詞（2）", type: "4choice",
+    question: "My aunt always gives a hand to ( &nbsp; &nbsp; &nbsp; ) needs help.",
+    choices: ["whichever", "whatever", "whomever", "whoever"],
+    answer: "whoever", audioText: "My aunt always gives a hand to whoever needs help.",
+    translation: "私のおばは、助けを必要としている人なら誰にでもいつも手を貸す。",
+    explanation: "whoever は「～する人は誰でも」（= anyone who ～）という意味の複合関係代名詞で、名詞節を作ります。ここでは、whoever が needs の主語の働きをし、whoever needs help が前置詞 to の目的語になります。whomever は目的格なので、needs の主語になれません。whichever は「どちらでも」、whatever は「何でも」という意味で、人を表しません。",
+    difficulty: "標準", school: "畿央大", added: "2026-11-30"  },
+
+  {  page: 55, no: "10-4", category: "関係詞（2）", type: "4choice",
       question: "You can give this extra ticket to ( &nbsp; &nbsp; &nbsp; ) wants to go to the concert.",
       choices: ["whoever", "whomever", "no matter who", "anyone"],
       answer: "whoever", audioText: "You can give this extra ticket to whoever wants to go to the concert.",
@@ -11529,7 +11577,7 @@ const quizDataset = [
       explanation: "whoever wants to go to the concert（コンサートに行きたい人は誰でも）が前置詞 to の目的語となる名詞節を作ります。whoever は節の中で wants の主語なので、主格の whoever が正解です。whomever は目的格なので不適切です。no matter who は「誰が〜しても」という譲歩の副詞節を作るだけで、to の目的語（名詞節）にはなれません。anyone は後ろに who がないと wants 以下の節を続けられません。",
       difficulty: "標準", school: "立命館大"   },
 
-  {  page: 55, no: "10-4", category: "関係詞（2）", type: "4choice",
+  {  page: 55, no: "10-5", category: "関係詞（2）", type: "4choice",
       question: "The host said that he would welcome ( &nbsp; &nbsp; &nbsp; ) came to the party.",
       choices: ["whoever", "whomever", "no matter who", "who"],
       answer: "whoever", audioText: "The host said that he would welcome whoever came to the party.",
@@ -11537,7 +11585,7 @@ const quizDataset = [
       explanation: "whoever came to the party（パーティーに来る人は誰でも）が welcome の目的語となる名詞節を作ります。whoever は節の中で came の主語なので、主格の whoever が正解です。whomever は目的格なので不適切です。no matter who は副詞節を作るだけで、welcome の目的語になれません。who は先行詞が必要で、この文には先行詞がありません。",
       difficulty: "標準", school: "早稲田大"   },
 
-  {  page: 55, no: "10-5", category: "関係詞（2）", type: "4choice",
+  {  page: 55, no: "10-6", category: "関係詞（2）", type: "4choice",
       question: "I'll vote for ( &nbsp; &nbsp; &nbsp; ) promises to reduce taxes.",
       choices: ["wherever", "however", "whoever", "whenever"],
       answer: "whoever", audioText: "I'll vote for whoever promises to reduce taxes.",
@@ -11545,14 +11593,14 @@ const quizDataset = [
       explanation: "whoever promises to reduce taxes（減税を公約する人は誰でも）が前置詞 for の目的語となる名詞節を作ります。wherever（どこで〜しても）・however（どんなに〜しても）・whenever（いつ〜しても）はいずれも副詞節を作る語で、前置詞 for の目的語となる名詞節を作れません。",
       difficulty: "基礎", school: "関西外語大"   },
 
-  {  page: 55, no: "10-6", category: "関係詞（2）", type: "rewrite",
+  {  page: 55, no: "10-7", category: "関係詞（2）", type: "rewrite",
       question: "<br>I will invite ( &nbsp; &nbsp; &nbsp; ) wants to come to my birthday party.<br><small>私の誕生日パーティーに来たい人は誰でも招待します。</small>",
       blankCount: 1, answer: ["whoever"], audioText: "I will invite whoever wants to come to my birthday party.",
       translation: "私の誕生日パーティーに来たい人は誰でも招待します。",
       explanation: "「〜する人は誰でも」は複合関係代名詞 whoever で表します。whoever wants to come to my birthday party が invite の目的語となる名詞節で、whoever は節の中で wants の主語になっています。anyone who wants ... と書き換えることもできます。",
       difficulty: "基礎", school: "福島大"   },
 
-  {  page: 55, no: "10-7", category: "関係詞（2）", type: "sort",
+  {  page: 55, no: "10-8", category: "関係詞（2）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>助けを必要としている人なら誰にでもこのお金をあげなさい。</small>",
       words: ["money", "needs", "give", "this", "to", "whoever", "it"],
       answer: "give this money to whoever needs it", audioText: "Give this money to whoever needs it.",
@@ -14040,6 +14088,14 @@ const quizDataset = [
     translation: "デイビッドが医者として働き始めてから、すでに 3 年以上たつ。",
     explanation: "＜It is ＋ 期間 ＋ since ～＞ は「～してから…になる」という意味の表現で、since が入ります。before は「～する前に」、ago は副詞で、接続詞として節を続けることができません。when は「～するとき」という意味で、時間の経過を表しません。",
     difficulty: "標準", school: "岩手医科大", added: "2026-11-16"  },
+
+  { page: 63, no: "6-5", category: "代名詞（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>It ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) I started to work as a doctor.<br><small>私が医者として働き始めてから、3 年になる。<span class='fuyou-note'>〔1語不要〕</span></small>",
+    words: ["three", "been", "before", "has", "since", "years"],
+    answer: "has been three years since", audioText: "It has been three years since I started to work as a doctor.",
+    translation: "私が医者として働き始めてから、3 年になる。",
+    explanation: "＜It has been ＋ 期間 ＋ since ＋ S ＋ 過去形＞ は「～してから…になる」という意味の表現です。has been three years since の順に並べ、since の後ろに I started to work as a doctor（私が医者として働き始めた）を続けます。before は不要語です。It has been three years since I started to work as a doctor. の順に並べます。",
+    difficulty: "基礎", school: "畿央大", added: "2026-11-30"  },
 
   {  page: 63, no: "7-1", category: "代名詞（1）", type: "4choice",
       question: "It is no use ( &nbsp; &nbsp; &nbsp; ) over spilt milk.",
