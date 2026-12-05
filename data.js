@@ -45,7 +45,7 @@ const quizDataset = [
       answer: "for", audioText: "I am going to leave Tokyo for Osaka.",
       translation: "私は東京を出発して大阪へ向かう予定です。",
       explanation: "leave A for B で「Aを出発してBへ向かう」という意味になります。Tokyo が出発地（leave の目的語）、Osaka が目的地で、目的地の前には for を置きます。to は到着を表すので leave Tokyo to Osaka という形は作れません。on と near は意味が合いません。※ be going to ～ は「～するつもりだ」という予定を表します。",
-      difficulty: "基礎", school: "駒澤大"   },
+      difficulty: "基礎", school: "駒沢大"   },
 
   {  page: 3, no: "4-3", category: "文型（1）", type: "4choice",
       question: "Mr. Johnson left ( &nbsp; &nbsp; &nbsp; ) America yesterday.",
@@ -93,7 +93,7 @@ const quizDataset = [
       answer: "rose by", audioText: "The price of coffee rose by 200 yen.",
       translation: "コーヒーの価格は200円値上がりしました。",
       explanation: "「（価格などが）上がる」は自動詞 rise（rise - rose - risen）で表します。差額（～だけ）を表す前置詞は by なので、rose by（200円だけ上がった）が正解です。raise は「～を上げる」という他動詞で目的語が必要なため、has raised to や raised は不適切です。rised という形も存在しません。※ rose to 200 yen なら「200円まで上がった」と到達点を表します。",
-      difficulty: "標準", school: "慶應義塾大"   },
+      difficulty: "標準", school: "慶応義塾大"   },
 
   { page: 3, no: "7-5", category: "文型（1）", type: "4choice",
     question: "The ( &nbsp; &nbsp; &nbsp; ) of living has greatly ( &nbsp; &nbsp; &nbsp; ) in the past ten years.",
@@ -109,7 +109,7 @@ const quizDataset = [
        answer: "raised", audioText: "Several students raised their hands to answer.",
        translation: "「その質問は難しすぎましたか？」「そうは思いません。数人の生徒が答えるために手を挙げましたよ。」",
        explanation: "空欄の後ろに their hands（彼らの手）という目的語があるので、「～を挙げる」という他動詞 raise（raise - raised - raised）が必要です。過去の出来事なので過去形の raised が正解です。rise（上がる）は自動詞で目的語を取れないため、have risen・risen・rose はいずれも不適切です。",
-       difficulty: "標準", school: "フェリス女大"   },
+       difficulty: "標準", school: "フェリス女学院大"   },
 
   {   page: 3, no: "7-b", category: "文型（1）", type: "4choice",
        question: "The manager told us he would ( &nbsp; &nbsp; &nbsp; ) the price next week.",
@@ -333,7 +333,7 @@ const quizDataset = [
     answer: "talk", audioText: "In this presentation, I am going to talk about recent problems in economics.",
     translation: "この口頭発表では、最近の経済問題について話すつもりです。",
     explanation: "talk は自動詞なので、後ろに about を置いて talk about ～（～について話す）の形にします。discuss と consider は他動詞で、直後に目的語をとるため、about とは結びつきません（discuss about とは言いません）。bring は「持ってくる」という意味で、文意に合いません。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-10-27" },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-10-27" },
 
   {  page: 5, no: 8, category: "文型（2）", type: "4choice",
       question: "“Haven't you finished that report yet ?”<br>“( &nbsp; &nbsp; &nbsp; ) me a few more minutes and I'll get it done.”",
@@ -485,7 +485,7 @@ const quizDataset = [
       answer: "resembles", audioText: "Robert resembles his father in appearance but not in character.",
       translation: "ロバートは外見は父親に似ているが、性格は似ていない。",
       explanation: "resemble（～に似ている）は、主語の性質や関係を表す状態動詞です。状態動詞は進行形にせず、原則として受動態にもしません。そのため、is being resembled・is resembled・is resembling はいずれも不適切で、現在形の resembles が正解です。※ in appearance は「外見の点で」、in character は「性格の点で」という意味です。",
-      difficulty: "標準", school: "佛教大"   },
+      difficulty: "標準", school: "仏教大"   },
 
   {  page: 5, no: "16-3", category: "文型（2）", type: "4choice",
       question: "Jack ( &nbsp; &nbsp; &nbsp; ) Betty in a little church around the corner.",
@@ -620,7 +620,7 @@ const quizDataset = [
       answer: "exciting", audioText: "I found the film exciting, and I enjoyed it.",
       translation: "私はその映画がハラハラして面白いと分かり、それを楽しんだ。",
       explanation: "＜find + O + C＞（OがCだと分かる）の文型です。the film（映画）は人をわくわくさせる側（能動）なので、補語（C）には exciting（わくわくさせるような）が入ります。is excited は述語動詞の形なので補語の位置には置けません。to be excited は「映画がわくわくしている」という意味になってしまい、excitedly は副詞なので補語になれません。",
-      difficulty: "標準", school: "獨協大"   },
+      difficulty: "標準", school: "独協大"   },
 
   {  page: 7, no: "4-b", category: "文型（3）", type: "4choice",
       question: "We found his speech extremely ( &nbsp; &nbsp; &nbsp; ).",
@@ -1010,7 +1010,7 @@ const quizDataset = [
     answer: "had my hat blown off", audioText: "I had my hat blown off by the wind.",
     translation: "私は風で帽子を吹き飛ばされた。",
     explanation: "＜have + O + 過去分詞＞で「Oを～される」という被害を表します。my hat と blow off（吹き飛ばす）は「帽子が吹き飛ばされる」という受け身の関係なので、had my hat blown off が正解です。was blown off my hat と was my hat blown off は、語順や動詞の形が正しくありません。had blown off my hat は過去完了で、「帽子を吹き飛ばした」という意味になり、by the wind とも合いません。",
-    difficulty: "標準", school: "慶應義塾大"  },
+    difficulty: "標準", school: "慶応義塾大"  },
 
   { page: 9, no: "1-1", category: "時制の基本", type: "rewrite",
      question: "Is she a member of the volleyball club ?<br>➔ Does she ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) the volleyball club ?<br><small>同意文完成</small>",
@@ -1065,7 +1065,7 @@ const quizDataset = [
     answer: "see", audioText: "I'll return it when I see you next Sunday.",
     translation: "「いつ私にお金を返してくれますか。」「次の日曜日にあなたに会ったときにお返しします。」",
     explanation: "「次の日曜日にあなたに会うとき」は未来のことですが、when 以下は時を表す副詞節です。時や条件を表す副詞節の中では、未来のことでも現在形を使うので、see が正解です。would see は過去から見た未来を表す形で、will be seeing と will see は未来を表す形なので、副詞節の中では使えません。※ 最初の When will you return ～ ? の when は「いつ」を尋ねる疑問詞なので、will を使います。",
-    difficulty: "基礎", school: "慶應義塾大"  },
+    difficulty: "基礎", school: "慶応義塾大"  },
 
   { page: 9, no: "9-4", category: "時制の基本", type: "4choice",
     question: "When he gets back, his father ( &nbsp; &nbsp; &nbsp; ) out of the hospital.",
@@ -1113,7 +1113,7 @@ const quizDataset = [
       answer: "arrives", audioText: "We should wait at the coffee shop until he arrives.",
       translation: "彼が着くまで、私たちは喫茶店で待つべきです。",
       explanation: "until が導く時を表す副詞節の中では、未来のことでも現在形を使います。until he arrives（彼が着くまで）と、主語 he に合わせて3人称単数現在の arrives にします。will arrive は未来形なので副詞節には使えず、arrived は過去形、would arrive は仮定法なので、いずれも不適切です。",
-      difficulty: "基礎", school: "慶應義塾大・改"   },
+      difficulty: "基礎", school: "慶応義塾大・改"   },
 
   {  page: 9, no: "9-f", category: "時制の基本", type: "4choice",
       question: "Please wait until I ( &nbsp; &nbsp; &nbsp; ) my homework.",
@@ -1129,7 +1129,7 @@ const quizDataset = [
       answer: "come", audioText: "You had better wait until the police come.",
       translation: "警察が来るまで待ったほうがいい。",
       explanation: "until 以下は「時」を表す副詞節なので、未来のことでも現在形を使います。また police は複数扱いの名詞なので、三人称単数の comes ではなく come が正解です。came は過去形で未来の内容に合わず、coming は ing 形だけでは述語になれません。",
-      difficulty: "標準", school: "埼玉医大"   },
+      difficulty: "標準", school: "埼玉医科大"   },
 
   {  page: 9, no: "9-h", category: "時制の基本", type: "4choice",
       question: "Let's wait till he ( &nbsp; &nbsp; &nbsp; ).",
@@ -1137,7 +1137,7 @@ const quizDataset = [
       answer: "comes", audioText: "Let's wait till he comes.",
       translation: "彼が来るまで待ちましょう。",
       explanation: "till は until と同じ意味で、till 以下は「時」を表す副詞節です。未来のことでも現在形を使うので、comes が正解です。will come は未来形、will have come は未来完了形で、どちらも時を表す副詞節の中では使えません。is coming も進行形で、「彼が来るまで」という時の副詞節には合いません。",
-      difficulty: "基礎", school: "獨協大"   },
+      difficulty: "基礎", school: "独協大"   },
 
   { page: 9, no: "9-i", category: "時制の基本", type: "4choice",
     question: "Please wait here till I ( &nbsp; &nbsp; &nbsp; ) the work.",
@@ -1169,7 +1169,7 @@ const quizDataset = [
     answer: "have done", audioText: "As soon as you have done that, I'd like you to start preparing supper.",
     translation: "それをし終えたらすぐに、夕食の準備を始めてもらいたいです。",
     explanation: "as soon as 以下は時を表す副詞節で、「それをし終えたらすぐに」という完了の意味を表します。副詞節の中では未来のことを現在形で表し、完了のニュアンスを出すときは現在完了形（have done）を使います。will do は未来を表す形なので、副詞節の中では使えません。done は過去分詞だけでは述語動詞になれず、did は過去の出来事を表すため、これから先のことを述べる文には合いません。",
-    difficulty: "応用", school: "京都外語大"  },
+    difficulty: "応用", school: "京都外国語大"  },
 
   { page: 9, no: "11-b", category: "時制の基本", type: "4choice",
     question: "I'll call you as soon as I ( &nbsp; &nbsp; &nbsp; ) at my apartment.",
@@ -1346,7 +1346,7 @@ const quizDataset = [
     answer: "lay", audioText: "The children lay down in front of the television every evening.",
     translation: "子供たちは毎晩、テレビの前に横になったものだった。",
     explanation: "lie（横たわる）の活用は lie - lay - lain、lay（～を置く）の活用は lay - laid - laid、lie（嘘をつく）の活用は lie - lied - lied です。空欄の後ろに目的語がなく down が続くので、「横たわる」という自動詞 lie が必要で、過去形の lay が正解です。lain は過去分詞なので単独では述語動詞になれず、laid は他動詞 lay の過去形で目的語が必要です。lied は「嘘をついた」という意味です。※ every evening があるので、過去の習慣を述べる文です。",
-    difficulty: "標準", school: "名古屋外大"  },
+    difficulty: "標準", school: "名古屋外国語大"  },
 
   { page: 9, no: "15-b", category: "時制の基本", type: "4choice",
     question: "<br>Mother ( &nbsp; &nbsp; &nbsp; ) her baby on the bed.",
@@ -1705,7 +1705,7 @@ const quizDataset = [
     answer: "has been living", audioText: "My uncle has been living in New York for ten years, and he still likes living there.",
     translation: "私のおじは10年間ニューヨークに住み続けていて、今もそこでの暮らしが気に入っている。",
     explanation: "for ten years（10年間）という期間を表す語句があり、後半の he still likes living there（今もそこでの暮らしが気に入っている）から、現在まで続く継続を表すので、現在完了進行形 has been living が正解です。主語 My uncle は三人称単数なので has を使います。is living は現在進行形で、for ten years という期間の継続を表せません。had lived は過去完了、was living は過去進行形で、いずれも現在までの継続を表せず、後半の still（今も）とも合いません。",
-    difficulty: "標準", school: "駒澤大", added: "2026-12-02"  },
+    difficulty: "標準", school: "駒沢大", added: "2026-12-02"  },
 
   { page: 13, no: "4-2", category: "完了形（2）", type: "4choice",
     question: "My sister ( &nbsp; &nbsp; &nbsp; ) in London since last September to study fashion design.",
@@ -1777,7 +1777,7 @@ const quizDataset = [
     answer: "has been learning", audioText: "My niece has been learning English since she was seven years old.",
     translation: "私のめいは、7 歳のときから英語を学んでいる。",
     explanation: "＜since ～＞（～して以来）とともに、「7 歳のときからずっと学んでいる」という現在まで続いている動作を表すので、現在完了進行形 ＜have [has] been ＋ ～ing＞ を使います。主語が三人称単数の my niece なので、has been learning が入ります。learns は現在形、learned は過去形で、現在まで続く動作を表せません。will be learning は未来進行形で、since とは結びつきません。",
-    difficulty: "標準", school: "駒澤大", added: "2026-11-30"  },
+    difficulty: "標準", school: "駒沢大", added: "2026-11-30"  },
 
   { page: 13, no: "5-6", category: "完了形（2）", type: "4choice",
     question: "Americans love baseball because they ( &nbsp; &nbsp; &nbsp; ) it for more than 150 years.",
@@ -1987,7 +1987,7 @@ const quizDataset = [
     answer: "started", audioText: "I had reached the school before the rain started.",
     translation: "雨が降り出す前に、私は学校に到着していた。",
     explanation: "主節が「学校に到着していた（had reached）」と過去完了になっています。before が導く節は、その基準となる過去の出来事を述べるので、過去形の started が正解です。has started は現在完了、had started は過去完了で、基準時の前後関係に合いません。would start と would have started は仮定や推量を表す形なので、合いません。",
-    difficulty: "標準", school: "慶應義塾大・改"  },
+    difficulty: "標準", school: "慶応義塾大・改"  },
 
   { page: 13, no: "12-1", category: "完了形（2）", type: "4choice",
     question: "<br>He ( &nbsp; &nbsp; &nbsp; ) in the hospital for a week when I went to see him.",
@@ -2019,7 +2019,7 @@ const quizDataset = [
     answer: "had been", audioText: "I had been in the army for a month when the war ended.",
     translation: "戦争が終わった時、私は入隊して1ヶ月が経っていた（軍に1ヶ月間いた）。",
     explanation: "「戦争が終わった（ended）」という過去の時点までに「1か月間軍にいた」という状態の継続を表すので、過去完了 had been が正解です。was は過去形、have been は現在完了、would be は仮定を表す形なので、過去の基準時までの継続を表せません。※ in the army は「軍隊に入って」という意味です。",
-    difficulty: "標準", school: "慶應義塾大"  },
+    difficulty: "標準", school: "慶応義塾大"  },
 
   { page: 13, no: "12-5", category: "完了形（2）", type: "4choice",
     question: "<br>By the age of 25, she ( &nbsp; &nbsp; &nbsp; ) in five different countries.",
@@ -2076,7 +2076,7 @@ const quizDataset = [
     answer: "had been waiting", audioText: "We had been waiting for nearly thirty minutes when the train arrived.",
     translation: "電車が到着した時、私たちは30分近く待ち続けていた。",
     explanation: "「電車が到着した（arrived）」という過去の時点まで、「30分近く待ち続けていた」という動作の継続を表すので、過去完了進行形 had been waiting が正解です。have been waiting は現在完了進行形、have waited は現在完了、will have waited は未来完了なので、過去の基準時までの継続を表せません。※ nearly は「ほとんど、～近く」という意味です。",
-    difficulty: "標準", school: "獨協大"  },
+    difficulty: "標準", school: "独協大"  },
 
   { page: 13, no: "12-e", category: "完了形（2）", type: "4choice",
     question: "<br>Mr. Brown ( &nbsp; &nbsp; &nbsp; ) for nearly thirty minutes when his client arrived.",
@@ -2119,31 +2119,6 @@ const quizDataset = [
     explanation: "「今年の4月」という未来の時点までに、「4年間結婚状態が続いている」ことを表すので、未来完了 will have been married が正解です。have married は現在完了、will be married は未来の状態、will have married は「結婚し終えている」という動作の完了なので、いずれも for four years の継続を表せません。",
     difficulty: "応用", school: "東海大"  },
 
-  { page: 13, no: "13-a", category: "完了形（2）", type: "4choice",
-    question: "<br>Next month John and Mary ( &nbsp; &nbsp; &nbsp; ) in Japan for fifteen years.",
-    choices: ["are", "will be", "have been", "will have been"],
-    answer: "will have been", audioText: "Next month John and Mary will have been in Japan for fifteen years.",
-    translation: "来月でジョンとメアリーは日本に15年間滞在していることになります。",
-    explanation: "「来月」という未来の時点で、「15年間日本にいる」という状態の継続を表すので、未来完了 will have been が正解です。are は現在形、will be は未来の状態、have been は現在完了なので、未来の時点までの継続を表せません。",
-    difficulty: "標準", school: "高崎経済大"  },
-
-  { page: 13, no: "13-b", category: "完了形（2）", type: "4choice",
-    question: "<br>Jane ( &nbsp; &nbsp; &nbsp; ) in L.A. for four years by next July.",
-    choices: ["is", "will be", "will have", "will have been"],
-    answer: "will have been", audioText: "Jane will have been in L.A. for four years by next July.",
-    translation: "来年の7月までに、ジェーンはロサンゼルスに4年間滞在していることになります。",
-    explanation: "「来年の7月までに（by next July）」という未来の基準時までに、「4年間滞在している」という状態の継続を表すので、未来完了 will have been が正解です。is は現在形、will be は未来の状態を表す形で、期間の継続を表せません。will have は後ろに過去分詞が必要で、in L.A. とは続きません。",
-    difficulty: "標準", school: "東京電機大"  },
-
-  { page: 13, no: "13-c", category: "完了形（2）", type: "4choice",
-    question: "<br>By the time he retires, Professor Yasuda ( &nbsp; &nbsp; &nbsp; ) for almost forty years.",
-    choices: ["has taught", "had taught", "will teach", "will have been teaching"],
-    answer: "will have been teaching", 
-    audioText: "By the time he retires, Professor Yasuda will have been teaching for almost forty years.",
-    translation: "退職する時までに、安田教授はおよそ40年間教鞭を執り続けていることになります。",
-    explanation: "「彼が退職する時までに（By the time he retires）」という未来の時点まで、「およそ40年間教え続けている」という動作の継続を表すので、未来完了進行形 will have been teaching が正解です。has taught は現在完了、had taught は過去完了、will teach は単純な未来を表す形で、未来の時点までの継続を表せません。※ By the time ～ は時を表す副詞節なので、未来のことでも現在形（retires）で表します。",
-    difficulty: "応用", school: "上智大"  },
-
   { page: 13, no: "13-3", category: "完了形（2）", type: "4choice",
     question: "<br>If I have to go to Kyoto once more, I ( &nbsp; &nbsp; &nbsp; ) it four times this year.",
     choices: ["visit", "visited", "have visited", "will have visited"],
@@ -2167,7 +2142,7 @@ const quizDataset = [
     answer: "will have known", audioText: "Next month I will have known Alice for 20 years.",
     translation: "来月で、私はアリスと知り合って20年になります。",
     explanation: "「来月」という未来の基準時点までの、状態の継続を表すので、未来完了 will have known が正解です。know は状態動詞で進行形にしないため、will have been knowing は不適切です。know は現在形、am knowing は進行形なので、未来の時点までの継続を表せません。",
-    difficulty: "標準", school: "慶應義塾大"  },
+    difficulty: "標準", school: "慶応義塾大"  },
 
   { page: 13, no: "13-6", category: "完了形（2）", type: "4choice",
     question: "<br>By the end of next month, they ( &nbsp; &nbsp; &nbsp; ) over 5,000 miles.",
@@ -2176,6 +2151,39 @@ const quizDataset = [
     translation: "来月末までに、彼らは5,000マイル以上走破（運転）したことになります。",
     explanation: "「来月末までに（By the end of next month）」という未来の時点までに、「5,000マイル以上走った」という完了を表すので、未来完了 will have driven が正解です。would drive は仮定を表す形、will drive は単純な未来、had driven は過去完了なので、未来の基準時までの完了を表せません。",
     difficulty: "標準", school: "関西外国語大"  },
+
+  { page: 13, no: "13-7", category: "完了形（2）", type: "4choice",
+    question: "On June 15 next year, Mary ( &nbsp; &nbsp; &nbsp; ) working at Springtime Flower Shop for 25 years.",
+    choices: ["will have been", "is being", "will be", "has been"],
+    answer: "will have been", audioText: "On June 15 next year, Mary will have been working at Springtime Flower Shop for 25 years.",
+    translation: "来年の6月15日で、メアリーはスプリングタイム・フラワーショップで25年間働いていることになる。",
+    explanation: "On June 15 next year（来年の6月15日）という未来のある時点までの継続期間を、for 25 years（25年間）で表しているので、未来完了進行形 ＜will have been ＋ ～ing＞ が正解です。is being は be 動詞の進行形で、working と続きません。will be は未来進行形で、未来のある時点に「働いている最中」であることを表すだけで、そこまでの継続期間を表せません。has been は現在完了で、現在までの継続を表すので、来年の時点を基準にする文に合いません。",
+    difficulty: "標準", school: "東海大（医）・改", added: "2026-12-05"  },
+
+  { page: 13, no: "13-8", category: "完了形（2）", type: "4choice",
+    question: "<br>By the time he retires, Professor Yasuda ( &nbsp; &nbsp; &nbsp; ) for almost forty years.",
+    choices: ["has taught", "had taught", "will teach", "will have been teaching"],
+    answer: "will have been teaching", 
+    audioText: "By the time he retires, Professor Yasuda will have been teaching for almost forty years.",
+    translation: "退職する時までに、安田教授はおよそ40年間教鞭を執り続けていることになります。",
+    explanation: "「彼が退職する時までに（By the time he retires）」という未来の時点まで、「およそ40年間教え続けている」という動作の継続を表すので、未来完了進行形 will have been teaching が正解です。has taught は現在完了、had taught は過去完了、will teach は単純な未来を表す形で、未来の時点までの継続を表せません。※ By the time ～ は時を表す副詞節なので、未来のことでも現在形（retires）で表します。",
+    difficulty: "応用", school: "上智大"  },
+
+  { page: 13, no: "13-a", category: "完了形（2）", type: "4choice",
+    question: "<br>Next month John and Mary ( &nbsp; &nbsp; &nbsp; ) in Japan for fifteen years.",
+    choices: ["are", "will be", "have been", "will have been"],
+    answer: "will have been", audioText: "Next month John and Mary will have been in Japan for fifteen years.",
+    translation: "来月でジョンとメアリーは日本に15年間滞在していることになります。",
+    explanation: "「来月」という未来の時点で、「15年間日本にいる」という状態の継続を表すので、未来完了 will have been が正解です。are は現在形、will be は未来の状態、have been は現在完了なので、未来の時点までの継続を表せません。",
+    difficulty: "標準", school: "高崎経済大"  },
+
+  { page: 13, no: "13-b", category: "完了形（2）", type: "4choice",
+    question: "<br>Jane ( &nbsp; &nbsp; &nbsp; ) in L.A. for four years by next July.",
+    choices: ["is", "will be", "will have", "will have been"],
+    answer: "will have been", audioText: "Jane will have been in L.A. for four years by next July.",
+    translation: "来年の7月までに、ジェーンはロサンゼルスに4年間滞在していることになります。",
+    explanation: "「来年の7月までに（by next July）」という未来の基準時までに、「4年間滞在している」という状態の継続を表すので、未来完了 will have been が正解です。is は現在形、will be は未来の状態を表す形で、期間の継続を表せません。will have は後ろに過去分詞が必要で、in L.A. とは続きません。",
+    difficulty: "標準", school: "東京電機大"  },
 
   { page: 13, no: "14-1", category: "完了形（2）", type: "4choice",
     question: "<br>I'll have returned to Japan ( &nbsp; &nbsp; &nbsp; ) this package reaches you.",
@@ -2207,7 +2215,7 @@ const quizDataset = [
     answer: "gets", audioText: "By the time she gets there, it will be nearly dark.",
     translation: "彼女がそこに着く頃には、ほぼ真っ暗になっているでしょう。",
     explanation: "by the time ～ は時を表す副詞節を導くので、未来のことでも現在形を使います。主語 she は三人称単数なので、gets が正解です。get は三単現の s がなく、getting は動詞の形が合わず、will get は副詞節の中では使えません。※ nearly dark は「ほとんど暗い」という意味です。",
-    difficulty: "基礎", school: "慶應義塾大"  },
+    difficulty: "基礎", school: "慶応義塾大"  },
 
   { page: 13, no: "14-5", category: "完了形（2）", type: "4choice",
     question: "<br>I will be back by the time my friend ( &nbsp; &nbsp; &nbsp; ) to see me.",
@@ -2264,7 +2272,7 @@ const quizDataset = [
     answer: "when you have done with it", audioText: "Give the book back to me when you have done with it.",
     translation: "その本の用が済んだら私に返しなさい。",
     explanation: "「～の用が済む」は＜have done with ～＞または＜be done with ～＞で表します。時を表す副詞節を導く接続詞 when の後ろに、＜主語（you）+ 現在完了（have done）+ with it＞を続けて、when you have done with it とします。※ 時を表す副詞節なので、未来の完了を現在完了で表しています。",
-    difficulty: "標準", school: "慶應義塾大"  },
+    difficulty: "標準", school: "慶応義塾大"  },
 
   { page: 13, no: "15-a", category: "完了形（2）", type: "4choice",
     question: "<br>“Can you ( &nbsp; &nbsp; &nbsp; ) me some money ?”<br>“Of course, how much do you need ?”",
@@ -2289,7 +2297,7 @@ const quizDataset = [
     audioText: "Please return the chair as soon as you have done with it.",
     translation: "用が済み次第、その椅子を返してください。",
     explanation: "命令文の動詞 return の目的語として、the chair を置きます。その後に「～し次第」を表す接続詞 as soon as を続け、時を表す副詞節の中は＜主語（you）+ 現在完了（have done）+ with it＞にします。return the chair as soon as you have done with it の語順になります。※ have done with ～ は「～を済ませる」という意味の熟語です。",
-    difficulty: "標準", school: "麗澤大"  },
+    difficulty: "標準", school: "麗沢大"  },
 
   { page: 15, no: "3-1", category: "疑問文（1）", type: "4choice",
     question: "<br>The doctor advised me to sleep ( &nbsp; &nbsp; &nbsp; ) the window open.",
@@ -2338,7 +2346,7 @@ const quizDataset = [
     audioText: "I saw Mary standing there with her hair waving in the wind.",
     translation: "メアリーが髪を風になびかせてそこに立っているのが見えた。",
     explanation: "I saw の後ろは、知覚動詞の構文 ＜see ＋ 目的語（Mary）＋ 現在分詞（standing there）＞ で「メアリーが立っているのが見えた」とします。その後ろに、付帯状況の ＜with ＋ 名詞（her hair）＋ 現在分詞（waving）＞ を置き、「髪を風になびかせて」を表します。髪は自分で「なびく」側（能動の関係）なので、現在分詞 waving を使います。stood（過去形）は、see ＋ O ＋ 原形不定詞／現在分詞の形に合わないため不要語です。",
-    difficulty: "応用", school: "慶應義塾大"  },
+    difficulty: "応用", school: "慶応義塾大"  },
 
   { page: 15, no: 7, category: "疑問文（1）", type: "4choice",
     question: "<br>“( &nbsp; &nbsp; &nbsp; ) do you like Japanese food ?”<br>“I love it.”",
@@ -2545,7 +2553,7 @@ const quizDataset = [
     answer: "requires a good balance between the individual and", audioText: "Social life requires a good balance between the individual and the group.",
     translation: "社会生活には個人と集団の適切な均衡が必要である。",
     explanation: "＜a balance between A and B＞（AとBの均衡）の形です。between の後ろには the individual and the group のように、and で結んだ2つのものが入ります。動詞 requires（～を必要とする）の目的語が a good balance です。したがって、requires a good balance between the individual and の語順になります。",
-    difficulty: "標準", school: "獨協大", added: "2026-11-01"  },
+    difficulty: "標準", school: "独協大", added: "2026-11-01"  },
 
   { page: 17, no: "4-1", category: "疑問文（2）", type: "4choice",
     question: "Why did you come here ?<br>➔ What did you come here ( &nbsp; &nbsp; &nbsp; ) ?<br><small>同意文完成</small>",
@@ -2607,7 +2615,7 @@ const quizDataset = [
     answer: "what it is like", audioText: "I wonder what it is like to pilot a helicopter.",
     translation: "ヘリコプターを操縦するのはどんな気持ちかな。",
     explanation: "wonder の後ろは間接疑問文なので、疑問文の語順にせず ＜what ＋ 主語(it) ＋ be動詞(is) ＋ like＞ の語順で what it is like とします。what は like の目的語です。この it は形式主語で、後ろの to pilot a helicopter（ヘリコプターを操縦すること）を指し、「操縦するのはどんな感じか」という意味になります。",
-    difficulty: "標準", school: "駒澤大"  },
+    difficulty: "標準", school: "駒沢大"  },
 
   { page: 17, no: "5-5", category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I have ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) in the future.<br><small>将来世界がどのようになるのか，まったく見当がつきません。</small>",
@@ -2632,7 +2640,7 @@ const quizDataset = [
     answer: "Her novels describe what the lives of ordinary people were like in the seventeenth", audioText: "Her novels describe what the lives of ordinary people were like in the seventeenth century.",
     translation: "彼女の小説には17世紀における庶民の生活の有り様が描き出されている。",
     explanation: "＜what ～ were like＞（～がどのようであったか）の間接疑問が describe の目的語になります。what the lives of ordinary people were like で「庶民の生活がどのようであったか」となり、in the seventeenth century（17世紀に）を最後に置きます。したがって、Her novels describe what the lives of ordinary people were like in the seventeenth の語順になります。",
-    difficulty: "標準", school: "獨協医科大", added: "2026-11-01", round: 2  },
+    difficulty: "標準", school: "独協医科大", added: "2026-11-01", round: 2  },
 
   { page: 17, no: "8-1", category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I don’t know ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) be home.<br><small>ケビンが何時に帰宅するか分かりません。</small>",
@@ -2704,7 +2712,7 @@ const quizDataset = [
     answer: "will come", audioText: "I wonder when Jane will come back here.",
     translation: "ジェーンはいつここに戻ってくるのかな。",
     explanation: "wonder の後ろの when 節は「いつ～か」という名詞節（間接疑問文）で、副詞節ではありません。そのため「時・条件の副詞節では現在形」のルールは当てはまらず、これからのことは will come と表します。come は主語 Jane（三人称単数）に合わず、coming は動詞単独では述語になれません。comes は確定した予定や習慣を表すため、ここでは will come のほうが適切です。",
-    difficulty: "標準", school: "慶應義塾大"  },
+    difficulty: "標準", school: "慶応義塾大"  },
 
   { page: 17, no: 9, category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) finish his homework in a day?<br><small>彼が宿題を一日で終えられると、なぜ思うのですか。</small>",
@@ -2760,7 +2768,7 @@ const quizDataset = [
     answer: "Who do you think", audioText: "Who do you think will be chosen?",
     translation: "誰が選ばれると思いますか。",
     explanation: "will be chosen の主語を尋ねるので、＜Who do you think ＋ 動詞～?＞ の形にします。Who に do you think が挿入された形になります。Do you think who ～ は疑問詞が文頭にありません。Whom は目的格で、will be chosen の主語になれません。",
-    difficulty: "標準", school: "慶應義塾大"  },
+    difficulty: "標準", school: "慶応義塾大"  },
 
   { page: 17, no: "9-g", category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>How ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) ?<br><small>このお城の維持費はどのくらいだと思いますか。</small>",
@@ -2855,7 +2863,7 @@ const quizDataset = [
     answer: "long", audioText: "How long will it take from here to the station?",
     translation: "ここから駅までどれくらい（時間が）かかりますか。",
     explanation: "所要時間を尋ねるときは、動詞 take と組み合わせて ＜How long will it take ～?＞ を使います。距離を尋ねる How far は、How far is it from here to the station? のように be動詞とともに使うので、take とは合いません。often は頻度、distant は「遠い」という形容詞で、いずれも take と結びつきません。",
-    difficulty: "基礎", school: "獨協大"  },
+    difficulty: "基礎", school: "独協大"  },
 
   { page: 17, no: "12-2", category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) fly from Osaka to Naha?<br><small>大阪から那覇まで飛行機で行くと時間はどれくらいかかりますか。</small>",
@@ -3094,7 +3102,7 @@ const quizDataset = [
     audioText: "The old man was sitting there, with his legs crossed.",
     translation: "その老人は脚を組んでそこに座っていた。",
     explanation: "分詞構文の crossing his legs（脚を組んで）を、付帯状況の ＜with ＋ 名詞 ＋ 過去分詞＞ で書き換えます。脚（his legs）は「組まれる」という受け身の関係なので、過去分詞 crossed を使い、with his legs crossed とします。※ 分詞構文の crossing は、主語（The old man）が自分で動作をするので能動の形です。with の後ろでは名詞（his legs）が主語になるため、受け身に変わります。",
-    difficulty: "標準", school: "國學院大"  },
+    difficulty: "標準", school: "国学院大"  },
 
   { page: 19, no: "7-d", category: "命令文・感嘆文", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>The teacher was standing in front of the blackboard ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>その先生は腕組みをしたまま、黒板の前に立っていた。</small>",
@@ -3169,7 +3177,7 @@ const quizDataset = [
     answer: "for", audioText: "I was late for school this morning.",
     translation: "今朝、私は学校に遅刻した。",
     explanation: "＜be late for ～＞ は「～に遅刻する」という意味の慣用表現で、for が正解です。in と at は、場所や時点を表す前置詞で、late の後ろで「～に遅れる」の意味にはなりません。to は、アメリカ英語では late to school と言うこともありますが、入試では late for school が標準的です。",
-    difficulty: "基礎", school: "獨協大"  },
+    difficulty: "基礎", school: "独協大"  },
 
   { page: 19, no: 11, category: "命令文・感嘆文", type: "rewrite",
     question: "Be ( &nbsp; &nbsp; &nbsp; ) to come to the station at seven.<br><small>必ず7時に駅に来て下さい。</small>",
@@ -3200,7 +3208,7 @@ const quizDataset = [
     answer: "and", audioText: "Go straight for about 10 minutes, and you will see a tall red building on your right.",
     translation: "まっすぐ10分ほど行きなさい、そうすれば右手に赤い高い建物が見えます。",
     explanation: "＜命令文 ＋ , and ～＞ は「～しなさい、そうすれば…」という意味です。「まっすぐ行く」という指示のあとに、「建物が見える」という良い結果が続くので and が入ります。for は「というのは」と理由を加える接続詞で、命令文のあとに続けても意味が通りません。yet は「しかし」、there は副詞で、2つの文をつなげません。",
-    difficulty: "基礎", school: "名古屋外大"  },
+    difficulty: "基礎", school: "名古屋外国語大"  },
 
   { page: 19, no: "13-2", category: "命令文・感嘆文", type: "4choice",
     question: "Get up now, ( &nbsp; &nbsp; &nbsp; ) you’ll be in time for the first train.",
@@ -3240,7 +3248,7 @@ const quizDataset = [
     answer: "or", audioText: "Study very hard, or you will be sorry.",
     translation: "一生懸命勉強しなさい、さもないと後悔することになりますよ。",
     explanation: "＜命令文 ＋ , or ～＞ は「～しなさい、さもないと…」という意味です。「後悔する」という警告が続くので or が正解です。so は「だから」と結果をつなぐ語で、and は「そうすれば」の意味になります。nor は否定の語のあとで「～もまた…ない」を表す語なので、不適切です。",
-    difficulty: "基礎", school: "名古屋外大"  },
+    difficulty: "基礎", school: "名古屋外国語大"  },
 
   { page: 19, no: "14-3", category: "命令文・感嘆文", type: "4choice",
     question: "Hurry up, ( &nbsp; &nbsp; &nbsp; ) you will miss your plane.",
@@ -3375,7 +3383,7 @@ const quizDataset = [
     answer: "That", audioText: "That she believes you is certain.",
     translation: "彼女があなたを信じているのは確かだ。",
     explanation: "she believes you は、S＋V＋O がそろった完全な文なので、「～ということ」を表す接続詞 That が、全体を主語になる名詞節にします。It is certain that she believes you. の that 節を主語にした形です。What は後ろの文に欠けた要素があるときに使うので、不適切です。Whatever は「何を～しても」、Which は「どちら」という意味で、文意に合いません。",
-    difficulty: "基礎", school: "慶應義塾大"  },
+    difficulty: "基礎", school: "慶応義塾大"  },
 
   { page: 19, no: "15-b", category: "命令文・感嘆文", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) she believes you is hard to understand.",
@@ -3407,7 +3415,7 @@ const quizDataset = [
     answer: "Shall", audioText: "Shall I take you to the library?",
     translation: "「図書館までお送りしましょうか。」「ありがとうございます、お願いします。」",
     explanation: "＜Shall I ～?＞ は「（私が）～しましょうか」と相手に申し出る表現で、Shall が正解です。返事の Thank you, please do.（ありがとう、お願いします）も、申し出に応じる内容になっています。Will I ～? は自分の意志を尋ねる形になり、申し出になりません。Must I ～? は「～しなければなりませんか」、Should I ～? は「～すべきですか」と助言を求める言い方で、申し出としてはより Shall I ～? が適切です。",
-    difficulty: "基礎", school: "獨協大"  },
+    difficulty: "基礎", school: "独協大"  },
 
   { page: 21, no: 4, category: "助動詞（1）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) be kind to your children !",
@@ -3520,7 +3528,7 @@ const quizDataset = [
     answer: "show", audioText: "Would you please show me the way to Shibuya Station?",
     translation: "渋谷駅へ行く道を教えていただけませんか。",
     explanation: "「（人に）道を教える」は ＜show ＋ 人 ＋ the way＞ で表します。show me the way to ～ で「～への道を教えてください」となります。take は「連れていく」という意味で、take me the way という形にはなりません。guide は ＜guide ＋ 人 ＋ to ～＞ の形で、the way を続けられません。teach は文法的には成り立ちますが、道を教えるときは show や tell のほうが適切です。",
-    difficulty: "基礎", school: "駒澤大"  },
+    difficulty: "基礎", school: "駒沢大"  },
 
   { page: 21, no: "11-3", category: "助動詞（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) ?<br><small>電子メールの送り方を教えてくれませんか。</small>",
@@ -3582,7 +3590,7 @@ const quizDataset = [
     answer: "in", audioText: "That bus will get her to Osaka in five hours.",
     translation: "あのバスに乗れば、彼女は5時間で大阪に着くでしょう。",
     explanation: "＜in ＋ 時間の長さ＞ は「～かかって、～で」という意味を表し、所要時間を示します。That bus will get her to Osaka in five hours. で「あのバスに乗れば5時間で大阪に着く」となります。at は時刻などの一点を表し、for は「～の間」と継続を表すので、「到着までにかかる時間」の意味になりません。with は「～と一緒に」という意味で、文意に合いません。",
-    difficulty: "基礎", school: "慶應義塾大"  },
+    difficulty: "基礎", school: "慶応義塾大"  },
 
   { page: 21, no: "15-a", category: "助動詞（1）", type: "4choice",
     question: "They met last summer and got married three months ( &nbsp; &nbsp; &nbsp; ).",
@@ -3683,7 +3691,7 @@ const quizDataset = [
     answer: "cannot", audioText: "He cannot be teaching at school now. He is watching TV at home.",
     translation: "彼が今学校で教えているはずがない。彼は家でテレビを見ている。",
     explanation: "＜cannot ＋ be -ing＞ は「～しているはずがない」という強い否定の推量を表します。「彼は家でテレビを見ている」ことが根拠なので、cannot が正解です。can は肯定文では推量の意味で使いません。must は「～しているにちがいない」という逆の意味で、may not は「～していないかもしれない」という弱い推量なので、不適切です。",
-    difficulty: "標準", school: "神戸松蔭女子学院大"  },
+    difficulty: "標準", school: "神戸松蔭大"  },
 
   { page: 23, no: "5-6", category: "助動詞（2）", type: "4choice",
     question: "“Can I have some sweets ? I’m hungry.”<br>“You ( &nbsp; &nbsp; &nbsp; ) be hungry. You’ve just had lunch.”",
@@ -3866,7 +3874,7 @@ const quizDataset = [
     answer: "have written", audioText: "The English of composition is too good. Mariko cannot have written it herself.",
     translation: "作文の英語が上手すぎる。まりこが自分でそれを書いたはずがない。",
     explanation: "＜cannot have ＋ 過去分詞＞ は、「～したはずがない」という過去についての強い否定の推量を表します。「作文の英語が上手すぎる」ことが根拠なので、have written が正解です。cannot have to write という形はなく、cannot be writing は「書いているはずがない」という現在進行の推量です。cannot be written は受け身の形で、herself とも合いません。",
-    difficulty: "標準", school: "京都外語大"  },
+    difficulty: "標準", school: "京都外国語大"  },
 
   { page: 23, no: "11-3", category: "助動詞（2）", type: "4choice",
     question: "The thief ( &nbsp; &nbsp; &nbsp; ) have escaped through this window. It’s much too small.",
@@ -3890,7 +3898,7 @@ const quizDataset = [
     answer: "can’t have done so", audioText: "No, I can't have done so.",
     translation: "「財布をなくしたのですか。」「いいえ、なくしたはずがありません。」",
     explanation: "過去の出来事に対する強い否定の推量は、＜can't have ＋ 過去分詞＞ で表します。lose my wallet の繰り返しを避けるため、代動詞を使った have done so となり、「なくしたはずがない」という意味になります。mustn't have ＋ 過去分詞 という形は存在しません。mustn't は「～してはいけない」という禁止で、can't だけでは過去の内容を表せないので、不適切です。",
-    difficulty: "標準", school: "慶應義塾大"  },
+    difficulty: "標準", school: "慶応義塾大"  },
 
   { page: 23, no: "11-6", category: "助動詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>スクールバスがそんな短時間でそれほど遠くへ行ったはずはありません。</small>",
@@ -4130,7 +4138,7 @@ const quizDataset = [
     answer: "prefer you not to smoke", audioText: "I'd prefer you not to smoke here.",
     translation: "ここではタバコをご遠慮願えませんか。",
     explanation: "I'd は I would の短縮形です。＜would prefer ＋ 人 ＋ not to ＋ 動詞の原形＞ は、「（人）に～してもらいたくない」という意味の、控えめな依頼の表現です。prefer you not to smoke の語順で、丁寧な言い方になります。",
-    difficulty: "基礎", school: "姫路獨協大"  },
+    difficulty: "基礎", school: "姫路独協大"  },
 
   { page: 23, no: "15-c", category: "助動詞（2）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) say anything to him.",
@@ -4170,7 +4178,7 @@ const quizDataset = [
     answer: "might have done", audioText: "I might have done well on yesterday's test, but I don't know the results yet.",
     translation: "昨日のテストはうまくできたかもしれないが、まだ結果がわからない。",
     explanation: "＜might have ＋ 過去分詞＞ は、「（ひょっとすると）～したかもしれない」という過去についての不確かな推量を表します。「まだ結果が分からない」という後半に合うので、might have done が正解です。might do は未来や現在の推量で、yesterday's test と合いません。have done は「うまくできた」と言い切る形で、結果が分からないという後半と矛盾します。will have done は未来完了で、過去のテストの内容に合いません。",
-    difficulty: "標準", school: "関西外語大"  },
+    difficulty: "標準", school: "関西外国語大"  },
 
   { page: 23, no: "16-d", category: "助動詞（2）", type: "4choice",
     question: "“I don’t see Tom. I wonder why he’s late.”<br>“Well, he ( &nbsp; &nbsp; &nbsp; ) his train, or maybe he overslept.”",
@@ -4306,7 +4314,7 @@ const quizDataset = [
     answer: "being built", audioText: "A railway bridge is being built over the river.",
     translation: "川の上に鉄道橋が建設中である。",
     explanation: "「～されているところだ」は、進行形の受け身 ＜be ＋ being ＋ 過去分詞＞ で表します。橋は「建設される」側なので、is being built となります。having built と building は、能動の形で、橋が建設される意味になりません。being building は、受け身の形になっていないので不適切です。",
-    difficulty: "標準", school: "慶應義塾大"  },
+    difficulty: "標準", school: "慶応義塾大"  },
 
   { page: 25, no: "11-2", category: "受動態（1）", type: "4choice",
     question: "At present, many houses ( &nbsp; &nbsp; &nbsp; ) near the station.",
@@ -4465,13 +4473,21 @@ const quizDataset = [
     explanation: "＜take good care of ～＞（～を十分に世話する）の受け身は、of を残した ＜be taken good care of＞ で表します。したがって、He was taken good care of by a young doctor. となります。taken good care は of が欠けており、taken good care with は with が不適切です。took good care of は、was の後ろに過去形を置く形になり、誤りです。",
     difficulty: "標準", school: "八戸工業大"  },
 
-  { page: 25, no: 16, category: "受動態（1）", type: "sort",
+  { page: 25, no: "16-1", category: "受動態（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>While I was ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), I was staring at the people working in the kitchen.<br><small>注文したハンバーガーが出来上がるのを待つ間、私はキッチンで働く人々を見つめていた。</small>",
     words: ["be", "for", "my hamburger", "to", "cooked", "waiting"],
     answer: "waiting for my hamburger to be cooked", audioText: "While I was waiting for my hamburger to be cooked, I was staring at the people working in the kitchen.",
     translation: "注文したハンバーガーが出来上がるのを待つ間、私はキッチンで働く人々を見つめていた。",
     explanation: "「～が…されるのを待つ」は ＜wait for ～ to be ＋ 過去分詞＞ で表します。for my hamburger は不定詞の意味上の主語で、to be cooked（調理される）という受け身の不定詞が続き、「ハンバーガーが出来上がるのを待つ」となります。したがって、waiting for my hamburger to be cooked の語順になります。was waiting は過去進行形で、「待っていた間」を表します。",
     difficulty: "標準", school: "埼玉工業大", added: "2026-12-04"  },
+
+  { page: 25, no: "16-2", category: "受動態（1）", type: "4choice",
+    question: "We arranged for the heavy packages ( &nbsp; &nbsp; &nbsp; ) to our new office by courier.",
+    choices: ["deliver", "delivering", "to deliver", "to be delivered"],
+    answer: "to be delivered", audioText: "We arranged for the heavy packages to be delivered to our new office by courier.",
+    translation: "私たちは、重い荷物を宅配便で新しい事務所に届けてもらうよう手配した。",
+    explanation: "「～が…されるよう手配する」は ＜arrange for ～ to be ＋ 過去分詞＞ で表します。for the heavy packages は不定詞の意味上の主語で、荷物は「届けられる」側なので、受け身の不定詞 to be delivered が正解です。deliver は原形で、不定詞の形になっていません。delivering は動名詞（現在分詞）で、arrange for ～ の後ろに続けられません。to deliver は能動の不定詞で、「荷物が届ける」という意味になってしまい、文意に合いません。",
+    difficulty: "標準", school: "青山学院大", added: "2026-12-05"  },
 
   { page: 27, no: "1-1", category: "受動態（2）", type: "4choice",
     question: "The boy ( &nbsp; &nbsp; &nbsp; ) when he fell off his bicycle.",
@@ -4589,7 +4605,7 @@ const quizDataset = [
    choices: ["poured", "persisted", "run", "caught"], 
    answer: "caught", audioText: "I was caught in a shower on my way home.", translation: "私は家に帰る途中ににわか雨にあいました。", 
    explanation: "「にわか雨にあう」は、＜be caught in a shower＞ で表します。したがって、過去分詞の caught が入ります。poured は「注がれた」、persisted は「固執した」、run は「運営される」という意味で、いずれも in a shower と結びつきません。", 
-   difficulty: "基礎", school: "駒澤大" },
+   difficulty: "基礎", school: "駒沢大" },
 
   { page: 27, no: "7-3", category: "受動態（2）", type: "sort", 
    question: "<small class='instruction-note'>次の語句を並び替えなさい。</small><br>I was ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) home.", 
@@ -4676,7 +4692,7 @@ const quizDataset = [
     answer: "A lot of medical progress has been made since the Japanese scientist died in Africa", audioText: "A lot of medical progress has been made since the Japanese scientist died in Africa.",
     translation: "その日本人科学者がアフリカで命を落としてから，医学は大いに進歩してきた。",
     explanation: "make progress（進歩する）を現在完了形の受動態にした has been made の形です。a lot of medical progress has been made で「医学の大きな進歩がなされてきた」という意味になります。since は「～して以来」で、後ろは過去形 died を使い、since the Japanese scientist died in Africa（その日本人科学者がアフリカで亡くなって以来）となります。したがって、A lot of medical progress has been made since the Japanese scientist died in Africa の語順になります。",
-    difficulty: "応用", school: "獨協医科大", added: "2026-11-02"  },
+    difficulty: "応用", school: "独協医科大", added: "2026-11-02"  },
 
   { page: 27, no: "12-1", category: "受動態（2）", type: "4choice", 
    question: "He was seen ( &nbsp; &nbsp; &nbsp; ) out of the house.", 
@@ -4762,7 +4778,7 @@ const quizDataset = [
    choices: ["be", "being", "has been", "have been"], 
    answer: "have been", audioText: "They are said to have been popular in the country.", translation: "彼らはその国で人気があったと言われている。", 
    explanation: "主節の時制（is：現在）よりも、that 節の時制（were：過去）のほうが前なので、完了不定詞 ＜to have ＋ 過去分詞＞ を使います。したがって、have been が入ります。be と being は、主節と同じ時点を表す形です。has been は、to の後ろに置ける形ではありません。", 
-   difficulty: "標準", school: "国士舘大" },
+   difficulty: "標準", school: "国士館大" },
 
   { page: 27, no: "15-b", category: "受動態（2）", type: "4choice", 
    question: "He is said ( &nbsp; &nbsp; &nbsp; ) very poor when he was young.", 
@@ -4783,7 +4799,7 @@ const quizDataset = [
    choices: ["has been said to be", "is said to be", "was said to be", "is said to have been"], 
    answer: "is said to have been", audioText: "His mother is said to have been a beauty when she was young.", translation: "彼の母親は若い頃美人だったと言われている。", 
    explanation: "＜It is said that S ＋ V＞ を、His mother を主語にして書き換えます。「言われている」のは現在、「美人だった」のはそれより前なので、完了不定詞を使った ＜is said to have been＞ になります。has been said to be は、現在完了の形で、意味が合いません。is said to be は、主節と同じ時点を表す形です。was said to be は、過去に言われていたという意味になります。", 
-   difficulty: "標準", school: "駒澤大" },
+   difficulty: "標準", school: "駒沢大" },
 
   { page: 27, no: "15-e", category: "受動態（2）", type: "sort", 
    question: "<small class='instruction-note'>次の語句を並び替えなさい。</small><br>She is ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) America.", 
@@ -4926,7 +4942,7 @@ const quizDataset = [
     choices: ["Neither can I", "Can’t I either", "Either can’t I", "Neither I can"],
     answer: "Neither can I", audioText: "Neither can I.", translation: "「彼の名前が思い出せません。」「私も思い出せません。」",
     explanation: "否定文 I can’t 〜 を受けて「私も…ない」と言うときは、＜Neither ＋ 助動詞 ＋ 主語＞ の倒置形にします。助動詞は can をそのまま用い、Neither can I となります（＝ I can’t, either.）。Can’t I either は疑問文の形になってしまい、応答にはなりません。Either can’t I は either を文頭に置いた誤りで、Neither I can は倒置されていないため誤りです。",
-    difficulty: "基礎", school: "慶應義塾大" },
+    difficulty: "基礎", school: "慶応義塾大" },
 
   { page: 29, no: "8-7", category: "否定表現（1）", type: "4choice",
     question: "“I can’t speak French.”<br>“( &nbsp; &nbsp; &nbsp; ).”",
@@ -4954,7 +4970,7 @@ const quizDataset = [
     answer: "few", audioText: "She is a lonely woman with few friends.",
     translation: "彼女は友達がほとんどいない、孤独な女性です。",
     explanation: "friends は数えられる名詞の複数形なので、数に使う a few か few を選びます。「孤独な女性」という文脈から、「友達がほとんどいない」という否定的な意味になるので、few が正解です。a few と quite a few は「少しはいる」「かなりいる」という肯定的な意味で、孤独な女性とは合いません。a little と little は数えられない名詞に使う語なので、friends には使えません。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-10-30", round: 2  },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-10-30", round: 2  },
 
   { page: 29, no: "10-3", category: "否定表現（1）", type: "4choice",
     question: "Don't speak ill of ( &nbsp; &nbsp; &nbsp; ) behind their backs.",
@@ -4962,7 +4978,7 @@ const quizDataset = [
     answer: "others", audioText: "Don't speak ill of others behind their backs.",
     translation: "他人の陰口を言ってはいけません。",
     explanation: "「他人」を表す名詞は others で、speak ill of others で「他人の悪口を言う」という意味になります。the other は「（2つ［2人］のうちの）もう一方」、other は単独の名詞としては使えず（others と複数形にする必要があります）、some other は後ろに名詞が必要です。",
-    difficulty: "基礎", school: "駒澤大", added: "2026-11-28"  },
+    difficulty: "基礎", school: "駒沢大", added: "2026-11-28"  },
 
   { page: 29, no: "10-4", category: "否定表現（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>She was ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>彼女はいつも級友たちに悪口を言われていた。<span class='fuyou-note'>〔1語不要〕</span></small>",
@@ -4998,7 +5014,7 @@ const quizDataset = [
     answer: "little", audioText: "There is little time for argument, I'm afraid.",
     translation: "残念ですが、議論の時間はほとんどありません。",
     explanation: "time は数えられない名詞なので、a little か little を選びます。I’m afraid（残念ですが）とあり、「議論の時間はほとんどない」という否定的な意味になるので、little が正解です。a little は「少しはある」という肯定的な意味で、文意に合いません。a few、few、quite a few は数えられる名詞に使う語なので、time には使えません。",
-    difficulty: "基礎", school: "慶應義塾大", added: "2026-10-30", round: 2  },
+    difficulty: "基礎", school: "慶応義塾大", added: "2026-10-30", round: 2  },
 
   { page: 29, no: "11-4", category: "否定表現（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>We ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) .<br><small>ラテン語を勉強しても使う機会がほとんどない。</small>",
@@ -5020,7 +5036,7 @@ const quizDataset = [
     choices: ["Not", "Nothing", "Little", "Few"],
     answer: "Little", audioText: "Little did I dream of my success in this business.", translation: "このビジネスで自分が成功するなどとは少しも夢にも思わなかった。",
     explanation: "動詞 dream（of）を修飾して「少しも〜ない」を表す準否定の副詞 Little が文頭に出た倒置構文で、後ろは ＜did ＋ I ＋ dream＞ と疑問文の語順になります。Not は Not once did I 〜 のように語句を伴えば文頭に出せますが、Not did I 〜 の形は作れません。Nothing は「何も〜ない」という名詞で、すでに of my success という語句が続いているため入りません。Few は数についての語で、動詞 dream を修飾する副詞としては使えません。",
-    difficulty: "標準", school: "慶應義塾大・改" },
+    difficulty: "標準", school: "慶応義塾大・改" },
 
   { page: 29, no: "12-3", category: "否定表現（1）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) did I dream of a letter coming from my father since I hadn’t heard from him for years.",
@@ -5041,7 +5057,7 @@ const quizDataset = [
     words: ["woman", "that", "marry", "I imagine", "that mysterious", "I was to"],
     answer: "I imagine that I was to marry that mysterious woman", audioText: "Little did I imagine that I was to marry that mysterious woman at that time.", translation: "その時は、あの神秘的な女性と結婚するなどとは夢にも思わなかった。",
     explanation: "文頭の Little did に続けて、＜主語 I ＋ 動詞の原形 imagine＞ を置きます（did があるので imagine は原形）。imagine の内容を表す that 節の中は、＜be to ＋ 動詞の原形＞（運命を表す「〜する運命である」）の過去形で ＜I was to marry that mysterious woman＞ とします。that mysterious woman の that は「あの」を表す指示形容詞で、接続詞の that とは別の働きです。",
-    difficulty: "応用", school: "麗澤大" },
+    difficulty: "応用", school: "麗沢大" },
 
   { page: 29, no: "12-a", category: "否定表現（1）", type: "rewrite",
     question: "I never imagined that he would be killed.<br>➔ Never ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) that he would be killed.<br><small>同意文完成</small>",
@@ -5092,7 +5108,7 @@ const quizDataset = [
     answer: "being", audioText: "Far from being satisfied with the results, the coach demanded further effort from the players.",
     translation: "その結果に満足するどころか、コーチは選手たちにさらなる努力を求めた。",
     explanation: "far from ～ は「～どころか、決して～ではない」という意味です。この from は前置詞なので、後ろには名詞か動名詞が続き、Far from being satisfied となります。not being を入れると「満足していないどころか」となり、意味が逆になって、さらなる努力を求めた文脈に合いません。having は having satisfied の形になり、受け身を表す been が必要です。to being は、前置詞 from の後ろに to を重ねることになり、誤りです。",
-    difficulty: "標準", school: "上智大（改）", added: "2026-10-28" },
+    difficulty: "標準", school: "上智大・改", added: "2026-10-28" },
 
   { page: 29, no: "14-4", category: "否定表現（1）", type: "rewrite",
     question: "He is far from a gentleman.<br>➔ He is ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) a gentleman.<br><small>同意文完成</small>",
@@ -5128,7 +5144,7 @@ const quizDataset = [
     answer: "the last thing", audioText: "In this cold weather, the last thing I want to do is go for a swim in the river.",
     translation: "この寒い天候では、川へ泳ぎに行くのは私が最もしたくないことだ。",
     explanation: "the last thing ＋ S ＋ V は「最も～しそうにないこと」「決して～したくないこと」という意味で、I want to do の前には関係代名詞 that が省略されています。what や all でも I want to do is ～ の形は文法的には成り立ちますが、「寒い天候なのに川で泳ぎたい」という意味になり、文脈に合いません。the first thing は「最初にしたいこと」で、これも文脈に合いません。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-10-27" },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-10-27" },
 
   { page: 31, no: 1, category: "否定表現（2）", type: "4choice",
     question: "I didn’t recognize ( &nbsp; &nbsp; &nbsp; ) of the guests except for the two sitting in the back row.",
@@ -5437,7 +5453,7 @@ const quizDataset = [
     answer: "at no time did she feel that", audioText: "At no time did she feel that the plan was in danger of failing.",
     translation: "彼女はその計画が失敗する危険にあるとは一度も思わなかった。",
     explanation: "「一度も〜ない」を表す At no time を文頭に置き、直後を倒置（＜did ＋ 主語 she ＋ 動詞の原形 feel＞）にします。そのあとに that 節（〜ということ）をつなげて、At no time did she feel that the plan was in danger of failing. の順になります。in danger of -ing は「〜する危険がある」の意味です。",
-    difficulty: "応用", school: "慶應義塾大" },
+    difficulty: "応用", school: "慶応義塾大" },
 
   { page: 31, no: "16-j", category: "否定表現（2）", type: "sort",
     question: "<small class='instruction-note'>次の語句を並び替えなさい。</small><br>At ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) been playing such a significant role as today in the world.",
@@ -5454,7 +5470,7 @@ const quizDataset = [
     answer: "no", audioText: "On no account should you leave the door unlocked while driving.",
     translation: "運転中にドアのカギを開けたままにしてはいけない。",
     explanation: "「決して〜ない」を表す慣用表現 ＜On no account＞ を使います。否定の副詞句が文頭に出たため、後ろが should you leave と倒置になっています。good / every / some は否定の意味を持たないので、倒置を起こす文頭の否定語句にならず、この文には合いません。",
-    difficulty: "応用", school: "慶應義塾大" },
+    difficulty: "応用", school: "慶応義塾大" },
 
   { page: 31, no: "16-l", category: "否定表現（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>On ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) the secret to anyone.<br><small>どんなことがあっても、その秘密を誰にも明かしてはならない。</small>",
@@ -5470,7 +5486,7 @@ const quizDataset = [
     answer: "on no account should you open this door", audioText: "On no account should you open this door.",
     translation: "いかなる理由があっても、このドアを開けてはならない。",
     explanation: "「どんな理由があっても〜ない」を表す On no account を文頭に置き、直後を ＜should ＋ 主語 you ＋ 動詞の原形 open＞ の倒置にします。そのあとに目的語 this door を続けて、On no account should you open this door. の順になります。should は「〜すべきだ」の意味で、否定の文頭語句と組んで「〜してはならない」という強い禁止を表します。",
-    difficulty: "応用", school: "慶應義塾大" },
+    difficulty: "応用", school: "慶応義塾大" },
 
   { page: 31, no: "16-n", category: "否定表現（2）", type: "4choice",
     question: "On no account ( &nbsp; &nbsp; &nbsp; ) to leave the building during an emergency without telling a staff member.",
@@ -5564,7 +5580,7 @@ const quizDataset = [
     words: ["will", "to", "this bus", "you", "take"],
     answer: "this bus will take you to", audioText: "This bus will take you to the center of the city.", translation: "このバスに乗れば街の中心部まで行けます。",
     explanation: "無生物主語構文 ＜主語（乗り物など）＋ take ＋ 人 ＋ to 場所＞（〜に乗れば…へ行ける）の形です。This bus will take you to the center of the city. の順になります。ここでは will take ＋ you の後ろに前置詞 to を置いて、到着する場所を示します。",
-    difficulty: "基礎", school: "西南女学院・改" },
+    difficulty: "基礎", school: "西南女学院大・改" },
 
   { page: 33, no: 4, category: "不定詞（1）", type: "rewrite",
     question: "Bob asked Jack to lend him fifty dollars because he was running ( &nbsp; &nbsp; &nbsp; ) of money.<br><small>ボブはお金が足りなくなったので，ジャックに50ドル貸してくれるよう頼んだ。</small>",
@@ -5577,7 +5593,7 @@ const quizDataset = [
     choices: ["bringing", "taking", "to bring", "to take"],
     answer: "to take", audioText: "Don't forget to take your umbrella when you leave here.", translation: "ここを出るときに傘を持っていくのを忘れないでください。",
     explanation: "「これから〜することを忘れない」は ＜forget ＋ to do＞ を使い、Don’t forget to take 〜 で「〜するのを忘れないで」となります。forget ＋ -ing は「〜したことを忘れる」の意味で、これから持っていく話には合いません。また、when you leave here（ここを離れるとき）とあるので、「持っていく」は bring ではなく take のほうが適切です。",
-    difficulty: "標準", school: "慶應義塾大" },
+    difficulty: "標準", school: "慶応義塾大" },
 
   { page: 33, no: "5-2", category: "不定詞（1）", type: "4choice",
     question: "I forgot ( &nbsp; &nbsp; &nbsp; ) my dictionary, so I couldn’t check my spelling.",
@@ -5648,7 +5664,7 @@ const quizDataset = [
     answer: "It will be very difficult to finish this work in a few days", audioText: "It will be very difficult to finish this work in a few days.",
     translation: "この仕事を数日中に終えることは、たいへん難しいだろう。",
     explanation: "＜It is ＋ 形容詞 ＋ to 不定詞＞ の形で、形式主語 It が to 以下を指し、「～することは…だ」の意味になります。It will be very difficult で「たいへん難しいだろう」とし、to finish this work（この仕事を終えること）と in a few days（数日中に）を続けます。したがって It will be very difficult to finish this work in a few days. の語順になります。",
-    difficulty: "標準", school: "金沢工大", added: "2026-10-31", round: 2  },
+    difficulty: "標準", school: "金沢工業大", added: "2026-10-31", round: 2  },
 
   { page: 33, no: "8-5", category: "不定詞（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I had no difficulty in finding his new house.<br>➔ ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) his new house.<br><small>同意文完成</small>",
@@ -5676,7 +5692,7 @@ const quizDataset = [
     question: "He was stupid to make such a mistake.<br>➔ It was stupid ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) make such a mistake.<br><small>同意文完成</small>",
     blankCount: 3, answer: ["of", "him", "to"], audioText: "It was stupid of him to make such a mistake.", translation: "そんな間違いをするなんて彼は愚かだった。",
     explanation: "＜人 ＋ be ＋ 性質を表す形容詞 ＋ to do＞（〜するなんて人は…だ）の文は、仮主語 It を使って ＜It is ＋ 形容詞 ＋ of ＋ 人 ＋ to do＞ に書き換えられます。stupid（愚かな）は人の性質を表すので、意味上の主語には of を使います。It was stupid of him to make such a mistake. となり、空欄に入る語は順に of / him / to です。",
-    difficulty: "標準", school: "東京外語大" },
+    difficulty: "標準", school: "東京外国語大" },
 
   { page: 33, no: "10-4", category: "不定詞（1）", type: "4choice",
     question: "It was ( &nbsp; &nbsp; &nbsp; ) of you to advise me.",
@@ -5713,7 +5729,7 @@ const quizDataset = [
     answer: "cost", audioText: "Computer supplies are very expensive in Japan. Even this cable cost me 6,000 yen.",
     translation: "日本ではコンピューター用品はとても高い。このケーブルでさえ、6,000円もした。",
     explanation: "＜cost ＋ 人 ＋ 金額＞は「人に（金額）がかかる」という意味で、主語には物や事柄を使います。this cable が主語なので、cost が正解です。paid は人が支払う場合に使う語で、「物が人に支払う」という意味にはなりません。charged は、店などが客に代金を請求するときの語で、主語が this cable では合いません。owed は「～に借りがある」という意味で、文意に合いません。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-11-07"  },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-11-07"  },
 
   { page: 33, no: "11-3", category: "不定詞（1）", type: "rewrite",
     question: "That book ( &nbsp; &nbsp; &nbsp; ) me 1,000 yen.<br><small>その本を買うのに千円かかった。</small>",
@@ -5782,7 +5798,7 @@ const quizDataset = [
     choices: ["had tested her eyes", "had her eyes test", "had her eyes testing", "had her eyes tested"],
     answer: "had her eyes tested", audioText: "Lucy had her eyes tested yesterday, and she needs glasses.", translation: "ルーシーは昨日目の検査をしてもらったが、メガネが必要だ。",
     explanation: "「（専門家に）目の検査をしてもらう」は、＜have one’s eyes tested＞（have ＋ O ＋ 過去分詞）の形で表します。her eyes は「検査される」側なので、過去分詞 tested を使います。had tested her eyes は「自分で検査した」という意味になり、「してもらった」の意味にはなりません。had her eyes test は原形、had her eyes testing は現在分詞で、受け身の関係に合いません。",
-    difficulty: "基礎", school: "慶應義塾大" },
+    difficulty: "基礎", school: "慶応義塾大" },
 
   { page: 33, no: "11-e", category: "不定詞（1）", type: "sort",
     question: "<small class='instruction-note'>次の語句を並び替えなさい。</small><br> ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) my teacher.",
@@ -5916,7 +5932,7 @@ const quizDataset = [
     words: ["impossible", "them", "it", "for", "made"],
     answer: "made it impossible for them", audioText: "The fog made it impossible for them to find the way out of the woods.", translation: "霧のために彼らは森から抜け出す道を見つけることができなかった。",
     explanation: "＜make it impossible for ＋ 人 ＋ to do＞（人が〜するのを不可能にする）の構文です。無生物主語（The fog）に made、仮目的語 it、補語 impossible、意味上の主語 for them の順に続け、The fog made it impossible for them to find the way out of the woods. となります。",
-    difficulty: "標準", school: "昭和薬科大改" },
+    difficulty: "標準", school: "昭和薬科大・改" },
 
   { page: 33, no: "16-b", category: "不定詞（1）", type: "sort",
     question: "<small class='instruction-note'>次の語句を並び替えなさい。</small><br>The railroad accident ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) to reach the station on time.",
@@ -5987,7 +6003,7 @@ const quizDataset = [
     answer: "what", audioText: "He doesn’t know what to open it with.",
     translation: "彼は何を使ってそれを開ければよいのかわからない。",
     explanation: "open it with ～（～を使ってそれを開ける）の with の目的語にあたる語が、疑問詞として前に出た形です。what to open it with（何を使ってそれを開ければよいか）となり、with を後ろに残します。how と when は、with の後ろに目的語がなくなるので、文として成り立ちません。who は「だれ」という意味で、「何を使って」という意味に合いません。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-11-03"  },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-11-03"  },
 
   { page: 35, no: "3-a", category: "不定詞（2）", type: "4choice",
     question: "I looked for something ( &nbsp; &nbsp; &nbsp; ).",
@@ -6008,7 +6024,7 @@ const quizDataset = [
     choices: ["to write", "to write on", "to write with", "to write for"],
     answer: "to write with", audioText: "Can you lend me something to write with? I don't have a pen.", translation: "何か書くもの（筆記用具）を貸してくれませんか。ペンを持っていません。",
     explanation: "「ペンで書く」は write with a pen のように、道具を表す前置詞 with を使います。something to write with で「書くための道具（筆記用具）」となり、ペンを持っていないという文脈にも合います。to write on は「書くための紙」という意味になります。to write だけでは前置詞が足りず、to write for は「〜のために書く」の意味になり、どちらも不適切です。",
-    difficulty: "標準", school: "神戸松蔭女子学院大" },
+    difficulty: "標準", school: "神戸松蔭大" },
 
   { page: 35, no: "3-d", category: "不定詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I want ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>このパンを切るナイフが欲しい。</small>",
@@ -6189,7 +6205,7 @@ const quizDataset = [
     answer: "to", audioText: "Would you like to come to my party? I’d love to, but I’m afraid I can’t.",
     translation: "「私のパーティーに来ませんか。」「ぜひ行きたいのですが、あいにく行けないのです。」",
     explanation: "I’d love to ～ は「ぜひ～したい」という意味の表現で、ここでは to の後ろの come to your party が、前の文と重なるため省略されています。このように、不定詞の to だけを残して、くり返しになる動詞以下を省略した形を代不定詞といいます。したがって、to が正解です。in、with、do は、love の後ろに置いても、to 不定詞の代わりにならず、文として成り立ちません。",
-    difficulty: "基礎", school: "関西外大", added: "2026-11-06", round: 2  },
+    difficulty: "基礎", school: "関西外国語大", added: "2026-11-06", round: 2  },
 
   { page: 35, no: "6-b", category: "不定詞（2）", type: "4choice",
     question: "I took part in the political campaign though my father told me ( &nbsp; &nbsp; &nbsp; ).",
@@ -6316,7 +6332,7 @@ const quizDataset = [
     answer: "got", audioText: "Jane got her daughter to cook their supper yesterday.", 
     translation: "ジェーンは昨日、娘に夕食を作らせた（作ってもらった）。",
     explanation: "＜have ＋ 人 ＋ 原形不定詞（cook）＞（人に〜させる、〜してもらう）を、to 不定詞を伴う ＜get ＋ 人 ＋ to do＞ に書き換えます。過去の文なので got が入ります。let と made は原形不定詞をとる動詞で、helped は「手伝った」という別の意味になってしまいます。",
-    difficulty: "標準", school: "佛教大" },
+    difficulty: "標準", school: "仏教大" },
 
   { page: 35, no: "9-a", category: "不定詞（2）", type: "4choice",
     question: "Your help will enable ( &nbsp; &nbsp; &nbsp; ) the job soon.",
@@ -6593,7 +6609,7 @@ const quizDataset = [
     answer: "a cup of coffee will make you feel better", audioText: "A cup of coffee will make you feel better.", 
     translation: "コーヒーを一杯飲んだら、気分が良くなりますよ。",
     explanation: "無生物主語 ＜A cup of coffee＞ を主語にして、＜make ＋ 目的語 ＋ 原形不定詞＞（〜にさせる）につなげます。feel に better（気分が良い）を続け、A cup of coffee will make you feel better. の順に並べます。",
-    difficulty: "標準", school: "慶應義塾大" },
+    difficulty: "標準", school: "慶応義塾大" },
 
   { page: 35, no: "13-1", category: "不定詞（2）", type: "4choice",
     question: "This is the first time I've heard him ( &nbsp; &nbsp; &nbsp; ), and I hope it is the last.",
@@ -6625,7 +6641,7 @@ const quizDataset = [
     answer: "a leaf might have been heard to fall", audioText: "The night was so quiet that even a leaf might have been heard to fall.",
     translation: "木の葉が一枚落ちても聞こえるほど静かな夜でした。",
     explanation: "「～が…するのが聞こえる」は hear ＋ 目的語 ＋ 動詞の原形 ですが、これを受け身にすると、原形が to 不定詞に変わり、＜be heard to ＋ 動詞の原形＞ になります。「～したかもしれない」は might have ＋ 過去分詞 で表すので、a leaf might have been heard to fall（木の葉が落ちるのが聞こえたかもしれない）となります。したがって The night was so quiet that even a leaf might have been heard to fall. の語順になります。",
-    difficulty: "応用", school: "獨協大", added: "2026-10-31", round: 2  },
+    difficulty: "応用", school: "独協大", added: "2026-10-31", round: 2  },
 
   { page: 35, no: "14-1", category: "不定詞（2）", type: "4choice",
     question: "I saw Kyoko ( &nbsp; &nbsp; &nbsp; ) out of the city hall.",
@@ -6697,7 +6713,7 @@ const quizDataset = [
     answer: "allow", audioText: "This medicine will allow you to sleep well.", 
     translation: "この薬を飲めば、よく眠れるようになるでしょう。（この薬はあなたがよく眠ることを可能にするでしょう。）",
     explanation: "If 節を使った文を、無生物主語を使った ＜allow ＋ 目的語 ＋ to 不定詞＞（〜のおかげで…できる）の構文に書き換えます。This medicine will allow you to sleep well. は、「この薬はあなたがよく眠ることを可能にする」という意味です。fail は fail to do の形、keep は keep ＋ 人 ＋ from -ing の形で使う動詞で、どちらもこの文には合いません。",
-    difficulty: "標準", school: "佛教大" },
+    difficulty: "標準", school: "仏教大" },
 
   { page: 35, no: "16-e", category: "不定詞（2）", type: "4choice",
     question: "Do your parents permit you ( &nbsp; &nbsp; &nbsp; ) up late?",
@@ -6705,7 +6721,7 @@ const quizDataset = [
     answer: "to stay", audioText: "Do your parents permit you to stay up late?", 
     translation: "ご両親はあなたが夜遅くまで起きているのを許可していますか。",
     explanation: "permit は ＜permit ＋ 目的語 ＋ to 不定詞＞ の形で「人に〜することを許可する」を表します。Do your parents permit you to stay up late? となります（stay up late は「夜更かしする」）。permit は原形不定詞をとらないので stay は誤りで、staying と have stayed も、この形には使えません。",
-    difficulty: "基礎", school: "慶應義塾大・改" },
+    difficulty: "基礎", school: "慶応義塾大・改" },
 
   { page: 35, no: "16-f", category: "不定詞（2）", type: "4choice",
     question: "The doorman did not ( &nbsp; &nbsp; &nbsp; ) me to enter the theater.",
@@ -6729,7 +6745,7 @@ const quizDataset = [
     answer: "to live in", audioText: "This city is hard to live in.", 
     translation: "この都市は住みにくい。",
     explanation: "＜主語 ＋ be ＋ 形容詞 ＋ to do＞（主語は〜するのが…だ）の構文です。主語の This city は、live in this city の目的語にあたり、to 不定詞の後ろに it を残してはいけません。したがって to live in が入ります。living in は不定詞の形になっておらず、to live in it は目的語の it が重複しています。so that you may live in it は「あなたがそこに住めるように」という目的の節で、文意に合いません。",
-    difficulty: "標準", school: "獨協大" },
+    difficulty: "標準", school: "独協大" },
 
   { page: 37, no: "1-2", category: "不定詞（3）", type: "4choice",
     question: "Wendy is hard to ( &nbsp; &nbsp; &nbsp; ). Everyone seems to avoid her.",
@@ -6792,7 +6808,7 @@ const quizDataset = [
     blankCount: 2, answer: ["enough", "to"], audioText: "He was kind enough to show me the way to the station.", 
     translation: "彼は親切にも駅までの道を案内してくれた。",
     explanation: "副詞 kindly（親切にも〜してくれた）を使った文を、＜形容詞（kind）＋ enough ＋ to 不定詞＞（親切にも〜してくれる）の構文に書き換えます。He was kind enough to show me the way to the station. となり、空欄に入る語は順に enough / to です。",
-    difficulty: "基礎", school: "獨協大" },
+    difficulty: "基礎", school: "独協大" },
 
   { page: 37, no: "3-6", category: "不定詞（3）", type: "rewrite",
     question: "A gentleman was so kind that he took me to the station.<br>➔ A gentleman was kind ( &nbsp; &nbsp; &nbsp; ) to take me to the station.<br><small>同意文完成</small>",
@@ -6887,7 +6903,7 @@ const quizDataset = [
     answer: "seems to want to leave Toronto but Nancy doesn't", audioText: "Frank seems to want to leave Toronto but Nancy doesn't.",
     translation: "フランクはトロントをはなれたがっているように思われるが、ナンシーはそうではない。",
     explanation: "「～するように思われる」は ＜seem to ＋ 動詞の原形＞ で表します。Frank seems to want to leave Toronto で「フランクはトロントを離れたがっているようだ」となり、but のあとに Nancy doesn't をつなぎます。doesn't の後ろには、前半と同じ want to leave Toronto が省略されています。",
-    difficulty: "標準", school: "獨協大", added: "2026-10-31"  },
+    difficulty: "標準", school: "独協大", added: "2026-10-31"  },
 
   { page: 37, no: "5-1", category: "不定詞（3）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) next Friday.<br><small>来週金曜日の誕生パーティーに是非来てくださいね。</small>",
@@ -6910,7 +6926,7 @@ const quizDataset = [
     blankCount: 2, answer: ["to", "be"], audioText: "My grandmother lived to be eighty.", 
     translation: "私の祖母は80歳まで生きた。",
     explanation: "不定詞の結果用法 ＜live to be ＋ 年齢＞ で、「〜歳まで生きる（生きて〜歳になる）」という意味を表します。My grandmother lived to be eighty. となり、空欄に入る語は順に to / be です。（※ 結果用法には、grow up to be ～（成長して〜になる）や wake up to find ～（目覚めると〜だった）などもあります。）",
-    difficulty: "基礎", school: "慶應義塾大" },
+    difficulty: "基礎", school: "慶応義塾大" },
 
   { page: 37, no: "8-a", category: "不定詞（3）", type: "4choice",
     question: "He grew up ( &nbsp; &nbsp; &nbsp; ) a very reliable man.",
@@ -7114,7 +7130,7 @@ const quizDataset = [
     answer: "is a person you can rely on in times of trouble", audioText: "She is a person you can rely on in times of trouble.",
     translation: "彼女は困ったときに頼りになる人だ。",
     explanation: "「頼りになる人」は、a person (whom) you can rely on のように、目的格の関係代名詞を省略した形で表します。rely on ～ は「～を頼る」という意味で、on の目的語が a person なので、on は文の後ろ側に残ります。「困ったときに」は in times of trouble で表します。したがって She is a person you can rely on in times of trouble. の語順になります。",
-    difficulty: "標準", school: "実践女大", added: "2026-10-31"  },
+    difficulty: "標準", school: "実践女子大", added: "2026-10-31"  },
 
   { page: 37, no: "15-1", category: "不定詞（3）", type: "rewrite",
     question: "She speaks German, not to ( &nbsp; &nbsp; &nbsp; ) English.<br><small>彼女は英語は言うまでもなく、ドイツ語も話せる。</small>",
@@ -7136,7 +7152,7 @@ const quizDataset = [
     answer: "Don’t mention it.", audioText: "Don't mention it.", 
     translation: "「手伝ってくれて本当にありがとう。」「どういたしまして。」",
     explanation: "感謝の言葉への応答を選ぶ問題です。Don’t mention it. は「礼には及びません、どういたしまして」という意味の定番表現です（直訳は「そのことは口にしないでください」）。Congratulations. はお祝いの言葉で、That’s very kind of you. は相手の親切に対するお礼の言葉なので、ここでは応答になりません。Many thanks. は感謝の言葉なので、お礼に対する返事としては不自然です。",
-    difficulty: "基礎", school: "駒澤大" },
+    difficulty: "基礎", school: "駒沢大" },
 
   { page: 37, no: "16-a", category: "不定詞（3）", type: "rewrite",
     question: "She was kind enough to take me to the hospital.<br>➔ She was so ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) take me to the hospital.<br><small>同意文完成</small>",
@@ -7174,7 +7190,7 @@ const quizDataset = [
     blankCount: 1, answer: ["swimming"], audioText: "The polar bear enjoyed swimming in the pool.", 
     translation: "北極クマはプールの中で泳いで遊んでいた。",
     explanation: "enjoy は目的語に動名詞（-ing）だけをとり、to 不定詞はとれない動詞です。enjoy swimming で「泳ぐのを楽しむ」となり、The polar bear enjoyed swimming in the pool. となります。空欄には swim の動名詞形 swimming が入ります。",
-    difficulty: "基礎", school: "神戸松陰女子学院" },
+    difficulty: "基礎", school: "神戸松蔭大" },
 
   { page: 39, no: 3, category: "動名詞（1）", type: "rewrite",
     question: "Nancy is good ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) Japanese.<br><small>ナンシーは日本語を話すのがうまい。</small>",
@@ -7521,7 +7537,7 @@ const quizDataset = [
     answer: "We talked him into going to a dance", audioText: "We talked him into going to a dance.",
     translation: "私たちは彼を説得して、とうとうダンス・パーティーに行かせた。",
     explanation: "＜talk ＋ 人 ＋ into ～ing＞は「人を説得して～させる」という意味の表現で、前置詞 into の後ろには動名詞を置きます。We talked him into going to a dance. で、「私たちは彼を説得してダンス・パーティーに行かせた」となります。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-11-11"  },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-11-11"  },
 
   { page: 39, no: "16-2", category: "動名詞（1）", type: "4choice",
     question: "She finally talked her husband ( &nbsp; &nbsp; &nbsp; ) buying a new hybrid car.",
@@ -7752,7 +7768,7 @@ const quizDataset = [
     answer: "on keeping the window open", audioText: "It was very cold, but Jim insisted on keeping the window open.",
     translation: "とても寒かったけれど，ジムは窓を開けておくべきだと言い張った。",
     explanation: "「～することを強く主張する」は ＜insist on ～ing＞ で表します。on は前置詞なので、後ろには動名詞 keeping が続きます。「窓を開けておく」は ＜keep ＋ O ＋ C＞（O を C の状態にしておく）の形で、keeping the window open の順になります。It was very cold, but Jim insisted on keeping the window open. の順に並べます。",
-    difficulty: "標準", school: "駒澤大・改", added: "2026-11-28"  },
+    difficulty: "標準", school: "駒沢大・改", added: "2026-11-28"  },
 
   { page: 41, no: "10-2", category: "動名詞（2）", type: "rewrite",
     question: "He insists ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) attending the party.<br><small>彼は私がパーティに出席するべきだと主張する。</small>",
@@ -7913,7 +7929,7 @@ const quizDataset = [
     blankCount: 1, answer: ["prevented", "kept", "stopped"], audioText: "Poverty prevented him from going to university.", 
     translation: "貧しかったため、彼は大学に行くことができなかった。",
     explanation: "理由を表す副詞節（As he was poor）を、無生物主語 Poverty（貧困）に変えて、＜prevent ＋ O ＋ from -ing＞ で書き換えます。過去の出来事なので、過去形の prevented が入ります。Poverty prevented him from going to university. となります。（※ kept や stopped も同じ形をとり、同じ意味になります。）",
-    difficulty: "基礎", school: "駒澤大" },
+    difficulty: "基礎", school: "駒沢大" },
 
   { page: 41, no: "13-5", category: "動名詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>The rain ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>雨のため，私は外出できなかった。</small>",
@@ -8063,7 +8079,7 @@ const quizDataset = [
     answer: "no knowing what will happen", audioText: "There is no knowing what will happen tomorrow.", 
     translation: "明日何が起こるかは分からない。",
     explanation: "＜There is no -ing＞（〜することはできない）を使い、「何が起こるか分からない」を表します。There is のあとに no knowing を置き、間接疑問を導く what will happen を続けて、There is no knowing what will happen tomorrow. の順に並べます。",
-    difficulty: "基礎", school: "国士舘大" },
+    difficulty: "基礎", school: "国士館大" },
 
   { page: 41, no: "15-3", category: "動名詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>There is ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) next.<br><small>彼女が次に何をするのか誰にもわからない。</small>",
@@ -8284,7 +8300,7 @@ const quizDataset = [
     answer: "opposed", audioText: "People in the neighborhood opposed the decision to build a noisy factory near their homes.", 
     translation: "近所の人々は自らの家の近くに騒がしい工場を建てるという決定に反対した。",
     explanation: "oppose は「〜に反対する」という意味の他動詞で、直接目的語（the decision）をとれます。したがって、過去形の opposed が入ります。他の選択肢は、deposited が「預けた」、regained が「取り戻した」、assigned が「割り当てた」という意味で、文意に合いません。",
-    difficulty: "基礎", school: "獨協大" },
+    difficulty: "基礎", school: "独協大" },
 
   { page: 41, no: "18-g", category: "動名詞（2）", type: "4choice",
     question: "Some conservative lawmakers are ( &nbsp; &nbsp; &nbsp; ) to all forms of birth control.",
@@ -8332,7 +8348,7 @@ const quizDataset = [
     answer: "visit", audioText: "I suggested that she visit the art museum after lunch.",
     translation: "私は彼女に、昼食後に美術館を訪れてはどうかと提案した。",
     explanation: "「～してはどうか」という提案を表す suggest の後ろの that 節では、動詞は＜(should) ＋ 原形＞ の形になり、should が省略されて原形 visit が残ります。is visiting、will visit、will have visited は、いずれも that 節の動詞が原形になっていないので誤りです。",
-    difficulty: "標準", school: "駒澤大", added: "2026-11-28"  },
+    difficulty: "標準", school: "駒沢大", added: "2026-11-28"  },
 
   { page: 41, no: "19-3", category: "動名詞（2）", type: "4choice",
     question: "The doctor suggested that her patient ( &nbsp; &nbsp; &nbsp; ) so much.",
@@ -8624,7 +8640,7 @@ const quizDataset = [
     answer: "The greenhouse destroyed by the typhoon should be repaired immediately", audioText: "The greenhouse destroyed by the typhoon should be repaired immediately.",
     translation: "その台風によって壊された温室は、すぐに修繕されるべきだ。",
     explanation: "過去分詞 destroyed は、by the typhoon を伴って the greenhouse を後ろから修飾します（「台風によって壊された温室」）。述語は should be repaired（修繕されるべきだ）で、immediately（すぐに）を最後に置きます。したがって、The greenhouse destroyed by the typhoon should be repaired immediately の語順になります。",
-    difficulty: "標準", school: "金沢工大", added: "2026-11-01"  },
+    difficulty: "標準", school: "金沢工業大", added: "2026-11-01"  },
 
   { page: 43, no: 7, category: "分詞（1）", type: "4choice",
     question: "Even in the late 19th century there were many people ( &nbsp; &nbsp; &nbsp; ) to the United States.",
@@ -8672,7 +8688,7 @@ const quizDataset = [
     answer: "Mary standing there with her hair waving", audioText: "I saw Mary standing there with her hair waving in the wind.", 
     translation: "メアリーが髪を風になびかせてそこに立っているのが見えた。",
     explanation: "知覚動詞 see の目的語 Mary に、目的補語 standing there を続け、さらに付帯状況を表す ＜with ＋ 名詞 ＋ 分詞＞（〜を…させながら）をつなげます。髪（her hair）が風に「なびいている」という関係なので、現在分詞 waving を使い、I saw Mary standing there with her hair waving in the wind. となります。stood は不要語です。",
-    difficulty: "標準", school: "慶應義塾大" },
+    difficulty: "標準", school: "慶応義塾大" },
 
   { page: 43, no: "9-1", category: "分詞（1）", type: "4choice",
     question: "I heard my name ( &nbsp; &nbsp; &nbsp; ).",
@@ -8990,7 +9006,7 @@ const quizDataset = [
     answer: "Seen", audioText: "Seen from the plane, the islands were very pretty.", 
     translation: "飛行機から見ると、その島々はとても綺麗だった。",
     explanation: "If（または When）the islands were seen from the plane, を分詞構文にした文です。the islands は「見られる」という受け身の関係なので、過去分詞の Seen が入ります。Seeing は能動の意味になってしまいます。To see と To be seen は不定詞で、文頭に置いて分詞構文を作れません。",
-    difficulty: "基礎", school: "慶應義塾大" },
+    difficulty: "基礎", school: "慶応義塾大" },
 
   { page: 45, no: "10-3", category: "分詞（2）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) from the top of a mountain, people look like ants.",
@@ -9068,7 +9084,7 @@ const quizDataset = [
     answer: "Not knowing", audioText: "Not knowing what to do, I asked her for help.", 
     translation: "何をすべきか分からなかったので、私は彼女に助けを求めた。",
     explanation: "As I did not know what to do, を分詞構文にした文です。分詞構文の否定は、not を分詞の直前に置いた ＜Not -ing＞ の形なので、Not knowing が入ります。Not to know は不定詞の否定形なので、分詞構文になりません。Knowing not と To know not は、not の位置と形が誤りです。",
-    difficulty: "基礎", school: "慶應義塾大" },
+    difficulty: "基礎", school: "慶応義塾大" },
 
   { page: 45, no: "11-2", category: "分詞（2）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) what to say, I remained silent.",
@@ -9092,7 +9108,7 @@ const quizDataset = [
     answer: "Not knowing", audioText: "Not knowing John's address, I wasn't able to contact him.",
     translation: "ジョンの住所を知らなかったので、私は彼に連絡することができなかった。",
     explanation: "「ジョンの住所を知らなかったので」という理由を、分詞構文で表した文です（Because I didn't know John's address）。分詞構文の否定は、否定語を分詞の直前に置いて ＜Not ＋ 現在分詞＞ とするので、Not knowing が入ります。Not to know は不定詞、Not known は過去分詞で、いずれも分詞構文の形になりません。No knowing も形が誤りです。",
-    difficulty: "基礎", school: "駒澤大", added: "2026-11-30"  },
+    difficulty: "基礎", school: "駒沢大", added: "2026-11-30"  },
 
   { page: 45, no: "11-5", category: "分詞（2）", type: "4choice",
     question: "Mary, ( &nbsp; &nbsp; &nbsp; ) where to put the vase, left it on the table.",
@@ -9122,7 +9138,7 @@ const quizDataset = [
     answer: "Having been", audioText: "Having been there before, Jim knew what to see.",
     translation: "以前そこへ行ったことがあったので、ジムは何を見るべきか分かっていた。",
     explanation: "主節の時制（knew：過去）より前の出来事（以前そこへ行ったことがある：過去完了）を表すので、完了形の分詞構文 ＜Having ＋ 過去分詞＞ を使います。分詞構文にする前は、As Jim had been there before, ... です。Being は「そこにいる」時点が主節と同じ時になり、「以前に」と合いません。Been と Be は、分詞構文の形になりません。",
-    difficulty: "標準", school: "慶應義塾大" },
+    difficulty: "標準", school: "慶応義塾大" },
 
   { page: 45, no: "12-2", category: "分詞（2）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) my part of the work, I was free to go home.",
@@ -9222,7 +9238,7 @@ const quizDataset = [
     blankCount: 2, answer: ["There", "being"], audioText: "There being no taxis, I had to walk.",
     translation: "タクシーがなかったので、私は歩かなければならなかった。",
     explanation: "There is［are］構文を分詞構文にするときは、There を主語の位置に残して、動詞を being に変えた ＜There being ～＞ の独立分詞構文を作ります。There being no taxis, I had to walk. となり、空欄に入る語は順に There / being です。",
-    difficulty: "標準", school: "駒澤大" },
+    difficulty: "標準", school: "駒沢大" },
 
   { page: 45, no: "16-e", category: "分詞（2）", type: "4choice",
     question: "There ( &nbsp; &nbsp; &nbsp; ) no bus service, I had to walk home.",
@@ -9359,12 +9375,12 @@ const quizDataset = [
     difficulty: "基礎", school: "摂南大", added: "2026-11-11", round: 2  },
 
   { page: 47, no: "4-4", category: "形容詞・副詞", type: "4choice",
-    question: "The movie was ( &nbsp; &nbsp; &nbsp; ) to me, so I want to see it again.",
-    choices: ["to touch", "touched", "touch", "touching"],
-    answer: "touching", audioText: "The movie was touching to me, so I want to see it again.",
-    translation: "その映画は私には感動的だったので、もう一度見たい。",
-    explanation: "touch は「感動させる」という意味の動詞で、感情を引き起こす側（物・事柄）には現在分詞 touching（感動的な）を使い、感情を受ける側（人）には過去分詞 touched（感動した）を使います。The movie は感動を与える側なので、touching が入ります。人が主語の例：I was greatly touched by the story.（私はその話にとても感動した）、He looked surprised at the news.（彼はその知らせに驚いた様子だった）、I felt disappointed at the result.（私は結果にがっかりした）、He seemed satisfied with his salary.（彼は給料に満足しているようだった）。to touch と touch は、形容詞として使えません。",
-    difficulty: "基礎", school: "畿央大", added: "2026-11-30"  },
+    question: "The movie Avatar was so ( &nbsp; &nbsp; &nbsp; ) that Tom couldn’t stop talking about it.",
+    choices: ["excite", "excited", "excitement", "exciting"],
+    answer: "exciting", audioText: "The movie Avatar was so exciting that Tom couldn’t stop talking about it.",
+    translation: "映画『アバター』はとてもわくわくするものだったので、トムはそれについて話すのをやめられなかった。",
+    explanation: "主語 The movie Avatar は、人を「わくわくさせる」側なので、現在分詞の exciting が正解です。excited は「（人が）わくわくした」という意味で、人の感情を表すときに使います。excite は動詞の原形、excitement は名詞で、was so の後ろに続けられません。※ 感情を表す分詞形容詞には、I was greatly touched by the story.（その話に深く感動した）、He looked surprised at the news.（彼はその知らせに驚いたようだった）、I felt disappointed at［in］the result.（結果にがっかりした）、He seemed satisfied with his salary.（彼は給料に満足しているようだった）などがあります。",
+    difficulty: "基礎", school: "金城学院大", added: "2026-12-05"  },
 
   { page: 47, no: "4-5", category: "形容詞・副詞", type: "4choice",
     question: "We were ( &nbsp; &nbsp; &nbsp; ) at the game.",
@@ -9372,7 +9388,7 @@ const quizDataset = [
     answer: "excited", audioText: "We were excited at the game.", 
     translation: "私たちはその試合に興奮した。",
     explanation: "主語の We（人）が「興奮させられた（興奮した）」側なので、過去分詞から生まれた形容詞 excited（興奮した）が入ります。＜be excited at ～＞ は、「〜に興奮する」という意味を表します。exciting は「興奮させるような」という意味で、人が主語のときには使いません。to excite は不定詞で、excitement は名詞なので、補語として be 動詞のあとに使えません。",
-    difficulty: "基礎", school: "神戸松蔭女子学院大・改" },
+    difficulty: "基礎", school: "神戸松蔭大・改" },
 
   { page: 47, no: "4-a", category: "形容詞・副詞", type: "4choice",
     question: "The growth of exports over the past three years is quite ( &nbsp; &nbsp; &nbsp; ).",
@@ -9404,7 +9420,7 @@ const quizDataset = [
     answer: "was shocked", audioText: "She was shocked when she heard his story.", 
     translation: "彼の話を聞いたとき、彼女はショックを受けた。",
     explanation: "主語の She（人）が「ショックを受けさせられた」側なので、受動態の was shocked が入ります。shock は「〜にショックを与える」という他動詞で、人が「ショックを受ける」ときは受け身の形を使います。shocked と had shocked は、「彼女が（誰かに）ショックを与えた」という能動の意味になってしまいます。was shocking は「ショックを与えるようなものだった」という意味で、人が主語の文には合いません。",
-    difficulty: "基礎", school: "駒澤大・改" },
+    difficulty: "基礎", school: "駒沢大・改" },
 
   { page: 47, no: "4-e", category: "形容詞・副詞", type: "4choice",
     question: "The coach looks ( &nbsp; &nbsp; &nbsp; ) with the performance of the players.",
@@ -9423,6 +9439,14 @@ const quizDataset = [
     difficulty: "基礎", school: "近畿大" },
 
   { page: 47, no: "4-g", category: "形容詞・副詞", type: "4choice",
+    question: "During the difficult math class, the student sometimes felt ( &nbsp; &nbsp; &nbsp; ).",
+    choices: ["bored", "boring", "bore", "bores"],
+    answer: "bored", audioText: "During the difficult math class, the student sometimes felt bored.",
+    translation: "難しい数学の授業中、その生徒はときどき退屈した。",
+    explanation: "＜feel ＋ 形容詞＞ の形で、felt の後ろに感情を表す形容詞が入ります。主語 the student（生徒）は「退屈させられる」側なので、過去分詞の bored（退屈した）が正解です。boring は「（物事が）退屈させるような」という意味で、人の感情を表す主語には合いません。bore は動詞の原形、bores は三人称単数現在の形で、felt の補語にはなれません。",
+    difficulty: "基礎", school: "東海大（医）", added: "2026-12-05"  },
+
+  { page: 47, no: "4-h", category: "形容詞・副詞", type: "4choice",
     question: "George looked ( &nbsp; &nbsp; &nbsp; ) when I asked him to sing.",
     choices: ["embarrassed", "embarrasses", "embarrassing", "embarrassment"],
     answer: "embarrassed", audioText: "George looked embarrassed when I asked him to sing.", 
@@ -9430,13 +9454,21 @@ const quizDataset = [
     explanation: "主語の George（人）が「気まずい思いをさせられた（困惑した）」状態なので、過去分詞から生まれた形容詞 embarrassed（気まずそうな、困惑した）が入ります。embarrasses は3人称単数現在形の動詞で、look のあとの補語になれません。embarrassing は「人を気まずくさせるような」という意味で、ジョージ本人が主語の文には合いません。embarrassment は名詞で、補語として使えません。",
     difficulty: "基礎", school: "金城学院大" },
 
-  { page: 47, no: "4-h", category: "形容詞・副詞", type: "4choice",
+  { page: 47, no: "4-i", category: "形容詞・副詞", type: "4choice",
     question: "I always enjoy his company because he always has ( &nbsp; &nbsp; &nbsp; ) stories to tell.",
     choices: ["amuse", "amused", "amusing", "to amuse"],
     answer: "amusing", audioText: "I always enjoy his company because he always has amusing stories to tell.", 
     translation: "彼にはいつも面白い話があるので、私はいつも彼と一緒にいるのを楽しんでいる。",
     explanation: "修飾する名詞 stories（話）は「人を楽しませる側」なので、現在分詞から生まれた形容詞 amusing（面白い、楽しませるような）が入ります。amuse は原形の動詞で、名詞を修飾できません。amused は「楽しんでいる」という意味で、人が感じる側の形です。to amuse は不定詞で、stories と to tell の間に入る形ではありません。",
     difficulty: "標準", school: "東海大" },
+
+  { page: 47, no: "4-j", category: "形容詞・副詞", type: "4choice",
+    question: "The movie was ( &nbsp; &nbsp; &nbsp; ) to me, so I want to see it again.",
+    choices: ["to touch", "touched", "touch", "touching"],
+    answer: "touching", audioText: "The movie was touching to me, so I want to see it again.",
+    translation: "その映画は私には感動的だったので、もう一度見たい。",
+    explanation: "touch は「感動させる」という意味の動詞で、感情を引き起こす側（物・事柄）には現在分詞 touching（感動的な）を使い、感情を受ける側（人）には過去分詞 touched（感動した）を使います。The movie は感動を与える側なので、touching が入ります。人が主語の例：I was greatly touched by the story.（私はその話にとても感動した）、He looked surprised at the news.（彼はその知らせに驚いた様子だった）、I felt disappointed at the result.（私は結果にがっかりした）、He seemed satisfied with his salary.（彼は給料に満足しているようだった）。to touch と touch は、形容詞として使えません。",
+    difficulty: "基礎", school: "畿央大", added: "2026-11-30"  },
 
   { page: 47, no: "6-1", category: "形容詞・副詞", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) Japanese boys like to play baseball.",
@@ -9564,7 +9596,7 @@ const quizDataset = [
     answer: "Most of the", audioText: "Most of the people present were over thirty.",
     translation: "出席していた人たちのほとんどは、30歳を超えていた。",
     explanation: "people present（出席していた人たち）のように、特定の人々を表す名詞の前には the が付くので、＜most of the ＋ 名詞＞（～のほとんど）の形になります。most of の後ろには the や所有格などで限定された名詞が必要なので、Most of だけでは誤りです。almost は副詞なので、名詞を直接修飾できず、almost of the とも言いません。",
-    difficulty: "標準", school: "獨協大", added: "2026-11-13"  },
+    difficulty: "標準", school: "独協大", added: "2026-11-13"  },
 
   { page: 47, no: "6-j", category: "形容詞・副詞", type: "4choice",
     question: "Some students still choose French but ( &nbsp; &nbsp; &nbsp; ) seem to prefer Spanish, Italian and the like.",
@@ -9604,7 +9636,7 @@ const quizDataset = [
     answer: "likely", audioText: "Since Nancy has been practicing very hard, she is very likely to win the game.", 
     translation: "ナンシーはとても熱心に練習してきたので、試合に勝つ可能性が非常に高い。",
     explanation: "「人が〜しそうだ、〜する可能性が高い」を表す ＜be likely to do＞ の構文です。she is very likely to win the game となります。probable も「可能性が高い」という意味ですが、人を主語にして ＜be probable to do＞ の形をとることはできません。easy は「簡単な」の意味で、人が主語の文には合いません。pretty は「かなり」という副詞や「かわいい」という形容詞で、to win とは結びつきません。",
-    difficulty: "標準", school: "慶應義塾大" },
+    difficulty: "標準", school: "慶応義塾大" },
 
   { page: 47, no: "12-2", category: "形容詞・副詞", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Vegetarians are ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) develop cancer ( &nbsp; &nbsp; &nbsp; ) meat eaters.<br><small>菜食主義者は肉を食べる人と比べて癌になる可能性が低い。</small>",
@@ -9644,7 +9676,7 @@ const quizDataset = [
     answer: "that be convenient", audioText: "I will see you at six this evening. Will that be convenient?",
     translation: "「今晩6時にお会いします。それで都合はよろしいですか。」",
     explanation: "convenient（都合がよい）は物事や時間について使う形容詞で、人を主語にしません。「6時に会うこと」を that で受け、Will that be convenient ?（それで都合はいいですか）とします。you be convenient は人を主語にしているので誤りです。be convenient for that は主語がありません。be that convenient は、助動詞 Will の直後に be があり、語順が誤りです。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-10-27" },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-10-27" },
 
   { page: 47, no: "13-5", category: "形容詞・副詞", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>When would ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) come here?<br><small>おいでくださるのに、いつがご都合がよろしいでしょうか。</small>",
@@ -9692,7 +9724,7 @@ const quizDataset = [
     answer: "quite a few", audioText: "When we arrived, we found the lounge crowded with quite a few guests.",
     translation: "私たちが着いたとき、ラウンジはかなり大勢のお客で混み合っていました。",
     explanation: "guests は数えられる名詞の複数形なので、a few、few、quite a few から選びます。「混み合っていた」とあるので、数が多いことを表す quite a few（かなり多くの）が正解です。a few は「少しの」、few は「ほとんどない」の意味で、混雑した様子と合いません。a little と little は数えられない名詞に使う語なので、guests には使えません。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-10-30", round: 2  },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-10-30", round: 2  },
 
   { page: 47, no: "14-3", category: "形容詞・副詞", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) .<br><small>80歳以上に長生きする人は少なくありません。</small>",
@@ -9708,7 +9740,7 @@ const quizDataset = [
     answer: "However", audioText: "This computer is powerful, efficient, and easy to use. However, it is too expensive.", 
     translation: "このコンピューターは性能が良く、効率的で使いやすい。しかしながら、高すぎる。",
     explanation: "前文の内容に対して、逆接の「しかしながら」を加える接続副詞 However が入ります。文頭に置いて、カンマで区切ります。Although は後ろに節を続けて、文の一部を作る接続詞なので、単独でカンマを伴って文頭に置けません。Despite は後ろに名詞を伴う前置詞で、同様に使えません。Whether or not は「〜であろうとなかろうと」という意味で、文意に合いません。",
-    difficulty: "標準", school: "慶應義塾大" },
+    difficulty: "標準", school: "慶応義塾大" },
 
   { page: 47, no: "16-2", category: "形容詞・副詞", type: "4choice",
     question: "Some of the food crops failed. ( &nbsp; &nbsp; &nbsp; ), the cotton did quite well.",
@@ -9772,7 +9804,7 @@ const quizDataset = [
     answer: "so cold", audioText: "It isn't so cold as it was last week.",
     translation: "先週ほど寒くない。",
     explanation: "＜not so ＋ 原級 ＋ as ～＞ は、「〜ほど…ない」という意味を表します。空欄の後ろに as があるので、so cold が入り、It isn’t so cold as it was last week. となります。so as cold は語順が誤りで、such cold は形容詞 cold の前に such が付く形になり、as とつながりません。colder than は、後ろの as と合いません。",
-    difficulty: "基礎", school: "関西外語大" },
+    difficulty: "基礎", school: "関西外国語大" },
 
   { page: 49, no: "2-3", category: "比較（1）", type: "4choice",
     question: "I didn't spend as much money as you.<br>➔ I spent ( &nbsp; &nbsp; &nbsp; ) money than you.<br><small>同意文完成</small>",
@@ -9802,7 +9834,7 @@ const quizDataset = [
     answer: "not so bad as", audioText: "Things are not so bad as they seem.",
     translation: "事態は見かけほど悪くはありません。",
     explanation: "「～ほど…ではない」は ＜not so ＋ 原級 ＋ as ～＞ で表します。ここでは、「見かけほど悪くない」なので、not so bad as they seem（見かけほど悪くはない）となります。Things are not so bad as they seem. の順に並べます。",
-    difficulty: "標準", school: "駒澤大", added: "2026-11-29"  },
+    difficulty: "標準", school: "駒沢大", added: "2026-11-29"  },
 
   { page: 49, no: "2-7", category: "比較（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) .<br><small>彼は昔ほどなまけ者ではありません。<span class='fuyou-note'>〔1語不要〕</span></small>",
@@ -9818,7 +9850,7 @@ const quizDataset = [
     answer: "able to read as many books", audioText: "I was able to read as many books as I wanted to.",
     translation: "本を読みたいだけ読むことができた。",
     explanation: "＜be able to do＞（〜することができる）に、＜as many ＋ 複数名詞 ＋ as S want to (do)＞（〜したいだけの…）を組み合わせます。I was able to read as many books as I wanted to. の順に並べます。as I wanted to の to は、read を省略した代不定詞です。",
-    difficulty: "標準", school: "慶應義塾大" },
+    difficulty: "標準", school: "慶応義塾大" },
 
   { page: 49, no: "3-2", category: "比較（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>She is trying to ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>彼女はできるだけお金をためようと努力している。</small>",
@@ -9857,7 +9889,7 @@ const quizDataset = [
     answer: "much", audioText: "I feel much better today.",
     translation: "今日は気分がずっと良い。",
     explanation: "better は well／good の比較級なので、強調するには much を直前に置き、I feel much better today. となります。very は原級を修飾する語なので、比較級の better には使えません（very much better の形なら使えます）。most は最上級に、many は数えられる名詞に使う語です。",
-    difficulty: "基礎", school: "神戸松蔭女子学院大" },
+    difficulty: "基礎", school: "神戸松蔭大" },
 
   { page: 49, no: "5-3", category: "比較（1）", type: "4choice",
     question: "It feels much ( &nbsp; &nbsp; &nbsp; ) today than yesterday.",
@@ -9904,7 +9936,7 @@ const quizDataset = [
     answer: "any other boy", audioText: "He is taller than any other boy in our class.",
     translation: "彼は私たちのクラスの他のどの男の子よりも背が高い。",
     explanation: "＜比較級 ＋ than any other ＋ 単数名詞＞ の形をとるので、any other のあとには単数名詞の boy を置き、He is taller than any other boy in our class. となります。any boys と any other boys は複数形で誤りです。other boys は any が抜けています。",
-    difficulty: "標準", school: "神戸松蔭女子学院大" },
+    difficulty: "標準", school: "神戸松蔭大" },
 
   { page: 49, no: "8-3", category: "比較（1）", type: "4choice",
     question: "Do you know that Japan once produced more silk than ( &nbsp; &nbsp; &nbsp; ) country ?",
@@ -9922,28 +9954,44 @@ const quizDataset = [
     explanation: "比較級 more expensive に続けて、＜than any other ＋ 単数名詞（item）＞ の形にします。This necklace is more expensive than any other item in this shop. となります。any other than は語順が逆で、any more than は意味が異なり、than any more も形が成り立ちません。",
     difficulty: "標準", school: "清泉女子大" },
 
-  { page: 49, no: "8-5", category: "比較（1）", type: "rewrite",
+  { page: 49, no: "8-5", category: "比較（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Osaka has ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) city in Japan.<br><small>大阪は日本のどの都市よりも橋が多い。</small>",
+    words: ["any", "more", "other", "than", "bridges"],
+    answer: "more bridges than any other", audioText: "Osaka has more bridges than any other city in Japan.",
+    translation: "大阪は日本のどの都市よりも橋が多い。",
+    explanation: "＜more … than any other ～＞（他のどの～よりも多くの…）の形を用いて、Osaka has more bridges than any other city in Japan. という文にします。more bridges（より多くの橋）の後ろに、than any other city（他のどの都市よりも）を続けます。したがって、more bridges than any other の語順になります。any other の後ろには、単数名詞（city）が続きます。",
+    difficulty: "標準", school: "大阪学院大", added: "2026-12-05"  },
+
+  { page: 49, no: "8-a", category: "比較（1）", type: "rewrite",
     question: "Jack is more handsome than any other student in his class.<br>➔ No ( &nbsp; &nbsp; &nbsp; ) student in his class is as handsome as Jack.<br><small>同意文完成</small>",
     blankCount: 1, answer: ["other"], audioText: "No other student in his class is as handsome as Jack.",
     translation: "ジャックはクラスの他のどの生徒よりもハンサムだ。／クラスの他のどの生徒もジャックほどハンサムではない。",
     explanation: "＜比較級 ＋ than any other ＋ 単数名詞＞ を、＜No other ＋ 単数名詞 ＋ is as ＋ 原級 ＋ as ～＞（他のどの…も〜ほど…ない）に書き換えます。No other student in his class is as handsome as Jack. となり、空欄には other が入ります。",
     difficulty: "標準", school: "学習院大" },
 
-  { page: 49, no: "8-6", category: "比較（1）", type: "rewrite",
+  { page: 49, no: "8-b", category: "比較（1）", type: "rewrite",
     question: "No other theater in Japan is as large as this.<br>➔ This is larger than any ( &nbsp; &nbsp; &nbsp; ) theater in Japan.<br><small>同意文完成</small>",
     blankCount: 1, answer: ["other"], audioText: "This is larger than any other theater in Japan.",
     translation: "日本にある他のどの劇場もこれほど大きくはない。／これは日本にある他のどの劇場よりも大きい。",
     explanation: "＜No other ＋ 単数名詞 ＋ is as ＋ 原級 ＋ as ～＞ を、＜比較級 ＋ than any other ＋ 単数名詞＞（他のどの…よりも〜）に書き換えます。This is larger than any other theater in Japan. となり、any の後ろには other が入ります。",
     difficulty: "標準", school: "中央大" },
 
-  { page: 49, no: "8-7", category: "比較（1）", type: "rewrite",
+  { page: 49, no: "8-c", category: "比較（1）", type: "4choice",
+    question: "Tom is the best student. ( &nbsp; &nbsp; &nbsp; ) student is smarter than he.",
+    choices: ["No other", "Any other", "Some other", "Another"],
+    answer: "No other", audioText: "Tom is the best student. No other student is smarter than he.",
+    translation: "トムは最も優秀な生徒で、彼より頭のよい生徒はほかにいない。",
+    explanation: "前の文で「トムが最も優秀な生徒だ」と言っているので、「彼より頭のよい生徒はほかにいない」という意味にする No other が正解です。＜No other ＋ 単数名詞 ＋ 比較級 ＋ than ～＞ は、最上級と同じ内容を表します。Tom is the smartest student. ＝ Tom is smarter than any other student. ＝ No other student is smarter than Tom. ＝ No other student is as［so］smart as Tom. のように言い換えられます。Any other と Some other と Another は、「トムが最も優秀」という前の文と矛盾します。",
+    difficulty: "標準", school: "流通科学大", added: "2026-12-05"  },
+
+  { page: 49, no: "8-d", category: "比較（1）", type: "rewrite",
     question: "He is the tallest boy in his class.<br>➔ ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) in his class is taller than he.<br><small>同意文完成</small>",
     blankCount: 3, answer: ["No", "other", "boy"], audioText: "No other boy in his class is taller than he.",
     translation: "彼はクラスで最も背が高い男の子だ。／クラスの他のどの男の子も彼より背が高くはない。",
     explanation: "最上級の文を、＜No other ＋ 単数名詞 ＋ 比較級 ＋ than ～＞（他のどの…も〜より…ない）で同じ意味に書き換えます。No other boy in his class is taller than he. となり、空欄に入る語は順に No / other / boy です。",
     difficulty: "標準", school: "鹿児島大" },
 
-  { page: 49, no: "8-a", category: "比較（1）", type: "4choice",
+  { page: 49, no: "8-e", category: "比較（1）", type: "4choice",
     question: "John runs fastest in his class.<br>➔ ( &nbsp; &nbsp; &nbsp; ) student can run faster than John.<br><small>同意文完成</small>",
     choices: ["Some other", "Any other", "No other", "Another", "Many other"],
     answer: "No other", audioText: "No other student can run faster than John.",
@@ -9951,7 +9999,7 @@ const quizDataset = [
     explanation: "最上級の意味を、否定の主語を使って表す構文です。＜No other ＋ 単数名詞 ＋ 比較級 ＋ than ～＞（他のどの…も〜より…ない）を作るので、No other が入ります。Some other と Many other は肯定の意味になり、Any other は否定の文脈がないと使えません。Another は「もう1人の」という意味で、この構文に合いません。",
     difficulty: "標準", school: "帝京大" },
 
-  { page: 49, no: "8-b", category: "比較（1）", type: "4choice",
+  { page: 49, no: "8-f", category: "比較（1）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) country in the world has as large a population as China.",
     choices: ["Nothing", "Neither", "No", "None"],
     answer: "No", audioText: "No country in the world has as large a population as China.",
@@ -9959,7 +10007,7 @@ const quizDataset = [
     explanation: "＜No ＋ 名詞 ＋ 動詞 ＋ as ... as ～＞ は、「～ほど…な―はない」という意味で、原級を用いた最上級表現です。名詞 country を直接修飾できる No が入ります。as large a population as China は、＜as ＋ 形容詞 ＋ a ＋ 名詞 ＋ as ～＞ の語順です。Nothing は「何も…ない」という物事を表す代名詞で、名詞の前には置けません。Neither は「2者のどちらも…ない」という意味で、名詞 country の前には置けません。None は代名詞で、名詞を直接修飾できません。",
     difficulty: "標準", school: "摂南大", added: "2026-11-14"  },
 
-  { page: 49, no: "8-c", category: "比較（1）", type: "4choice",
+  { page: 49, no: "8-g", category: "比較（1）", type: "4choice",
     question: "He is as bright as ( &nbsp; &nbsp; &nbsp; ) in this class.",
     choices: ["other boys", "any boys", "any boy", "any other boys"],
     answer: "any boy", audioText: "He is as bright as any boy in this class.",
@@ -10258,7 +10306,7 @@ const quizDataset = [
     answer: "As many as", audioText: "As many as 1,100 people live on each square mile of land in that country.",
     translation: "その国では、1平方マイルの土地に1,100人もの人が住んでいる。",
     explanation: "＜as many as ＋ 数詞＞ は、数が多いことを強調して「～も」という意味を表します。people は数えられる名詞で、1,100 people という数詞つきの形が続くので、As many as が正解です。Many は、数詞の前には置けません（Many people なら可）。So many は、So many people のように so が程度を表す形で、数詞の前の「～も」の意味にはなりません。So much as は、「～さえ」という別の意味の表現で、人数の多さを表せません。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-12-01"  },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-12-01"  },
 
   { page: 51, no: "1-2", category: "比較（2）", type: "4choice",
     question: "Before the vaccine was discovered, ( &nbsp; &nbsp; &nbsp; ) 80,000 people died each year from smallpox.",
@@ -10375,7 +10423,7 @@ const quizDataset = [
     answer: "twice as often as", audioText: "It rains here twice as often as on the plain.",
     translation: "ここでは、その平原の2倍の頻度で雨が降る。",
     explanation: "倍数表現は ＜twice as ＋ 原級 ＋ as ～＞（～の2倍…）の形で、倍数を表す twice は最初の as の前に置きます。「2倍の頻度で」なので、twice as often as になります。ほかの選択肢は、twice の位置と as の数がどれも正しい形になっていません。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-10-27" },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-10-27" },
 
   { page: 51, no: "2-g", category: "比較（2）", type: "rewrite",
     question: "The bird was half the size of an eagle.<br>➔ The bird was half ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) as an eagle.<br><small>同意文完成</small>",
@@ -10505,7 +10553,7 @@ const quizDataset = [
     translation: "キャロラインは、服にすべてのお金を使うようなことはしないとわきまえている。",
     explanation: "＜know better than to do＞（〜するほど愚かではない、〜しないだけの分別がある）という熟語です。Caroline knows better than to spend all her money on clothes. となります。more than、worse than、less than は、to 不定詞と結びついて、この意味の熟語になりません。",
     difficulty: "標準",
-    school: "獨協大" },
+    school: "独協大" },
 
   { page: 51, no: "8-3", category: "比較（2）", type: "rewrite",
     question: "He is too wise to do such things.<br>➔ He knows ( &nbsp; &nbsp; &nbsp; ) than to do such things.<br><small>同意文完成</small>",
@@ -10641,7 +10689,7 @@ const quizDataset = [
     answer: "worse", audioText: "If you had not helped me, the situation would have been much worse.",
     translation: "もしあなたが私を助けてくれていなかったら、状況はさらに悪くなっていただろう。",
     explanation: "＜If + 主語 + had + 過去分詞 ～, 主語 + would have + 過去分詞…＞は仮定法過去完了で、過去の事実に反する仮定を表します。実際には助けてもらえたので状況は悪化しませんでしたが、「もし助けてもらえなかったら、状況はさらに悪化していただろう」という内容に合うのは much worse（はるかに悪い）です。much は比較級を強める副詞で、bad や good のような原級の前には置けません。",
-    difficulty: "標準", school: "慶應義塾大" },
+    difficulty: "標準", school: "慶応義塾大" },
 
   { page: 51, no: "13-a", category: "比較（2）", type: "4choice",
     question: "A: How was the party last night?<br>B: Well, it could have been ( &nbsp; &nbsp; &nbsp; ), but it was still fun.",
@@ -10761,7 +10809,7 @@ const quizDataset = [
       answer: "which", audioText: "This is the concert hall which we used to visit long ago.",
       translation: "これは私たちが昔よく訪れたコンサートホールです。",
       explanation: "先行詞が物（the concert hall）で、後ろに＜主語（we）＋動詞（used to visit）＞が続き、目的語が欠けた不完全な文になっているので、目的格の関係代名詞 which が正解です。in which と where は後ろに完全な文をとるため、この文には合いません。what は先行詞を含む関係代名詞なので、先行詞 the concert hall がある文では使えません。",
-      difficulty: "標準", school: "駒澤大"   },
+      difficulty: "標準", school: "駒沢大"   },
 
   {  page: 53, no: "2-5", category: "関係詞（1）", type: "4choice",
       question: "The shopping center ( &nbsp; &nbsp; &nbsp; ) we visited was near the airport.",
@@ -10777,7 +10825,7 @@ const quizDataset = [
     answer: "The bus which I take to school is always crowded", audioText: "The bus which I take to school is always crowded.",
     translation: "私が学校まで乗るバスは、いつも混んでいる。",
     explanation: "先行詞 the bus の直後に目的格の関係代名詞 which を置き、I take（to school）という節が続いて the bus を修飾します。which 以下は take の目的語が欠けた形です。文全体の述語動詞は is で、always crowded が補語になります。したがって、The bus which I take to school is always crowded の語順になります。",
-    difficulty: "標準", school: "金沢工大", added: "2026-11-01"  },
+    difficulty: "標準", school: "金沢工業大", added: "2026-11-01"  },
 
   {  page: 53, no: "3-1", category: "関係詞（1）", type: "4choice",
       question: "He gave me all the money ( &nbsp; &nbsp; &nbsp; ) he had in his pocket.",
@@ -11038,7 +11086,7 @@ const quizDataset = [
       answer: "the book I was looking for", audioText: "This is the book I was looking for yesterday.",
       translation: "これは私が昨日探していた本です。",
       explanation: "目的格の関係代名詞（which／that）は省略することができます。先行詞 the book の後ろに＜主語（I）＋動詞（was looking for）＞と続く接触節（関係代名詞が省略された節）を作ります。look for ~（〜を探す）の for を文末に残した形です。",
-      difficulty: "標準", school: "慶應義塾大"   },
+      difficulty: "標準", school: "慶応義塾大"   },
 
   {  page: 53, no: "9-2", category: "関係詞（1）", type: "4choice",
       question: "This is the book ( &nbsp; &nbsp; &nbsp; ) last week.",
@@ -11086,7 +11134,7 @@ const quizDataset = [
       answer: "reminds me of the village in which", audioText: "This story reminds me of the village in which I was brought up.",
       translation: "この物語は、私の育った村を思い出させます。",
       explanation: "remind A of B（A に B を思い出させる）という熟語と、＜前置詞＋関係代名詞＞（in which）を組み合わせた文です。bring up（〜を育てる）が受け身の I was brought up（私は育てられた＝私が育った）となり、the village を修飾します。remember（覚えている）は文法的に使えない不要語です。",
-      difficulty: "標準", school: "名古屋外大"   },
+      difficulty: "標準", school: "名古屋外国語大"   },
 
   {  page: 53, no: "9-f", category: "関係詞（1）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>This is ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) he ( &nbsp; &nbsp; &nbsp; ) the other day.<br><small>これは彼が先日引き合いに出した本です。</small>",
@@ -11166,7 +11214,7 @@ const quizDataset = [
       answer: "some of whom", audioText: "I met a group of hikers, some of whom were university students.",
       translation: "私は登山者の一団に出会ったが、その中の何人かは大学生だった。",
       explanation: "＜some of＋関係代名詞 whom＞の形で「そのうちの何人かが」という意味を表します。先行詞 hikers は人なので whom を用います。some of them は them が代名詞のため2つの文をつなぐ働きを持たず不可、many of them も同じ理由で不可です。some of which は先行詞が物・動物の場合に使います。",
-      difficulty: "標準", school: "名古屋外大"   },
+      difficulty: "標準", school: "名古屋外国語大"   },
 
   { page: 53, no: "11-4", category: "関係詞（1）", type: "4choice",
     question: "John has three daughters, ( &nbsp; &nbsp; &nbsp; ) are thinking about going to a private medical school.",
@@ -11339,7 +11387,7 @@ const quizDataset = [
       answer: "neither of which", audioText: "The hospital has two spare beds on the second floor, neither of which has been used for years. You are welcome to use either one of them.",
       translation: "その病院の2階には予備のベッドが2つあるが、どちらも何年も使われていない。どちらでも自由に使ってください。",
       explanation: "後続の文で either one of them（どちらか一方）と言っていることから、2つのベッドのどちらも使われていないという内容が読み取れます。したがって「そのどちらも〜ない」を表す neither of which が正解です。",
-      difficulty: "応用", school: "京都外語大"   },
+      difficulty: "応用", school: "京都外国語大"   },
 
   {  page: 53, no: "16-f", category: "関係詞（1）", type: "4choice",
       question: "They mentioned two famous tourist spots, ( &nbsp; &nbsp; &nbsp; ) we have visited as yet.",
@@ -11363,7 +11411,7 @@ const quizDataset = [
       answer: "during which time the", audioText: "It was very stormy all day, during which time the ship sank.",
       translation: "一日中、ひどい嵐だった。その間に船は沈んだ。",
       explanation: "＜前置詞＋関係代名詞 which＋名詞＞の形です。during which time で「その間に」という意味を表し、前の文全体（一日中ひどい嵐だったこと）を受けています。",
-      difficulty: "応用", school: "駒澤大"   },
+      difficulty: "応用", school: "駒沢大"   },
 
   {  page: 53, no: "16-i", category: "関係詞（1）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>During my trip abroad I experienced diverse cultures and customs, ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>海外旅行中さまざまな文化や習慣に接しましたが、中にはとても面白いなと思うものがありましたよ。</small>",
@@ -11387,7 +11435,7 @@ const quizDataset = [
     answer: "What strikes me most about Jennie", audioText: "What strikes me most about Jennie is her obstinacy and innocence.",
     translation: "ジェニーのことで私が一番感心するのは、強情さと無邪気さです。",
     explanation: "＜What ＋ 動詞 ～＞は「～するもの［こと］」という意味の名詞節で、文の主語になります。What strikes me most about Jennie（ジェニーについて私が最も強い印象を受けること）では、what が動詞 strikes（～に強い印象を与える）の主語、me がその目的語で、most は strikes を修飾します。about Jennie は「ジェニーについて」という意味です。主節の動詞は is で、補語は her obstinacy and innocence です。",
-    difficulty: "標準", school: "流通経大", added: "2026-11-07"  },
+    difficulty: "標準", school: "流通経済大", added: "2026-11-07"  },
 
   {  page: 55, no: "1-3", category: "関係詞（2）", type: "4choice",
       question: "You should always do ( &nbsp; &nbsp; &nbsp; ) you think is right.",
@@ -11855,7 +11903,7 @@ const quizDataset = [
       answer: "whoever", audioText: "I'll vote for whoever promises to reduce taxes.",
       translation: "私は減税を公約する人なら誰にでも投票します。",
       explanation: "whoever promises to reduce taxes（減税を公約する人は誰でも）が前置詞 for の目的語となる名詞節を作ります。wherever（どこで〜しても）・however（どんなに〜しても）・whenever（いつ〜しても）はいずれも副詞節を作る語で、前置詞 for の目的語となる名詞節を作れません。",
-      difficulty: "基礎", school: "関西外語大"   },
+      difficulty: "基礎", school: "関西外国語大"   },
 
   {  page: 55, no: "10-7", category: "関係詞（2）", type: "rewrite",
       question: "<br>I will invite ( &nbsp; &nbsp; &nbsp; ) wants to come to my birthday party.<br><small>私の誕生日パーティーに来たい人は誰でも招待します。</small>",
@@ -11942,7 +11990,7 @@ const quizDataset = [
       answer: "whatever", audioText: "You must do whatever you feel is best for your future.",
       translation: "自分の将来にとって最善だと感じることは何でもしなければならない。",
       explanation: "複合関係代名詞 whatever が do の目的語となる名詞節（whatever ... is best）を作ります。you feel は「あなたが感じるに」という挿入で、whatever は節の中で is best の主語になっています。how と however は副詞、which は先行詞を必要とするため、ここでは使えません。",
-      difficulty: "標準", school: "慶應義塾大"   },
+      difficulty: "標準", school: "慶応義塾大"   },
 
   {  page: 55, no: "12-4", category: "関係詞（2）", type: "4choice",
       question: "She always tries to do ( &nbsp; &nbsp; &nbsp; ) she feels is right, regardless of what others say.",
@@ -12061,7 +12109,7 @@ const quizDataset = [
       answer: "what", audioText: "He shared the news with what few friends he had in town.",
       translation: "彼は町にいた数少ない友人たちにその知らせを伝えた。",
       explanation: "＜what few ＋ 名詞 ＋ S ＋ V＞で「（数は少ないが）Sがいるすべての〜」を表します。what few friends he had in town で「彼が町に持っていたわずかな友人たちのすべて」となります。whatever は「どんな〜でも」を表す複合関係詞ですが、few と組み合わせたこの形では使いません。search は意味が通らず、such few は不自然な形です。",
-      difficulty: "標準", school: "慶應義塾大・改"   },
+      difficulty: "標準", school: "慶応義塾大・改"   },
 
   {  page: 55, no: "13-c", category: "関係詞（2）", type: "4choice",
       question: "He donated ( &nbsp; &nbsp; &nbsp; ) few books he possessed to the local library.",
@@ -12165,7 +12213,7 @@ const quizDataset = [
     answer: "because", audioText: "The match was postponed because the pitch was flooded after the heavy rainfall.",
     translation: "大雨のあとでグラウンドが冠水したので、試合は延期された。",
     explanation: "空所の後ろに the pitch was flooded という節が続くので、接続詞が入ります。「冠水したので延期された」と理由を表す because が適切です。so that は目的（～するために）、unless は「～でない限り」、although は「～だけれども」で、いずれも文意に合いません。",
-    difficulty: "標準", school: "上智大（改）", added: "2026-10-28" },
+    difficulty: "標準", school: "上智大・改", added: "2026-10-28" },
 
   { page: 57, no: "6-1", category: "接続詞（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>If you ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), the problem is going to get worse.<br><small>それについて何も対策を講じなければ，問題は悪化する一方です。<span class='fuyou-note'>〔1語不要〕</span></small>",
@@ -12293,7 +12341,7 @@ const quizDataset = [
       answer: "have completed", audioText: "You can take a rest after you have completed filling out the form.",
       translation: "書類の記入を終えたら、休憩してよい。",
       explanation: "after が導く時を表す副詞節の中では、未来のことでも未来形は使えません。選択肢に現在形の complete がないため、「記入を終えている」という完了のニュアンスを表せる現在完了形 have completed を使います。complete filling out the form で「書類の記入を完了する」という意味になります。will complete・will have completed は未来形なので不可、completed は過去形でこの文脈には合いません。",
-      difficulty: "標準", school: "慶應義塾大・改"   },
+      difficulty: "標準", school: "慶応義塾大・改"   },
 
   { page: 57, no: "7-5", category: "接続詞（1）", type: "4choice",
     question: "We are expecting more chilly days ( &nbsp; &nbsp; &nbsp; ).",
@@ -12487,7 +12535,7 @@ const quizDataset = [
       answer: "was the piano", audioText: "So heavy was the piano that we needed five people to move it.",
       translation: "そのピアノはとても重かったので、5人がかりで動かす必要があった。",
       explanation: "元の文 The piano was so heavy that ... の so heavy が強調のために文頭に出ると、その後ろは疑問文と同じ語順（倒置）になります。be動詞 was を主語 the piano の前に出した was the piano が正解です。had been を使う選択肢は時制が合わず、倒置していない the piano was はこの語順では使えません。",
-      difficulty: "応用", school: "慶應義塾大"   },
+      difficulty: "応用", school: "慶応義塾大"   },
 
   {  page: 57, no: "11-5", category: "接続詞（1）", type: "4choice",
       question: "So great ( &nbsp; &nbsp; &nbsp; ) that the bridge had to be rebuilt.",
@@ -12627,7 +12675,7 @@ const quizDataset = [
       answer: "be", audioText: "It will not be long before he comes back.",
       translation: "彼が帰ってくるまでにそう時間はかからないでしょう。",
       explanation: "＜It will not be long before ＋ S ＋ V＞で「まもなく〜するだろう（〜するまでに長くはかからないだろう）」という意味を表す決まった形です。be long before の be を選びます。wait と pass は、この形に入れても意味が通りません。※ take も It will not take long before he comes back. の形で文法的には成り立ちますが、この形の決まった言い方は be long before が標準です。また、before が導く節は時を表す副詞節なので、未来のことでも現在形（comes）を使います。",
-      difficulty: "基礎", school: "慶應義塾大"   },
+      difficulty: "基礎", school: "慶応義塾大"   },
 
   {  page: 57, no: "14-2", category: "接続詞（1）", type: "4choice",
       question: "It will not be ( &nbsp; &nbsp; &nbsp; ) your dream comes true.",
@@ -12737,7 +12785,7 @@ const quizDataset = [
       answer: "Unless", audioText: "Unless you work harder, you will probably lose your job.",
       translation: "もっと一生懸命働かない限り、あなたはおそらく仕事を失うでしょう。",
       explanation: "unless は「〜でない限り（唯一の条件）」という意味です。「もっと働かない限り、仕事を失う」となるので Unless が正解です。Only if は「〜する場合に限り」という意味なので、文意が逆になります。Otherwise は副詞（さもなければ）なので、文と文を直接つなぐことはできません。※unless 以下は副詞節なので、未来のことでも現在形（work）を使います。",
-      difficulty: "標準", school: "椙山女学園"   },
+      difficulty: "標準", school: "椙山女学園大"   },
 
   {  page: 57, no: "15-4", category: "接続詞（1）", type: "4choice",
       question: "She will go to see her doctor ( &nbsp; &nbsp; &nbsp; ) her cold gets better.",
@@ -12808,7 +12856,7 @@ const quizDataset = [
       answer: "shy that she never speaks unless spoken to", audioText: "She is so shy that she never speaks unless spoken to.",
       translation: "彼女はとても内気で，話しかけられない限り決して話さない。",
       explanation: "＜so ~ that ...＞（とても〜なので…）の構文に、＜unless spoken to＞（話しかけられない限り）が続く形です。is と of の2語は使いません。",
-      difficulty: "応用", school: "獨協大"   },
+      difficulty: "応用", school: "独協大"   },
 
   {  page: 57, no: "16-a", category: "接続詞（1）", type: "4choice",
       question: "I had ( &nbsp; &nbsp; &nbsp; ) gone to bed when the telephone rang.",
@@ -12870,7 +12918,7 @@ const quizDataset = [
       answer: "scarcely", audioText: "The ship had scarcely gone out to sea when she was overtaken by a storm.",
       translation: "その船は海に出るとすぐに嵐に襲われた。",
       explanation: "＜had scarcely ＋ 過去分詞 ～ when ...＞（〜するかしないうちに…）の形なので、scarcely が入ります。seldom と rarely は「めったに〜ない」という頻度を表し、merely は「単に」という意味なので、when と対応する形にはなりません。",
-      difficulty: "標準", school: "獨協大"   },
+      difficulty: "標準", school: "独協大"   },
 
   {  page: 57, no: "16-i", category: "接続詞（1）", type: "4choice",
       question: "I had scarcely left the house ( &nbsp; &nbsp; &nbsp; ) it began to rain.",
@@ -12901,7 +12949,7 @@ const quizDataset = [
     answer: "than", audioText: "No sooner had he got in the train than he fell asleep.",
     translation: "彼は電車に乗るとすぐに眠ってしまった。",
     explanation: "＜No sooner ＋ had ＋ S ＋ 過去分詞 ～ than ＋ S ＋ 過去形 …＞ は「～するとすぐに…」という意味で、As soon as ～ と同じ意味を表す倒置の表現です。No sooner は、比較級の sooner（より早く）を含んでいるので、後ろには than が続きます。when は hardly / scarcely とセットで使う語で、as と then は No sooner とは結びつきません。",
-    difficulty: "応用", school: "駒澤大", added: "2026-11-30"  },
+    difficulty: "応用", school: "駒沢大", added: "2026-11-30"  },
 
   {  page: 57, no: "16-m", category: "接続詞（1）", type: "4choice",
       question: "No sooner had we got up on deck ( &nbsp; &nbsp; &nbsp; ) a native gave a loud shout.",
@@ -12940,7 +12988,7 @@ const quizDataset = [
       answer: "sooner had he seen me than", audioText: "No sooner had he seen me than he ran away.",
       translation: "彼は私を見るとすぐに逃げ出した。",
       explanation: "＜No sooner ＋ had ＋ S ＋ 過去分詞 ～ than ...＞（〜するとすぐに…）の倒置形です。No の後ろに＜sooner had he seen me＞を置き、最後に than を続けます。",
-      difficulty: "応用", school: "獨協大"   },
+      difficulty: "応用", school: "独協大"   },
 
   {  page: 57, no: "17-a", category: "接続詞（1）", type: "4choice",
       question: "Children can go and see the movie ( &nbsp; &nbsp; &nbsp; ) condition that their parents go together with them.",
@@ -13042,7 +13090,7 @@ const quizDataset = [
       answer: "so difficult a subject", audioText: "Philosophy is not so difficult a subject as you imagine it is.",
       translation: "哲学は、あなたが想像しているほど難しい科目ではない。",
       explanation: "＜not so ＋ 形容詞 ＋ a/an ＋ 名詞 ＋ as ...＞（…ほど〜な…ではない）の語順で、so difficult a subject が正解です。so は形容詞とセットで a/an の前に置くので、so difficult subject（冠詞がない）、so a difficult subject（so と形容詞の間に a が入る）、a so difficult subject（a が so の前）はいずれも誤りです。※ subject は「科目、教科、学問」の意味です。",
-      difficulty: "応用", school: "慶應義塾大"   },
+      difficulty: "応用", school: "慶応義塾大"   },
 
   {  page: 59, no: "1-f", category: "接続詞（2）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>He is not ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) such a thing.<br><small>彼はそのようなことを信じてしまうほど愚かではない。</small>",
@@ -13128,7 +13176,7 @@ const quizDataset = [
       answer: "if", audioText: "I wonder if he will come.",
       translation: "彼が来るかどうか気になる。",
       explanation: "＜wonder if ～＞で「〜かどうかと思う」を表します。この if は「もし〜なら」ではなく、wonder の目的語になる名詞節を導く「〜かどうか」の意味です。that は事実を述べる節につなぐ語で「かどうか」の意味にならず、which は「どちら」を選ぶ疑問詞で he will come の前には置けません。for は前置詞なので、後ろに節を続けることはできません。",
-      difficulty: "基礎", school: "鹿児島純心"   },
+      difficulty: "基礎", school: "鹿児島純心大"   },
 
   {  page: 59, no: "3-2", category: "接続詞（2）", type: "4choice",
       question: "I wonder if she ( &nbsp; &nbsp; &nbsp; ) to the party tonight.",
@@ -13232,7 +13280,7 @@ const quizDataset = [
       answer: "will rain", audioText: "I can't tell if it will rain tomorrow.",
       translation: "明日雨が降るかどうか、私にはわからない。",
       explanation: "＜can't tell if ～＞（〜かどうかわからない）の if は名詞節を導くので、tomorrow（明日）のことは will rain で表します。is raining と has been raining は現在・現在完了進行形で、明日のことを表せません。rains は現在形で、名詞節の中で未来を表す標準的な形ではありません。",
-      difficulty: "標準", school: "駒澤大"   },
+      difficulty: "標準", school: "駒沢大"   },
 
   {  page: 59, no: "4-e", category: "接続詞（2）", type: "4choice",
       question: "I don't know when he ( &nbsp; &nbsp; &nbsp; ) come next time.",
@@ -13374,7 +13422,7 @@ const quizDataset = [
       answer: "so that", audioText: "I have drawn a picture so that my explanation will be clearer.",
       translation: "説明がよりわかりやすくなるように、私は絵を描いた。",
       explanation: "＜so that S will ～＞で「Sが～できるように」という目的を表します。in order は単体では後ろに S＋V を続けられませんが、in order that なら so that と同じ意味で使えます。for は前置詞なので後ろに節を続けられず、although は「〜だけれども」の意味で、文意が逆になります。",
-      difficulty: "基礎", school: "駒澤大"   },
+      difficulty: "基礎", school: "駒沢大"   },
 
   {  page: 59, no: "8-a", category: "接続詞（2）", type: "rewrite",
       question: "I closed the curtain so that the people walking outside could not see my room.<br>➔ I closed the curtain ( &nbsp; &nbsp; &nbsp; ) the people walking outside should see my room.<br><small>同意文完成</small>",
@@ -13395,7 +13443,7 @@ const quizDataset = [
       blankCount: 2, answer: ["lest", "should"], audioText: "He took a taxi. He did not want to be late again. He took a taxi lest he should be late again.",
       translation: "彼は二度と遅刻しないようにタクシーに乗った。",
       explanation: "「二度と遅れたくなかった」という内容を、＜lest S should ～＞（Sが～しないように）で表します。lest 自体に否定の意味があるので not は入れません。",
-      difficulty: "応用", school: "京都府医大・改"   },
+      difficulty: "応用", school: "京都府立医科大・改"   },
 
   { page: 59, no: "8-d", category: "接続詞（2）", type: "4choice",
     question: "He hurried to the station ( &nbsp; &nbsp; &nbsp; ) miss the last train.",
@@ -13683,7 +13731,7 @@ const quizDataset = [
       answer: "as", audioText: "Young as he was, he showed remarkable talent in business.",
       translation: "彼は若かったけれども、ビジネスで際立った才能を示した。",
       explanation: "＜形容詞 as S＋V＞は「〜だけれども」という譲歩を表し、though S＋V と同じ意味になります。Young as he was は Though he was young と同じ意味です。despite と regarding は前置詞、unless は「〜でない限り」の意味なので不適切です。",
-      difficulty: "標準", school: "慶應義塾大・改"   },
+      difficulty: "標準", school: "慶応義塾大・改"   },
 
   {  page: 59, no: "13-3", category: "接続詞（2）", type: "4choice",
       question: "( &nbsp; &nbsp; &nbsp; ) as he was, he tried to lift the heavy bag.",
@@ -13752,7 +13800,7 @@ const quizDataset = [
       blankCount: 2, answer: ["Poor", "as"], audioText: "In spite of his poverty he is not ashamed of himself. Poor as he is, he is not ashamed of himself.",
       translation: "彼は貧しいけれども、自分を恥じてはいない。",
       explanation: "In spite of his poverty（彼の貧しさにもかかわらず）は、＜形容詞 as S＋V＞の形で Poor as he is（彼は貧しいけれども）と書き換えられます。",
-      difficulty: "標準", school: "慶應義塾大"   },
+      difficulty: "標準", school: "慶応義塾大"   },
 
   {  page: 59, no: "14-1", category: "接続詞（2）", type: "4choice",
       question: "( &nbsp; &nbsp; &nbsp; ) hard he tried, he couldn't solve the problem.",
@@ -13776,7 +13824,7 @@ const quizDataset = [
       answer: "However", audioText: "However busy I am in the morning, I take a walk for about half an hour.",
       translation: "朝はどんなに忙しくても、私は30分ほど散歩をする。",
       explanation: "＜However 形容詞［副詞］S＋V＞は「どんなに〜しても」という譲歩を表し、No matter how 形容詞［副詞］S＋V と同じ意味です。No matter は単独では使えず、No matter how busy I am の形にしなければなりません。Whatever は＜whatever＋名詞＞、Whoever は「〜する人はだれでも」の意味なので、ここには合いません。",
-      difficulty: "標準", school: "名古屋外大"   },
+      difficulty: "標準", school: "名古屋外国語大"   },
 
   {  page: 59, no: "14-4", category: "接続詞（2）", type: "4choice",
       question: "( &nbsp; &nbsp; &nbsp; ) difficult it may be, I made up my mind to complete the project.",
@@ -14185,6 +14233,14 @@ const quizDataset = [
       explanation: "the number of ＋複数名詞は「〜の数」という意味で単数扱いです。in recent years（近年）に合わせて、現在完了進行形 has been increasing（増え続けている）にします。have been は複数扱いなので不可です。has は後ろの increasing と続けられず、are と would be は in recent years の内容に合いません。",
       difficulty: "標準", school: "神田外語大"   },
 
+  { page: 61, no: "10-d", category: "一致", type: "4choice",
+    question: "The number of people who visited China last year was very ( &nbsp; &nbsp; &nbsp; ) on account of the Shanghai Expo.",
+    choices: ["large", "many", "much", "plenty"],
+    answer: "large", audioText: "The number of people who visited China last year was very large on account of the Shanghai Expo.",
+    translation: "昨年中国を訪れた人の数は、上海万博のために非常に多かった。",
+    explanation: "主語は The number of people（人の数）で、「数が多い・少ない」は large・small で表すので、large が正解です。many は、many people のように、数えられる名詞の前に置いて数の多さを表す語で、number を述語で説明する形にはなりません。much は、不可算名詞の前に置く語です。plenty は plenty of ～（たくさんの～）の形で使います。※ a large population（多い人口）、a large audience（多数の観客）、a large family（大家族）、a large amount of money／a large sum of money（多額の金）のように、large は数や量の多さを表します。",
+    difficulty: "標準", school: "金城学院大", added: "2026-12-05"  },
+
   {  page: 61, no: "14-1", category: "一致", type: "4choice",
       question: "Ten years ( &nbsp; &nbsp; &nbsp; ) a long time to wait for someone.",
       choices: ["is", "are", "were", "have"],
@@ -14295,7 +14351,7 @@ const quizDataset = [
     answer: "Do you know how far it is from the earth to the sun", audioText: "Do you know how far it is from the earth to the sun?",
     translation: "地球から太陽までどれくらいあるか知っていますか。",
     explanation: "間接疑問文の問題で、疑問詞のあとは ＜S ＋ V＞ の語順になります。Do you know の後ろに how far it is（どのくらい離れているか）を続けて、from the earth to the sun（地球から太陽まで）と並べます。how far は距離をたずねる表現で、how long は時間の長さをたずねる表現なので、「地球から太陽まで」の距離には使えず、long が不要語です。",
-    difficulty: "標準", school: "松蔭女学院大", added: "2026-11-08"  },
+    difficulty: "標準", school: "神戸松蔭大", added: "2026-11-08"  },
 
   {  page: 63, no: "5-1", category: "代名詞（1）", type: "rewrite",
       question: "It ( &nbsp; &nbsp; &nbsp; ) me 30 minutes to come here by bus.<br><small>ここに来るのにバスで30分かかった。</small>",
@@ -14335,7 +14391,7 @@ const quizDataset = [
     answer: "would take longer than a lifetime to read", audioText: "It would take longer than a lifetime to read all these books.",
     translation: "これらの本を全部読むのは一生かかっても無理でしょう。",
     explanation: "＜It takes ＋ 時間 ＋ to 不定詞＞ は「～するのに（時間）がかかる」の意味で、形式主語 It が to 以下を指します。ここでは仮定の意味を表す would を使って、It would take longer than a lifetime to read ～ で「～を読むには一生より長くかかるだろう（一生かかっても無理だ）」となります。したがって It would take longer than a lifetime to read all these books. の語順になります。",
-    difficulty: "標準", school: "獨協大", added: "2026-10-31", round: 2  },
+    difficulty: "標準", school: "独協大", added: "2026-10-31", round: 2  },
 
   {  page: 63, no: "6-1", category: "代名詞（1）", type: "4choice",
       question: "It ( &nbsp; &nbsp; &nbsp; ) three years since he went to America.",
@@ -14359,7 +14415,7 @@ const quizDataset = [
       answer: "has been", audioText: "Ten years have passed since my grandfather died. It has been ten years since my grandfather died.",
       translation: "祖父が亡くなってから10年になる。",
       explanation: "Ten years have passed since ...（〜してから10年が過ぎた）は、It has been ten years since ... と書き換えられます。「〜してから…になる」は、＜It has been＋期間＋since＋S＋V（過去形）＞で表します。was は過去形なので、現在までの経過を表せません。passed と has passed は、後ろの ten years とつながらないため不可です。",
-      difficulty: "標準", school: "慶應義塾大・改"   },
+      difficulty: "標準", school: "慶応義塾大・改"   },
 
   { page: 63, no: "6-4", category: "代名詞（1）", type: "4choice",
     question: "It is already over three years ( &nbsp; &nbsp; &nbsp; ) David started working as a doctor.",
@@ -14439,7 +14495,7 @@ const quizDataset = [
       answer: "of", audioText: "It was careless of you to forget your homework.",
       translation: "宿題を忘れるなんて、あなたは不注意だった。",
       explanation: "＜It is［was］＋人の性質を表す形容詞＋of＋人＋to 不定詞＞の形で「…するとは、〜は〜だ［だった］」という意味を表します。人の性質を表す形容詞（kind、nice、careless、polite、wise、foolish など）のあとは、for ではなく of を使います。careless（不注意な）は人の性質を表す形容詞なので、of you が正解です。with と to は、この形では使いません。",
-      difficulty: "基礎", school: "慶應義塾大"   },
+      difficulty: "基礎", school: "慶応義塾大"   },
 
   {  page: 63, no: "9-2", category: "代名詞（1）", type: "4choice",
       question: "It was very careless ( &nbsp; &nbsp; &nbsp; ) him to leave the door unlocked last night.",
@@ -14519,7 +14575,7 @@ const quizDataset = [
     answer: "should be ignorant of the fact", audioText: "It is strange that a college student should be ignorant of the fact.",
     translation: "大学生ともあろう者がそんなことを知らないとは不思議だ。",
     explanation: "＜It is strange that S ＋ should ～＞のように、驚き・意外・残念などの感情を表す形容詞（strange, surprising, a pity など）に続く that 節では、should を使うことがあります（「～するとは」という意味です）。a college student should be ignorant of the fact で「大学生ともあろう者が事実を知らないとは」となります。＜be ignorant of ～＞は「～を知らない」という意味の表現です。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-11-09"  },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-11-09"  },
 
   {  page: 63, no: "14-1", category: "代名詞（1）", type: "4choice",
       question: "It goes ( &nbsp; &nbsp; &nbsp; ) saying that health is above wealth.",
@@ -14615,7 +14671,7 @@ const quizDataset = [
       answer: "it", audioText: "Most people find it natural that children should respect their parents.",
       translation: "ほとんどの人は、子どもが親を尊敬するのは当然のことだと考えている。",
       explanation: "＜think［find］it＋形容詞＋that 節＞の it は形式目的語で、that 節が真の目的語です。「〜ということを…だと思う［わかる］」という意味を表します。ここでは that children should respect their parents が真の目的語で、それを受ける形式目的語の it が正解です。them、so、being は、形式目的語としては使えません。natural のような判断を表す形容詞のあとの that 節では、should を使うことがあります。",
-      difficulty: "基礎", school: "慶應義塾大"   },
+      difficulty: "基礎", school: "慶応義塾大"   },
 
   {  page: 63, no: "15-c", category: "代名詞（1）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Don't you ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) his job so suddenly?<br><small>彼が突然仕事を辞めたのを不思議に思いませんか。</small>",
@@ -14847,7 +14903,7 @@ const quizDataset = [
     answer: "new book before finishing the one you are", audioText: "Don't start reading a new book before finishing the one you are reading.",
     translation: "読みかけの本を読み終わらないうちに、新しい本を読み出すな。",
     explanation: "前に出た名詞（book）の繰り返しを避けるために、代名詞 one を使います。the one you are reading は「あなたが今読んでいる（読みかけの）もの」の意味で、one の後ろには関係代名詞が省略されています（the one (that) you are reading）。「～する前に」は before ～ing で表し、before finishing the one ～ の形にします。したがって Don't start reading a new book before finishing the one you are reading. の語順になります。",
-    difficulty: "標準", school: "獨協大", added: "2026-10-31"  },
+    difficulty: "標準", school: "独協大", added: "2026-10-31"  },
 
   {  page: 65, no: "7-1", category: "代名詞（2）", type: "4choice",
       question: "There is ( &nbsp; &nbsp; &nbsp; ) strange about him.",
@@ -15151,7 +15207,7 @@ const quizDataset = [
       answer: "another", audioText: "To know is one thing, and to teach is another.",
       translation: "知っていることと教えることは別のことだ。",
       explanation: "＜A is one thing, and B is another.＞ は「AとBは別のものだ」という意味の慣用表現です。one thing（1つのこと）に対して、不特定の別の1つを表す another を使います。the other は2つのうち残りの1つが特定される場合に使うため、この慣用表現では不適切です。",
-      difficulty: "基礎", school: "慶應義塾大"   },
+      difficulty: "基礎", school: "慶応義塾大"   },
 
   {  page: 65, no: "13-2", category: "代名詞（2）", type: "4choice",
       question: "Saying is one thing, but doing is ( &nbsp; &nbsp; &nbsp; ).",
@@ -15294,7 +15350,7 @@ const quizDataset = [
       answer: "this country is like that of", audioText: "The climate of this country is like that of Japan.",
       translation: "この国の気候は日本の気候に似ている。",
       explanation: "「この国の気候」と「日本の気候」を比べる文で、climate の繰り返しを避けるために that を使い、that of Japan とします。like は「～に似ている」という前置詞で、＜be like ～＞ の形です。したがって、The climate of this country is like that of Japan. の語順になります。",
-      difficulty: "標準", school: "佛教大"   },
+      difficulty: "標準", school: "仏教大"   },
 
   { page: 65, no: "15-6", category: "代名詞（2）", type: "4choice",
     question: "Bob says that the structure of society is like ( &nbsp; &nbsp; &nbsp; ) of a family.",
@@ -15334,7 +15390,7 @@ const quizDataset = [
       answer: "those", audioText: "The ears of a rabbit are longer than those of a cat.",
       translation: "ウサギの耳はネコの耳より長い。",
       explanation: "「ウサギの耳」と「ネコの耳」を比べる文です。ears は複数名詞なので、繰り返しを避ける代名詞は those（those of a cat）になります。that と this は単数のものを指す語なので合いません。these は「これら」と近くのものを指す語で、of a cat のあとに続く形にはなりません。ones は of 句の前に単独では使わず、those of ～ が定型です。",
-      difficulty: "基礎", school: "姫路獨協大"   },
+      difficulty: "基礎", school: "姫路独協大"   },
 
   {  page: 65, no: "15-11", category: "代名詞（2）", type: "4choice",
       question: "This year's fashions are quite different from ( &nbsp; &nbsp; &nbsp; ) of last year.",
@@ -15494,7 +15550,7 @@ const quizDataset = [
       answer: ["Were", "it", "not"], audioText: "If it were not for your help, I could not finish this task. Were it not for your help, I could not finish this task.",
       translation: "あなたの助けがなければ、私はこの仕事を終えられないだろう。",
       explanation: "仮定法の if を省略すると、主語と動詞（be 動詞）が倒置になります。If it were not for ～ から If を省き、it were を were it の語順に入れ替えると、Were it not for ～ になります。空欄に入る語は順に Were / it / not です。（※ not の位置は it の後ろで、Were not it ～ とはなりません。）",
-      difficulty: "応用", school: "慶應義塾大"   },
+      difficulty: "応用", school: "慶応義塾大"   },
 
   {  page: 67, no: "2-6", category: "仮定法", type: "4choice",
       question: "( &nbsp; &nbsp; &nbsp; ) it not for your help, I could never succeed.",
@@ -15510,7 +15566,7 @@ const quizDataset = [
       answer: "Were", audioText: "Were it not for water, no living things could survive on Earth.",
       translation: "水がなければ、地球上のどんな生き物も生き延びられないだろう。",
       explanation: "if を省略した倒置の形 ＜Were it not for ～＞（もし〜がなければ）を作ります。主節が no living things could survive と仮定法過去の could を使っているので、現在の事実に反する仮定を表す were を文頭に出します。If を入れると it not for のあとに動詞がなく成り立ちません。Had it not for は been がなく、Had it not been for ～ の形でなければ使えません。Should は「万一〜なら」を表す形で、it not for とは続きません。",
-      difficulty: "応用", school: "慶應義塾大"   },
+      difficulty: "応用", school: "慶応義塾大"   },
 
   {  page: 67, no: "2-8", category: "仮定法", type: "4choice",
       question: "( &nbsp; &nbsp; &nbsp; ) not for sunlight, there would be no life on the earth.<br><small>太陽の光がなければ、地球上に生命は存在しないだろう。</small>",
@@ -15622,7 +15678,7 @@ const quizDataset = [
     answer: "But for", audioText: "But for your support, I would have been in real trouble.",
     translation: "あなたの支えがなかったら、私は本当に困ったことになっていただろう。",
     explanation: "＜But for ～＞ は「～がなかったならば」という意味の表現で、If it had not been for ～ と言い換えられます。ここでは、過去の事実に反する仮定を表す仮定法過去完了の文で、主節は ＜would ＋ have ＋ 過去分詞＞ の形になっています。Because of は「～のために」、With は「～があれば」、Instead of は「～の代わりに」という意味で、いずれも「～がなかったら」という意味になりません。",
-    difficulty: "標準", school: "駒澤大", added: "2026-11-29"  },
+    difficulty: "標準", school: "駒沢大", added: "2026-11-29"  },
 
   {  page: 67, no: "3-f", category: "仮定法", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) the ground.<br><small>重力がなければ、私たちは地面の上を歩くことができないだろう。</small>",
@@ -15830,7 +15886,7 @@ const quizDataset = [
       answer: "had had", audioText: "If I had had a map with me then, I would not have lost my way.",
       translation: "あのとき地図を持っていれば、道に迷わなかっただろうに。",
       explanation: "then（あのとき）と主節の would not have lost から、過去の事実と反対の仮定（仮定法過去完了）だと分かります。if節は＜had＋過去分詞＞にするので、「持っている」の have の過去分詞 had を使って had had（持っていれば）が正解です。have は現在形、had は仮定法過去（現在の事実と反対）、have had は現在完了で、いずれも過去の仮定を表せません。",
-      difficulty: "標準", school: "駒澤大"   },
+      difficulty: "標準", school: "駒沢大"   },
 
   {  page: 67, no: "6-3", category: "仮定法", type: "4choice",
       question: "If I ( &nbsp; &nbsp; &nbsp; ) more time then, I could have checked my report again.",
@@ -15862,7 +15918,7 @@ const quizDataset = [
     answer: "had been", audioText: "If you had been in my place, what would you have done?",
     translation: "もしあなたが私の立場だったら、どうしていたでしょうか。",
     explanation: "主節が ＜would ＋ have ＋ 過去分詞＞（would have done）の形なので、過去の事実に反する仮定を表す仮定法過去完了の文です。if 節の動詞は ＜had ＋ 過去分詞＞ になるので、had been が入ります。are と will be は現在・未来の内容を表す形で、have been は現在完了の形なので、仮定法過去完了の if 節にはなりません。",
-    difficulty: "標準", school: "駒澤大", added: "2026-11-29"  },
+    difficulty: "標準", school: "駒沢大", added: "2026-11-29"  },
 
   {  page: 67, no: "6-7", category: "仮定法", type: "4choice",
       question: "If you had not given me a ride, I ( &nbsp; &nbsp; &nbsp; ) the first train.",
@@ -15889,6 +15945,14 @@ const quizDataset = [
     difficulty: "標準", school: "岩手医科大", added: "2026-11-16"  },
 
   { page: 67, no: "6-10", category: "仮定法", type: "4choice",
+    question: "If I had known the truth ten years ago, I ( &nbsp; &nbsp; &nbsp; ) such terrible things to her.",
+    choices: ["didn’t say", "don’t say", "wouldn’t have said", "wouldn’t say"],
+    answer: "wouldn’t have said", audioText: "If I had known the truth ten years ago, I wouldn’t have said such terrible things to her.",
+    translation: "10年前に真実を知っていたら、彼女にあんなひどいことは言わなかっただろうに。",
+    explanation: "ten years ago（10年前）の事実と反対のことを仮定しているので、仮定法過去完了 ＜If ＋ 主語 ＋ had ＋ 過去分詞, 主語 ＋ would［could, might］＋ have ＋ 過去分詞＞ を使います。if 節が had known なので、主節は wouldn’t have said が正解です。didn’t say と don’t say は、仮定法ではない普通の文になり、if 節と合いません。wouldn’t say は仮定法過去（現在の事実に反する仮定）の形で、ten years ago という過去の時を表す語句と合いません。",
+    difficulty: "標準", school: "金城学院大", added: "2026-12-05"  },
+
+  { page: 67, no: "6-11", category: "仮定法", type: "4choice",
     question: "Takashi was badly injured in the car accident. If only he had left home five minutes later, he ( &nbsp; &nbsp; &nbsp; ) involved in it.",
     choices: ["would be", "would not be", "would have been", "would not have been"],
     answer: "would not have been", audioText: "Takashi was badly injured in the car accident. If only he had left home five minutes later, he would not have been involved in it.",
@@ -15896,7 +15960,7 @@ const quizDataset = [
     explanation: "＜If only ～＞ は「～でさえあればなあ」という仮定法で、ここでは過去の事実に反する内容を、If only he had left home ～（had ＋ 過去分詞）で表しています。主節は ＜would ＋ have ＋ 過去分詞＞ の形にします。「事故に巻き込まれた」という実際の事実と反対の内容になるので、否定の would not have been が入ります。would be と would not be は現在の内容を表し、would have been は文意が逆になります。",
     difficulty: "標準", school: "関東学院大", added: "2026-11-15", round: 2  },
 
-  { page: 67, no: "6-11", category: "仮定法", type: "sort",
+  { page: 67, no: "6-12", category: "仮定法", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>If he ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), he probably ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) office.<br><small>彼は辞職していなければ、解任されていただろう。</small>",
     words: ["would", "not", "from", "had", "resigned", "have", "removed", "been"],
     answer: "had not resigned would have been removed from", audioText: "If he had not resigned, he probably would have been removed from office.",
@@ -16168,6 +16232,14 @@ const quizDataset = [
       explanation: "前半は「万一〜したら」を表す ＜If S should ＋ 動詞の原形＞ で、If I should die と並べます。後半は「〜はどうなるだろう」を表す ＜What will become of ～?＞ で、what will become of my children の語順にします。become of ～ は「（人・物が）どうなる」という意味で、what が主語になります。",
       difficulty: "標準", school: "愛媛大"   },
 
+  { page: 67, no: "9-a", category: "仮定法", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Please don’t ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) if you have any questions.<br><small>質問があったら、遠慮なくおいでください。</small>",
+    words: ["come", "to", "hesitate", "to me"],
+    answer: "hesitate to come to me", audioText: "Please don’t hesitate to come to me if you have any questions.",
+    translation: "質問があったら、遠慮なくおいでください。",
+    explanation: "hesitate to ～ は「～するのをためらう」という意味で、Please don’t hesitate to ～ は「遠慮なく～してください」という依頼の決まり文句です。したがって、hesitate to come to me の語順になります。come to me は「私のところに来る」という意味で、to は hesitate の後ろの不定詞の to と、前置詞の to me の 2 つが使われます。",
+    difficulty: "標準", school: "岐阜聖徳学園大", added: "2026-12-05"  },
+
   {  page: 67, no: "10-1", category: "仮定法", type: "4choice",
       question: "If it ( &nbsp; &nbsp; &nbsp; ) to rain, we would have to cancel the match tomorrow.",
       choices: ["is", "were", "has", "had"],
@@ -16190,7 +16262,7 @@ const quizDataset = [
       answer: "were to rise", audioText: "Even if the sun were to rise in the west, he would not change his mind.",
       translation: "たとえ太陽が西から昇るとしても、彼は決心を変えないだろう。",
       explanation: "「太陽が西から昇る」という、実現しそうにない仮定は、＜If S were to ＋ 動詞の原形＞ で表します。Even if を使えば「たとえ〜するとしても」となり、were to rise が正解です。would arise と might raise は、if節の中で仮定の形になりません。raise は「〜を上げる」という他動詞で、自動詞の rise（昇る）が必要です。rouse は「〜を目覚めさせる」という他動詞で、文意に合いません。",
-      difficulty: "標準", school: "関西外語大"   },
+      difficulty: "標準", school: "関西外国語大"   },
 
   {  page: 67, no: "10-4", category: "仮定法", type: "4choice",
       question: "( &nbsp; &nbsp; &nbsp; ) I to tell you all the story of my life, one week would not be enough.",
@@ -16382,7 +16454,7 @@ const quizDataset = [
     answer: "my homework", audioText: "I have done all of my homework and I'd like to take a short break.",
     translation: "宿題を全部終えたので、少し休憩したいです。",
     explanation: "homework は不可算名詞なので、a をつけたり、複数形（homeworks）にしたりしません。また、all of の後ろには、my などの限定詞をつけた名詞が続くので、all of my homework（私の宿題の全部）とするのが正解です。a homework は不可算名詞に a をつけた誤り、homeworks と my homeworks は不可算名詞を複数形にした誤りです。",
-    difficulty: "基礎", school: "名古屋外大", added: "2026-11-15", round: 2  },
+    difficulty: "基礎", school: "名古屋外国語大", added: "2026-11-15", round: 2  },
 
   {  page: null, no: "6-2", category: "名詞", type: "4choice",
       question: "I have done all ( &nbsp; &nbsp; &nbsp; ), and I'd like to take a short break.",
@@ -16422,7 +16494,7 @@ const quizDataset = [
       answer: "would", audioText: "A wise person would never say such a thing.",
       translation: "賢い人なら、決してそんなことは言わないだろう。",
       explanation: "A wise person（賢い人なら）のように、主語が「もし〜なら」という条件の意味を含むとき、述語には仮定法の would などを使います。ここでは現在の仮定を表すので、would が正解です。will は直説法で、実際にそうなるという予想になってしまいます。is to は予定や義務、must は「〜しなければならない」「〜に違いない」の意味で、文意に合いません。",
-      difficulty: "標準", school: "慶應義塾大"   },
+      difficulty: "標準", school: "慶応義塾大"   },
 
   {  page: 67, no: "11-2", category: "仮定法", type: "4choice",
       question: "A true friend ( &nbsp; &nbsp; &nbsp; ) not betray you in such a situation.",
@@ -16494,7 +16566,7 @@ const quizDataset = [
       answer: "went", audioText: "It is time you went to bed.",
       translation: "もう寝る時間ですよ。",
       explanation: "＜It is time ＋ S ＋ 過去形＞ は「もう～する時間だ」という意味で、まだ実行していないことを促す仮定法の表現です。現在のことでも動詞は過去形（仮定法過去）を使うので、went が正解です。go は直説法の現在形で、この構文では過去形にする必要があります。are going（進行形）と have gone（現在完了）は、どちらもこの構文の形にならず、「寝る時間だ」という文意にも合いません。",
-      difficulty: "基礎", school: "慶應義塾大・改"   },
+      difficulty: "基礎", school: "慶応義塾大・改"   },
 
   { page: 67, no: "12-2", category: "仮定法", type: "4choice",
     question: "It’s time for you to go to bed.<br>➔ It’s time that you ( &nbsp; &nbsp; &nbsp; ) to bed.",
@@ -16708,7 +16780,7 @@ const quizDataset = [
       answer: "Otherwise", audioText: "Be sure to come here by noon. Otherwise we'll start without you.",
       translation: "正午までに必ずここに来なさい。そうしないと、あなたを置いて出発するよ。",
       explanation: "直前の文を受けて「そうでなければ」を表す副詞は Otherwise です（Otherwise ＝ If you don't come here by noon）。Nor は「～もまた…ない」という否定の意味で、文意が合いません。When、Unless、If は接続詞なので、後ろの we'll start without you だけでは、主節のない文になってしまいます。",
-      difficulty: "標準", school: "姫路獨協大"   },
+      difficulty: "標準", school: "姫路独協大"   },
 
   {  page: 67, no: "16-b", category: "仮定法", type: "4choice",
       question: "She was very tired last night.  ( &nbsp; &nbsp; &nbsp; ) she would have done her homework.",
@@ -16764,7 +16836,7 @@ const quizDataset = [
     answer: "any", audioText: "There were very few people, if any, who actually saw what happened.",
     translation: "実際に起こったことを見た人は、いるとしてもごくわずかしかいなかった。",
     explanation: "few ～, if any は「あるとしてもごくわずか」という意味の慣用表現で、if any は if there are any（もしいるとしても）が省略された形です。ever は seldom, if ever（あるとしてもめったに）のように頻度に使い、人数には使えません。many は few と意味が矛盾します。not は if not any などの形でないと成り立ちません。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-10-27" },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-10-27" },
 
   {  page: 67, no: "16-i", category: "仮定法", type: "4choice",
       question: "He has seldom, if ( &nbsp; &nbsp; &nbsp; ), spoken in public.",
@@ -17399,7 +17471,7 @@ const quizDataset = [
     answer: "were criticized for letting their daughter stay out late", audioText: "The parents were criticized for letting their daughter stay out late.",
     translation: "両親は娘の帰宅が遅いのを許しているので批判された。",
     explanation: "criticize A for ～ing（～したことで A を批判する）の受け身で、were criticized for の形になります。for の後ろは動名詞 letting で、＜let O 原形＞（O が～するのを許す）により letting their daughter stay out late（娘が遅くまで外出しているのを許す）となります。したがって、were criticized for letting their daughter stay out late の語順になります。",
-    difficulty: "標準", school: "実践女大", added: "2026-11-01"  },
+    difficulty: "標準", school: "実践女子大", added: "2026-11-01"  },
 
   { page: 71, no: "9-1", category: "前置詞（2）", type: "4choice",
     question: "He translated the novel ( &nbsp; &nbsp; &nbsp; ) English.",
@@ -17617,6 +17689,14 @@ const quizDataset = [
     explanation: "「～にもかかわらず」は in spite of ～ で表し、後ろには名詞（the snowstorm）が続きます。したがって、in spite of が正解です。instead of ～ は「～の代わりに」、owing to ～ は「～のために」、in addition to ～ は「～に加えて」という意味で、文意に合いません。※ snowstorm は「吹雪」という意味です。",
     difficulty: "基礎", school: "東海大"  },
 
+  { page: 71, no: "14-5", category: "前置詞（2）", type: "4choice",
+    question: "He went out without an umbrella ( &nbsp; &nbsp; &nbsp; ) the heavy rain.",
+    choices: ["according to", "in spite of", "instead of", "owing to", "with regard to"],
+    answer: "in spite of", audioText: "He went out without an umbrella in spite of the heavy rain.",
+    translation: "彼は大雨にもかかわらず、傘を持たずに出かけた。",
+    explanation: "「～にもかかわらず」という譲歩を表す前置詞は in spite of ～ なので、② が正解です。according to ～ は「～によれば」、instead of ～ は「～の代わりに」、owing to ～ は「～のせいで」という原因を表し、いずれも文意に合いません。with regard［respect］to ～ は「～に関して」という意味で、これも合いません。",
+    difficulty: "基礎", school: "九州産業大", added: "2026-12-05"  },
+
   { page: 71, no: "14-a", category: "前置詞（2）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) “No Smoking” signs, many people smoke in elevators.",
     choices: ["Although", "Despite", "However", "Instead of"],
@@ -17734,7 +17814,7 @@ const quizDataset = [
     answer: "grow up", audioText: "When I grow up, I want to be a doctor.",
     translation: "大きくなったら、私は医者になりたい。",
     explanation: "when の導く節は時を表す副詞節なので、未来のことでも現在形で表します。したがって、will grow は使えません。grew と grew up は過去形なので、未来の内容に合いません。また、人が「成長する、大人になる」は grow up で表すので、grow up が正解です。",
-    difficulty: "基礎", school: "駒澤大"  },
+    difficulty: "基礎", school: "駒沢大"  },
 
   { page: 73, no: "4-a", category: "口語表現（1）", type: "4choice",
     question: "I know you were born in New York but where were you ( &nbsp; &nbsp; &nbsp; ) ?",
@@ -18035,7 +18115,7 @@ const quizDataset = [
     answer: "so did Alice", audioText: "I had a good time, and so did Alice.",
     translation: "私は楽しい時間を過ごしたし、アリスもそうだった。",
     explanation: "「～もまたそうだ」は ＜So ＋ 助動詞 ＋ 主語＞ の語順で表します。前の文の動詞 had は一般動詞の過去形なので、did を使って受け、so did Alice となります。so Alice did のように倒置しない形や、did を前に置く did so Alice、did Alice so は、この意味を表す語順になりません。",
-    difficulty: "基礎", school: "関西外語大"  },
+    difficulty: "基礎", school: "関西外国語大"  },
 
   { page: 75, no: "14-5", category: "口語表現（2）", type: "4choice",
     question: "A: He’s been waiting for her for a long time.<br>B: ( &nbsp; &nbsp; &nbsp; ).",
@@ -18449,7 +18529,7 @@ const quizDataset = [
     blankCount: 1, answer: ["mind"], audioText: "She made up her mind to go abroad.",
     translation: "彼女は外国へ行くことを決心した。",
     explanation: "make up one’s mind (to ～) は「（～しようと）決心する」という意味の熟語で、decide to ～ とほぼ同じ意味を表します。したがって、空欄には mind が入ります。",
-    difficulty: "基礎", school: "九州芸工大"  },
+    difficulty: "基礎", school: "九州芸術工科大"  },
 
   { page: 79, no: "5-1", category: "成句（2）", type: "4choice",
     question: "She refused to put ( &nbsp; &nbsp; &nbsp; ) with him.",
@@ -18489,7 +18569,7 @@ const quizDataset = [
     answer: "being laughed", audioText: "I can’t stand being laughed at in front of others.",
     translation: "私は人の前で笑われることに我慢できない。",
     explanation: "stand は「～を我慢する」という意味の他動詞で、後ろには動名詞（～ing）を置きます。主語 I は「笑われる」側なので、受動態の動名詞 being laughed（＋ at）になります。laugh at ～ は「～を笑う」という意味の熟語で、受動態にしても at が残ります。したがって、being laughed が正解です。laughing は「笑う」という能動の意味になり、to be laughing と to laugh も、「笑われる」という受け身の意味を表せません。",
-    difficulty: "標準", school: "国士舘大"  },
+    difficulty: "標準", school: "国士館大"  },
 
   { page: 79, no: "5-c", category: "成句（2）", type: "4choice",
     question: "She couldn’t put up with the noise he made.<br>➔ She couldn’t ( &nbsp; &nbsp; &nbsp; ) the noise he made.<br><small>同意文完成</small>",
@@ -18545,7 +18625,7 @@ const quizDataset = [
     answer: "harm", audioText: "Smoking does you more harm than good.",
     translation: "喫煙は、あなたに益よりも害をもたらす。",
     explanation: "do ～ more harm than good は「～に益よりも害をもたらす」という意味の熟語です。than good と対になる語として、harm が入ります。nothing、mind、rest、temper は、この意味を表しません。",
-    difficulty: "標準", school: "駒澤大・改"  },
+    difficulty: "標準", school: "駒沢大・改"  },
 
   { page: 79, no: "7-d", category: "成句（2）", type: "4choice",
     question: "We must keep in mind that smoking ( &nbsp; &nbsp; &nbsp; ) us more harm than good.",
@@ -18607,7 +18687,7 @@ const quizDataset = [
     blankCount: 1, answer: ["on"], audioText: "They have been on good terms with the old couple next door.",
     translation: "彼らは隣りの高齢のカップルと良好な関係（間柄）を続けています。",
     explanation: "be on good terms with ～ は「～と仲がよい、～と良好な関係にある」という意味の熟語で、この文では現在完了形（have been）で使われています。したがって、空欄には on が入ります。",
-    difficulty: "基礎", school: "駒澤大"  },
+    difficulty: "基礎", school: "駒沢大"  },
 
   { page: 79, no: "8-4", category: "成句（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>We are ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) except the couple upstairs.<br><small>私たちは、階上に住んでいる夫婦を除いて、近所の人たちとうまくやっている。</small>",
@@ -18615,7 +18695,7 @@ const quizDataset = [
     answer: "on good terms with all our neighbors", audioText: "We are on good terms with all our neighbors except the couple upstairs.",
     translation: "私たちは、階上に住んでいる夫婦を除いて、近所の人たちとうまくやっている。",
     explanation: "＜be on good terms with ～＞は「～と仲が良い、うまくやっている」という意味の表現で、terms と複数形で使います。We are on good terms with all our neighbors（私たちは近所の人たちみんなとうまくやっている）となり、except the couple upstairs（階上に住んでいる夫婦を除いて）が続きます。",
-    difficulty: "標準", school: "慶應義塾大", added: "2026-11-11"  },
+    difficulty: "標準", school: "慶応義塾大", added: "2026-11-11"  },
 
   { page: 79, no: "9-1", category: "成句（2）", type: "rewrite",
     question: "I’ll ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) you next week.<br><small>来週君に連絡します。</small>",
