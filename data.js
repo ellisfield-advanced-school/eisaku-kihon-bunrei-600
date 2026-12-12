@@ -7862,13 +7862,6 @@ const quizDataset = [
     difficulty: "標準", school: "北海学園大・改" },
 
   { page: 41, no: "6-4", category: "動名詞（2）", type: "rewrite",
-    question: "I am ashamed that I did such a thing.<br>➔ I am ashamed of ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) such a thing.<br><small>同意文完成</small>",
-    blankCount: 2, answer: ["having", "done"], audioText: "I am ashamed of having done such a thing.", 
-    translation: "私はそのようなことをしたことを恥ずかしく思っている。",
-    explanation: "＜be ashamed that ＋ S ＋ V＞ を ＜be ashamed of ＋ 動名詞＞ に書き換えます。that 節の時制（did：過去）が主節の時制（am：現在）より前なので、完了動名詞（having ＋ 過去分詞）を使って of having done とします。I am ashamed of having done such a thing. となります。",
-    difficulty: "基礎", school: "関西大" },
-
-  { page: 41, no: "6-5", category: "動名詞（2）", type: "rewrite",
     question: "I was sure of ( &nbsp; &nbsp; &nbsp; ) having done his best.<br>➔ I was sure that he ( &nbsp; &nbsp; &nbsp; ) done his best.<br><small>同意文完成</small>",
     blankCount: 2, answer: ["his", "had"], audioText: "I was sure of his having done his best. I was sure that he had done his best.", 
     translation: "彼が全力を尽くしたことを私は確信していた。",
@@ -7892,14 +7885,6 @@ const quizDataset = [
     difficulty: "標準", school: "愛知学院大・改" },
 
   { page: 41, no: "6-c", category: "動名詞（2）", type: "4choice",
-    question: "I am ashamed ( &nbsp; &nbsp; &nbsp; ) kind to the old woman on the train.",
-    choices: ["not of having been", "of having been not", "of having not been", "of not having been"],
-    answer: "of not having been", audioText: "I am ashamed of not having been kind to the old woman on the train.", 
-    translation: "私は電車でそのおばあさんに親切にしなかったことを恥ずかしく思っている。",
-    explanation: "＜be ashamed of -ing＞（〜することを恥ずかしく思う）の構文です。完了動名詞（having been）を否定するときは、否定語 not を having の直前に置き、＜not having been＞ とします。したがって of not having been が入ります。of having not been も使われることがありますが、否定語を having の前に置く形が標準です。not of having been は of の位置が誤りで、of having been not は not の位置が不適切です。",
-    difficulty: "標準", school: "日本女子大" },
-
-  { page: 41, no: "6-d", category: "動名詞（2）", type: "4choice",
     question: "He is proud ( &nbsp; &nbsp; &nbsp; ) late for school.",
     choices: ["never have been", "never of being", "in never being", "of never having been"],
     answer: "of never having been", audioText: "He is proud of never having been late for school.", 
@@ -7907,7 +7892,7 @@ const quizDataset = [
     explanation: "＜be proud of -ing＞（〜することを誇りに思う）の構文です。過去の行為を表す完了動名詞（having been）を never で否定するときは、never を having の前に置き、＜of never having been＞ の語順になります。He is proud of never having been late for school. となります。never have been は動名詞の形ではなく、never of being は never の位置が誤りです。in never being は、proud のあとの前置詞が of ではなく in になっていて誤りです。",
     difficulty: "標準", school: "千葉工業大" },
 
-  { page: 41, no: "6-e", category: "動名詞（2）", type: "sort",
+  { page: 41, no: "6-d", category: "動名詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I am sure ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) the examination.<br><small>彼は試験に受からないと私は思う。</small>",
     words: ["his", "not", "of", "passing"],
     answer: "of his not passing", audioText: "I am sure of his not passing the examination.", 
@@ -7961,6 +7946,14 @@ const quizDataset = [
     translation: "君の作文は直す必要がありますよ。",
     explanation: "＜need -ing＞ は、「〜される必要がある」（＝ need to be 過去分詞）という受け身の意味を表します。主語の Your composition は「直される」側なので、動名詞 correcting が入ります。to correct は能動の意味になり、being correct と to be correct は「正しい」という意味の形容詞 correct を使った形で、「直す」の意味になりません。",
     difficulty: "基礎", school: "桜美林大" },
+
+  { page: 41, no: "9-3", category: "動名詞（2）", type: "4choice",
+    question: "The vending machine is out of order. It needs ( &nbsp; &nbsp; &nbsp; ).",
+    choices: ["repaired", "to repair", "repairing", "be repaired"],
+    answer: "repairing", audioText: "The vending machine is out of order. It needs repairing.",
+    translation: "その自動販売機は故障している。修理が必要だ。",
+    explanation: "＜need ～ing＞ は「～される必要がある」という受け身の意味を表し、＜need to be ＋ 過去分詞＞ と同じ意味です。It（自動販売機）は「修理される」側なので、repairing が入ります。repaired は、needs の後ろに過去分詞を直接置けないので誤りです。to repair は「（それが）修理する必要がある」という能動の意味になり、自動販売機が修理する側になってしまいます。be repaired は、needs の後ろに原形を置けず、needs to be repaired の形にする必要があるので誤りです。",
+    difficulty: "基礎", school: "札幌大", added: "2026-12-12"  },
 
   { page: 41, no: "9-a", category: "動名詞（2）", type: "4choice",
     question: "My car needs ( &nbsp; &nbsp; &nbsp; ).",
@@ -10596,7 +10589,7 @@ const quizDataset = [
     explanation: "＜none the less for［because］～＞ は、「〜だからといって少しも…でなくなるわけではない（〜にもかかわらず）」という意味を表します。Bill said that he loved her none the less for her faults. となります。all the more because は「〜なのでいっそう」という意味で、日本文と逆になります。no more with all と no less than は、この文では意味が通りません。",
     difficulty: "応用", school: "同志社大" },
 
-  { page: 49, no: "16-d", category: "比較（1）", type: "4choice",
+  { page: 49, no: "17-1", category: "比較（1）", type: "4choice",
     question: "Even the brightest of chimpanzees can no ( &nbsp; &nbsp; &nbsp; ) speak than they can fly.",
     choices: ["less", "least", "more", "most"],
     answer: "more", audioText: "Even the brightest of chimpanzees can no more speak than they can fly.",
@@ -10604,7 +10597,7 @@ const quizDataset = [
     explanation: "＜no more ... than ～＞ は、「〜と同様に…でない」という意味を表す否定比較の構文です。Even the brightest of chimpanzees can no more speak than they can fly. となります。less と most と least は、no のあとにこの構文を作れません。",
     difficulty: "標準", school: "東京薬科大" },
 
-  { page: 49, no: "16-e", category: "比較（1）", type: "4choice",
+  { page: 49, no: "17-2", category: "比較（1）", type: "4choice",
     question: "I am no ( &nbsp; &nbsp; &nbsp; ) able to operate this machine than he is.",
     choices: ["very", "more", "much", "far"],
     answer: "more", audioText: "I am no more able to operate this machine than he is.",
@@ -10612,7 +10605,7 @@ const quizDataset = [
     explanation: "＜no more ... than ～＞（〜と同様に…でない）の構文です。形容詞 able の比較級を作る more が入り、I am no more able to operate this machine than he is. となります。very と much と far は、no のあとで比較の構文を作れません。", 
     difficulty: "標準", school: "中央大" },
 
-  { page: 49, no: "16-f", category: "比較（1）", type: "4choice",
+  { page: 49, no: "17-3", category: "比較（1）", type: "4choice",
     question: "Neither Mary nor Tom can swim.<br>➔ Tom can ( &nbsp; &nbsp; &nbsp; ) swim than Mary can.<br><small>同意文完成</small>",
     choices: ["no more", "not more", "no less", "not less", "more or less"],
     answer: "no more", audioText: "Tom can no more swim than Mary can.",
@@ -10620,7 +10613,7 @@ const quizDataset = [
     explanation: "「どちらも〜できない」を、＜no more ... than ～＞（〜と同様に…できない）で言い換えます。Tom can no more swim than Mary can. で、「メアリーが泳げないのと同様にトムも泳げない」という意味になります。no less は「〜に劣らず」、not more と not less は「〜より多くない（少なくない）」、more or less は「多かれ少なかれ」という意味で、いずれも否定の内容になりません。",
     difficulty: "標準", school: "中央大" },
 
-  { page: 49, no: "16-g", category: "比較（1）", type: "4choice",
+  { page: 49, no: "17-4", category: "比較（1）", type: "4choice",
     question: "My father was no more a scientist than his brother ( &nbsp; &nbsp; &nbsp; )",
     choices: ["did", "did not", "was", "was not"],
     answer: "was", audioText: "My father was no more a scientist than his brother was.",
@@ -10628,7 +10621,7 @@ const quizDataset = [
     explanation: "＜no more A than B＞ の比較構文です。no more が全体を否定する意味で、than 以下は肯定形で書くので、his brother was（a scientist）となり、was が入ります。was not を使うと二重否定になってしまいます。did と did not は、be 動詞 was を受ける形になっていません。",
     difficulty: "応用", school: "青山学院大" },
 
-  { page: 49, no: "16-h", category: "比較（1）", type: "sort",
+  { page: 49, no: "17-5", category: "比較（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) you are a scientist.<br><small>私が詩人でないのは君が科学者でないのと同じだ。</small>",
     words: ["poet", "than", "more", "am", "no", "a"],
     answer: "am no more a poet than", audioText: "I am no more a poet than you are a scientist.",
@@ -10636,7 +10629,7 @@ const quizDataset = [
     explanation: "＜no more A than B＞ は、「B でないのと同様に A でない」という意味を表します。主語 I に am no more a poet を続け、比較の接続詞 than をつなげて、I am no more a poet than you are a scientist. の順に並べます。",
     difficulty: "標準", school: "神戸学院大" },
 
-  { page: 49, no: "16-i", category: "比較（1）", type: "4choice",
+  { page: 49, no: "17-6", category: "比較（1）", type: "4choice",
     question: "My car is ( &nbsp; &nbsp; &nbsp; ) expensive than yours.",
     choices: ["no less", "neither less", "no fewer", "neither fewer"],
     answer: "no less", audioText: "My car is no less expensive than yours.",
@@ -10644,13 +10637,21 @@ const quizDataset = [
     explanation: "＜no less ～ than ...＞ は「…に劣らず～」「…と同じくらい～」という意味を表します。less expensive（より高価でない）を no で打ち消すので、「同じくらい高価だ」という意味になります。fewer は数えられる名詞の複数形に使う語で、形容詞 expensive の前には使えません。neither は ＜neither A nor B＞ の形で使い、比較級の前に置いて使うことはできません。",
     difficulty: "標準", school: "東海大（医）", added: "2026-10-26" },
 
-  { page: 49, no: "16-j", category: "比較（1）", type: "4choice",
+  { page: 49, no: "17-7", category: "比較（1）", type: "4choice",
     question: "<small class='instruction-note'>次の文とほぼ同じ意味を表すものを選びなさい。</small><br>She is no less intelligent than her sister.",
     choices: ["She is intelligent, but her sister isn't.", "Her sister is intelligent, but she isn't.", "She is not as intelligent as her sister.", "She is just as intelligent as her sister."],
     answer: "She is just as intelligent as her sister.", audioText: "She is no less intelligent than her sister.",
     translation: "彼女は妹に劣らず知的です（妹と同じように知性があります）。",
     explanation: "＜no less ～ than ...＞ は「…に劣らず～」「…と同じくらい～」という意味で、「彼女は妹と同じくらい知的だ」を表します。したがって She is just as intelligent as her sister. が正解です。a は「彼女は知的だが妹はそうではない」、b は「妹は知的だが彼女はそうではない」、c は「彼女は妹ほど知的ではない」という意味で、いずれも合いません。",
     difficulty: "応用", school: "立命館大", added: "2026-10-31"  },
+
+  { page: 49, no: "17-8", category: "比較（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Money ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) is.<br><small>遊びが人生の目的でないのと同様に、お金は人生の目的ではあるまい。</small>",
+    words: ["any", "is", "life", "more", "not", "of", "play", "purpose", "than", "the"],
+    answer: "is not the purpose of life any more than play", audioText: "Money is not the purpose of life any more than play is.",
+    translation: "遊びが人生の目的でないのと同様に、お金は人生の目的ではあるまい。",
+    explanation: "＜not ～ any more than …＞ は、「…が～でないのと同様に、～でない」という意味の表現で、no more … than ～ と同じ意味です（A is no more B than C is. ＝ A is not B any more than C is.）。ここでは、play is の後ろの the purpose of life が省略されており、Money is not the purpose of life any more than play is (the purpose of life). の形です。したがって、is not the purpose of life any more than play の語順になります。",
+    difficulty: "応用", school: "青山学院大", added: "2026-12-12"  },
 
   { page: 51, no: "1-1", category: "比較（2）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) 1,100 people live on each square mile of land in that country.",
@@ -11511,6 +11512,14 @@ const quizDataset = [
       translation: "これは彼が先日引き合いに出した本です。",
       explanation: "refer to ~（〜に言及する、〜を引き合いに出す）という熟語の前置詞 to を関係代名詞 which の前に置いた＜前置詞＋関係代名詞＞の形です。to which he referred で「彼がそれについて言及した」という意味になります。",
       difficulty: "標準", school: ""   },
+
+  { page: 53, no: "9-g", category: "関係詞（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>You must ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) living.<br><small>あなたがたが住んでいるこの美しい地球を大切にしなければならない。</small>",
+    words: ["are", "which", "this beautiful earth", "you", "on", "take care of"],
+    answer: "take care of this beautiful earth on which you are", audioText: "You must take care of this beautiful earth on which you are living.",
+    translation: "あなたがたが住んでいるこの美しい地球を大切にしなければならない。",
+    explanation: "＜前置詞 ＋ 関係代名詞＞ の形で、this beautiful earth を修飾する関係詞節をつくります。「地球に住む」は live on the earth なので、on which you are living（あなたがたがその上に住んでいる）となります。前置詞 on が関係代名詞 which の前に出た形です。take care of ～ は「～を大切にする、～の世話をする」で、must の後ろに置きます。したがって、take care of this beautiful earth on which you are の順になります。",
+    difficulty: "標準", school: "愛知工業大", added: "2026-12-12"  },
 
   {  page: 53, no: "10-1", category: "関係詞（1）", type: "4choice",
       question: "Mr. Smith, ( &nbsp; &nbsp; &nbsp; ) taught us English last year, has returned to London.",
@@ -13437,6 +13446,14 @@ const quizDataset = [
       explanation: "＜such ＋ a ＋ 形容詞 ＋ 名詞 ＋ that ...＞（とても〜な…なので〜だ）の構文です。such a nice day that ... の語順にします。",
       difficulty: "標準", school: "東京家政大"   },
 
+  { page: 59, no: "1-7", category: "接続詞（2）", type: "4choice",
+    question: "Her embarrassment was such ( &nbsp; &nbsp; &nbsp; ) she lost control of herself.",
+    choices: ["as", "but", "that", "what"],
+    answer: "that", audioText: "Her embarrassment was such that she lost control of herself.",
+    translation: "彼女の当惑はひどいもので、彼女は自分を抑えられなくなった。",
+    explanation: "＜S ＋ be ＋ such that ～＞ は、「Sはとても（そのようなもの）なので～」という意味で、such が補語の位置にあり、that 以下が結果を表します。Her embarrassment was such that she lost control of herself. で、「彼女の当惑は、自分を抑えられなくなるほどのものだった」となります。as は such as ～（～のような）の形で使います。but と what は、such の後ろに置いて結果を表すことができません。",
+    difficulty: "標準", school: "学習院大", added: "2026-12-12"  },
+
   {  page: 59, no: "1-a", category: "接続詞（2）", type: "4choice",
       question: "It's ( &nbsp; &nbsp; &nbsp; ) a long time since I started to teach at this school.",
       choices: ["much", "pretty", "quite", "so"],
@@ -14953,6 +14970,41 @@ const quizDataset = [
       explanation: "necessary のような「必要・当然」を表す形容詞のあとの that 節では、＜(should) ＋ 動詞の原形＞を使います（should は省略できます）。したがって、原形の go が正解です。will go と can go は、ふつうの助動詞を使う形で、「～する必要がある」という意味の that 節に合いません。to go は、that 節の中の動詞の形として成り立ちません。",
     difficulty: "標準", school: "東洋大", added: "2026-10-25"  },
 
+  { page: 63, no: "11-a", category: "代名詞（1）", type: "rewrite",
+    question: "He should be ashamed ( &nbsp; &nbsp; &nbsp; ) himself for having done that.<br><small>そんなことをするなんて彼は恥を知るべきだ。</small>",
+    blankCount: 1, answer: ["of"], audioText: "He should be ashamed of himself for having done that.", translation: "そんなことをするなんて、彼は恥を知るべきだ。",
+    explanation: "＜be ashamed of ～＞ は「～を恥じる」という意味です。ここでは、of の後ろに再帰代名詞 himself（彼自身）を置いて、be ashamed of himself（自分自身を恥じる）の形になります。for having done that は、「そんなことをしたことで」という理由を表し、having done（完了動名詞）で、「恥じる」時点より前にしたことを表しています。",
+    difficulty: "基礎", school: "法政大", added: "2026-12-12"  },
+
+  { page: 63, no: "11-b", category: "代名詞（1）", type: "rewrite",
+    question: "He is ashamed that he has made such a mistake.<br>➔ He is ashamed ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) made such a mistake.<br><small>同意文完成</small>",
+    blankCount: 2, answer: ["of", "having"], audioText: "He is ashamed that he has made such a mistake. He is ashamed of having made such a mistake.", translation: "彼はそのような間違いをしたことを恥じている。",
+    explanation: "＜be ashamed that ＋ S ＋ V＞ を ＜be ashamed of ＋ 動名詞＞ に書き換えます。that 節の主語（he）が主節の主語と同じなので、of の後ろに動名詞を置きます。that 節が現在完了（has made）で、主節の「恥じている」より前の内容なので、完了動名詞 having made（having ＋ 過去分詞）を使い、of having made とします。",
+    difficulty: "基礎", school: "武庫川女子大", added: "2026-12-12"  },
+
+  { page: 63, no: "11-c", category: "代名詞（1）", type: "rewrite",
+    question: "I am ashamed that I did such a thing.<br>➔ I am ashamed of ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) such a thing.<br><small>同意文完成</small>",
+    blankCount: 2, answer: ["having", "done"], audioText: "I am ashamed of having done such a thing.", 
+    translation: "私はそのようなことをしたことを恥ずかしく思っている。",
+    explanation: "＜be ashamed that ＋ S ＋ V＞ を ＜be ashamed of ＋ 動名詞＞ に書き換えます。that 節の時制（did：過去）が主節の時制（am：現在）より前なので、完了動名詞（having ＋ 過去分詞）を使って of having done とします。I am ashamed of having done such a thing. となります。",
+    difficulty: "基礎", school: "関西大" },
+
+  { page: 63, no: "11-d", category: "代名詞（1）", type: "4choice",
+    question: "I am ashamed ( &nbsp; &nbsp; &nbsp; ) kind to the old woman on the train.",
+    choices: ["not of having been", "of having been not", "of having not been", "of not having been"],
+    answer: "of not having been", audioText: "I am ashamed of not having been kind to the old woman on the train.", 
+    translation: "私は電車でそのおばあさんに親切にしなかったことを恥ずかしく思っている。",
+    explanation: "＜be ashamed of -ing＞（〜することを恥ずかしく思う）の構文です。完了動名詞（having been）を否定するときは、否定語 not を having の直前に置き、＜not having been＞ とします。したがって of not having been が入ります。of having not been も使われることがありますが、否定語を having の前に置く形が標準です。not of having been は of の位置が誤りで、of having been not は not の位置が不適切です。",
+    difficulty: "標準", school: "日本女子大" },
+
+  { page: 63, no: "11-e", category: "代名詞（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Karen ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) not ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) their homework.<br><small>カレンは、子どもたちの宿題を手伝ってやれないことを恥じていた。</small>",
+    words: ["help", "was", "able", "ashamed", "being", "to", "her children", "of", "with"],
+    answer: "was ashamed of being able to help her children with", audioText: "Karen was ashamed of not being able to help her children with their homework.",
+    translation: "カレンは、子どもたちの宿題を手伝ってやれないことを恥じていた。",
+    explanation: "＜be ashamed of ～ing＞（～することを恥じる）の形で、前半は was ashamed of となります。of の後ろは動名詞で、「手伝ってやれないこと」を not being able to help で表し、否定語 not は動名詞 being の直前に置かれています（問題文に書かれています）。＜help ＋ 人 ＋ with ～＞ は「人の～を手伝う」で、help her children with their homework（子どもたちの宿題を手伝う）となります。したがって、was ashamed of / being able to help her children with の順になります。",
+    difficulty: "応用", school: "西南学院大", added: "2026-12-12"  },
+
   { page: 63, no: 12, category: "代名詞（1）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>It is strange that a college student ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) .<br><small>大学生ともあろう者がそんなことを知らないとは不思議だ。</small>",
     words: ["ignorant", "the", "be", "fact", "should", "of"],
@@ -14992,6 +15044,14 @@ const quizDataset = [
       translation: "勤勉が成功の秘訣であることは言うまでもない。",
       explanation: "It goes without saying that ... は「〜は言うまでもない」という意味で、Needless to say, ... や It is needless to say that ... と同じ意味を表します。1つ目の文は It goes without saying that ...、2つ目の文は It is needless to say that ... となります。",
       difficulty: "標準", school: "奈良県立医科大"   },
+
+  { page: 63, no: "14-5", category: "代名詞（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>It ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) else.<br><small>健康が他の何よりも大切であることは言うまでもない。</small>",
+    words: ["anything", "goes", "health", "important", "is", "more", "saying", "than", "that", "without"],
+    answer: "goes without saying that health is more important than anything", audioText: "It goes without saying that health is more important than anything else.",
+    translation: "健康が他の何よりも大切であることは言うまでもない。",
+    explanation: "＜It goes without saying that ～＞ は「～は言うまでもない」という意味で、It の後ろに goes without saying that を続けます。that 節の中は、health is more important than anything else（健康は他の何よりも大切だ）で、＜比較級 ＋ than anything else＞ は、「他の何よりも～」という最上級の意味を表します。したがって、goes without saying that health is more important than anything の語順になります。",
+    difficulty: "標準", school: "青山学院大", added: "2026-12-12"  },
 
   {  page: 63, no: "15-1", category: "代名詞（1）", type: "sort",
       question: "<small class='instruction-note'>次の語句を並び替えなさい。</small><br>I think ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) at once.",
