@@ -10127,6 +10127,14 @@ const quizDataset = [
     explanation: "前文の「準決勝で負傷した」に対して、後文で「決勝に勝って優勝した」と逆接の内容を述べているので、文頭に置ける接続副詞 Nevertheless が入ります。Even though は接続詞で、後ろの節が従属節になるため、このままでは文が成立しません。In spite of は「～にもかかわらず」、Instead of は「～の代わりに」という前置詞（句）で、後ろに名詞が必要です。また Instead of は文意にも合いません。",
     difficulty: "標準", school: "京都産業大"  },
 
+  { page: 47, no: "16-8", category: "形容詞・副詞", type: "4choice",
+    question: "( &nbsp; &nbsp; &nbsp; ) to his expectations, Peter ran out of money halfway through his vacation.",
+    choices: ["Unlike", "Likely", "Contrary", "Following"],
+    answer: "Contrary", audioText: "Contrary to his expectations, Peter ran out of money halfway through his vacation.",
+    translation: "彼の予想に反して、ピーターは休暇の途中でお金が尽きてしまった。",
+    explanation: "＜contrary to ～＞ は「～に反して、～とは逆に」という意味で、contrary to his expectations は「彼の予想に反して」となります。Unlike は「～と違って」という意味で、unlike の後ろには比べる対象を置くため、his expectations とは合いません（to も続きません）。Likely は形容詞で「ありそうな」という意味なので、文頭で to his expectations と結びつきません。Following は「～に続いて、～の後で」という意味で、後ろに to を続けません。",
+    difficulty: "標準", school: "上智大", added: "2026-12-12"  },
+
   { page: 49, no: "2-1", category: "比較（1）", type: "4choice",
     question: "Mrs. Ryan is not so young ( &nbsp; &nbsp; &nbsp; ).",
     choices: ["as she looks", "as she looked at", "when she looks", "when she was looked"],
@@ -14235,7 +14243,15 @@ const quizDataset = [
       explanation: "＜However 形容詞［副詞］S＋V＞は「どんなに〜しても」という譲歩を表し、No matter how 形容詞［副詞］S＋V と同じ意味です。However difficult it may be で「どんなに難しくても」という意味になります。Forever（永遠に）、Moreover（さらに）は副詞で、節をつなぐ働きがありません。Whatever は後ろに形容詞だけを続けることはできません。",
       difficulty: "基礎", school: "藤女子大"   },
 
-  {  page: 59, no: "14-5", category: "接続詞（2）", type: "sort",
+  { page: 59, no: "14-5", category: "接続詞（2）", type: "4choice",
+    question: "Kathy wants to buy her own house in the future, ( &nbsp; &nbsp; &nbsp; ) small it may be.",
+    choices: ["however", "no matter", "even if", "whatever"],
+    answer: "however", audioText: "Kathy wants to buy her own house in the future, however small it may be.",
+    translation: "キャシーは、どんなに小さくても、将来自分の家を買いたいと思っている。",
+    explanation: "＜however ＋ 形容詞 ＋ S ＋ may be＞ は、「どんなに～でも」という譲歩を表します。however small it may be で、「それ（家）がどんなに小さくても」という意味になります。no matter は、no matter how small it may be のように、how が必要です。even if は、even if it may be small のように、if の直後に主語と動詞を置きます。whatever は、whatever size it may be のように、名詞を修飾するか、whatever it may be の形で使い、直後に形容詞 small を置けません。",
+    difficulty: "基礎", school: "西南学院大", added: "2026-12-12"  },
+
+  {  page: 59, no: "14-6", category: "接続詞（2）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), he could not open the door.<br><small>どんなに一生懸命試みても、彼はそのドアを開けることができなかった。</small>",
       words: ["he", "tried", "hard", "however"],
       answer: "however hard he tried", audioText: "However hard he tried, he could not open the door.",
@@ -14243,7 +14259,7 @@ const quizDataset = [
       explanation: "＜However 形容詞［副詞］S＋V＞は「どんなに〜しても」という譲歩を表し、No matter how 形容詞［副詞］S＋V と同じ意味です。However hard he tried の語順になります。However の直後に形容詞［副詞］の hard を置き、そのあとに S＋V（he tried）を続けます。",
       difficulty: "基礎", school: "中央大"   },
 
-  {  page: 59, no: "14-6", category: "接続詞（2）", type: "sort",
+  {  page: 59, no: "14-7", category: "接続詞（2）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), we won't be in time for the first train.<br><small>どんなに早く出発しても、始発電車には間に合わないだろう。</small>",
       words: ["start", "early", "we", "however"],
       answer: "however early we start", audioText: "However early we start, we won't be in time for the first train.",
@@ -14251,7 +14267,7 @@ const quizDataset = [
       explanation: "＜However 形容詞［副詞］S＋V＞は「どんなに〜しても」という譲歩を表し、No matter how 形容詞［副詞］S＋V と同じ意味です。However early we start の語順になります。However の直後に副詞の early を置き、そのあとに S＋V（we start）を続けます。譲歩の副詞節の中では、未来のことでも現在形（start）を使います。",
       difficulty: "基礎", school: "立命館大"   },
 
-  {  page: 59, no: "14-7", category: "接続詞（2）", type: "sort",
+  {  page: 59, no: "14-8", category: "接続詞（2）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ), this book is difficult to understand.<br><small>どんなに注意深く読んでも、この本を理解するのは難しい。</small>",
       words: ["carefully", "read", "you", "it", "however"],
       answer: "however carefully you read it", audioText: "However carefully you read it, this book is difficult to understand.",
@@ -14259,7 +14275,7 @@ const quizDataset = [
       explanation: "＜However 形容詞［副詞］S＋V＞は「どんなに〜しても」という譲歩を表し、No matter how 形容詞［副詞］S＋V と同じ意味です。However carefully you read it の語順になります。However の直後に副詞の carefully を置き、そのあとに S＋V＋O（you read it）を続けます。",
       difficulty: "標準", school: "法政大"   },
 
-  {  page: 59, no: "14-8", category: "接続詞（2）", type: "sort",
+  {  page: 59, no: "14-9", category: "接続詞（2）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>You should not skip breakfast, ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>たとえどんなに忙しくても、朝食は抜くべきではない。<span class='fuyou-note'>〔3語不要〕</span></small>",
       words: ["you", "busy", "are", "how", "matter", "no", "however"],
       answer: "however busy you are", audioText: "You should not skip breakfast, however busy you are.",
