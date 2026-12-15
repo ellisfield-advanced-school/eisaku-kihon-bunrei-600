@@ -2682,7 +2682,15 @@ const quizDataset = [
     explanation: "know の目的語になる間接疑問文なので、語順は ＜疑問詞句(what time) ＋ 主語(Kevin) ＋ 助動詞(will)＞ で、疑問文の語順（will Kevin）にはしません。後ろの be home につながり、「ケビンが何時に帰宅するか」という意味になります。what time は2語で1つのチップです。",
     difficulty: "基礎", school: "大阪経済大"  },
 
-  { page: 17, no: "8-2", category: "疑問文（2）", type: "sort",
+  { page: 17, no: "8-2", category: "疑問文（2）", type: "4choice",
+    question: "Does anyone know ( &nbsp; &nbsp; &nbsp; )?",
+    choices: ["whose jacket this is", "whose jacket is this", "whose is this jacket", "whom is this jacket"],
+    answer: "whose jacket this is", audioText: "Does anyone know whose jacket this is?",
+    translation: "この上着がだれのものか、知っている人はいますか。",
+    explanation: "know の目的語になる間接疑問は、＜疑問詞 ＋ 主語 ＋ 動詞＞ の語順になります。whose jacket が疑問詞のまとまりで、その後ろに this is を続けて、whose jacket this is とします。whose jacket is this と whose is this jacket は、疑問文の語順のままなので誤りです。whom は「だれを」という意味で、「だれの上着か」を表せません。",
+    difficulty: "基礎", school: "清泉女子大", added: "2026-12-15"  },
+
+  { page: 17, no: "8-3", category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I wonder ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>彼は何時に着くかなあ。</small>",
     words: ["will", "time", "he", "what", "arrive"],
     answer: "what time he will arrive", audioText: "I wonder what time he will arrive.",
@@ -2690,7 +2698,7 @@ const quizDataset = [
     explanation: "wonder の後ろに続く間接疑問文です。疑問詞句 what time の後ろは、疑問文の語順（will he ～）ではなく、＜主語(he) ＋ 助動詞(will) ＋ 動詞の原形(arrive)＞ の平叙文の語順にします。「彼は何時に着くのかな」という意味です。what time は2語で1つのチップです。",
     difficulty: "基礎", school: "九州産業大"  },
 
-  { page: 17, no: "8-3", category: "疑問文（2）", type: "sort",
+  { page: 17, no: "8-4", category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) ?<br><small>あなたのお考えがどのようなものかお伺いしてもよろしいでしょうか。</small>",
     words: ["what", "are", "ask", "I", "your opinions", "may"],
     answer: "May I ask what your opinions are", audioText: "May I ask what your opinions are?",
@@ -2698,7 +2706,7 @@ const quizDataset = [
     explanation: "＜May I ask ～?＞ は「～をお尋ねしてもよろしいですか」という丁寧な表現です。ask の目的語に間接疑問文を続け、＜what ＋ 主語(your opinions) ＋ 動詞(are)＞ の語順にします。what は are の補語にあたるので、are が文末に来る点に注意しましょう。",
     difficulty: "標準", school: "拓殖大"  },
 
-  { page: 17, no: "8-4", category: "疑問文（2）", type: "sort",
+  { page: 17, no: "8-5", category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) for her birthday.<br><small>彼女の誕生日に何を買うつもりなのか、彼に尋ねた。</small>",
     words: ["what", "was", "asked", "buy", "to", "him", "he", "going"],
     answer: "asked him what he was going to buy", audioText: "I asked him what he was going to buy for her birthday.",
@@ -2706,7 +2714,7 @@ const quizDataset = [
     explanation: "ask A B（AにBを尋ねる）の B に、間接疑問 ＜what＋主語＋動詞＞ が入ります。間接疑問では what he was going to buy のように、疑問詞の後ろは主語＋動詞の語順になります。was going to ～ は「～するつもりだった」です。したがって、asked him what he was going to buy の語順になります。",
     difficulty: "標準", school: "龍谷大", added: "2026-11-01", round: 2  },
 
-  { page: 17, no: "8-5", category: "疑問文（2）", type: "sort",
+  { page: 17, no: "8-6", category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>My friend ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) Japan.<br><small>隣に住んでいる友達が、いつ日本を発つか聞いてきた。</small>",
     words: ["living", "next door", "asked", "me", "when", "I", "was", "leaving"],
     answer: "living next door asked me when I was leaving", audioText: "My friend living next door asked me when I was leaving Japan.",
@@ -2714,7 +2722,7 @@ const quizDataset = [
     explanation: "現在分詞 living next door（隣に住んでいる）が My friend を後ろから修飾します。asked me の後ろに、間接疑問 ＜when＋主語＋動詞＞ が続き、when I was leaving（いつ発つのか）となります。したがって、living next door asked me when I was leaving の語順になります。",
     difficulty: "標準", school: "金沢工業大", added: "2026-11-01", round: 2  },
 
-  { page: 17, no: "8-6", category: "疑問文（2）", type: "sort",
+  { page: 17, no: "8-7", category: "疑問文（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Strangely, none ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>おかしなことに誰もそのレストランがどこにあるのか知らなかった。</small>",
     words: ["of", "us", "knew", "where", "the", "restaurant", "was"],
     answer: "of us knew where the restaurant was", audioText: "Strangely, none of us knew where the restaurant was.",
@@ -6086,6 +6094,14 @@ const quizDataset = [
     explanation: "I must do a lot of things today.（今日たくさんのことをしなければならない）を、I have a lot of things to do today.（今日やるべきことがたくさんある）に書き換えます。a lot of things を後ろから不定詞の形容詞的用法 to do が修飾する形で、空欄に入る語は順に to / do です。",
     difficulty: "基礎", school: "日本福祉大" },
 
+  { page: 35, no: "2-b", category: "不定詞（2）", type: "4choice",
+    question: "He realized that he had a lot of ( &nbsp; &nbsp; &nbsp; ) by this weekend.",
+    choices: ["work being done", "work be done", "work to do", "work doing"],
+    answer: "work to do", audioText: "He realized that he had a lot of work to do by this weekend.",
+    translation: "彼は、今週末までにやるべき仕事がたくさんあることに気づいた。",
+    explanation: "＜名詞 ＋ to ＋ 動詞の原形＞ は、「～するべき名詞」という意味の不定詞の形容詞的用法で、a lot of work to do は「やるべき仕事がたくさん」となります。work being done は「行われている仕事」、work be done は be の使い方が誤りです。work doing は、work が do される側なので、現在分詞は使えません。",
+    difficulty: "基礎", school: "芝浦工業大・改", added: "2026-12-15"  },
+
   { page: 35, no: "3-1", category: "不定詞（2）", type: "4choice",
     question: "Can you lend me something ( &nbsp; &nbsp; &nbsp; ) ? I don't have a pen.",
     choices: ["to write", "to write on", "to write with", "to write for"],
@@ -6684,6 +6700,14 @@ const quizDataset = [
     difficulty: "標準", school: "鹿児島大" },
 
   { page: 35, no: "12-2", category: "不定詞（2）", type: "4choice",
+    question: "My brother made me ( &nbsp; &nbsp; &nbsp; ) his room.",
+    choices: ["clean", "cleaned", "to clean", "cleaning"],
+    answer: "clean", audioText: "My brother made me clean his room.",
+    translation: "兄は私に彼の部屋を掃除させた。",
+    explanation: "＜make ＋ O ＋ 原形不定詞＞ は、「O に～させる」という使役の意味を表します。ここでは、me が O で、clean（原形）が入ります。cleaned（過去分詞）は、O が「～される」関係のときに使います。to clean は、make の使役では to をつけないので誤りです（受動態にすると to がつきます）。cleaning（現在分詞）も、この形では使えません。",
+    difficulty: "基礎", school: "大阪商業大", added: "2026-12-15"  },
+
+  { page: 35, no: "12-3", category: "不定詞（2）", type: "4choice",
     question: "Mr. Jones made Mary ( &nbsp; &nbsp; &nbsp; ) to the dentist's.",
     choices: ["go", "to go", "going", "have gone"],
     answer: "go", audioText: "Mr. Jones made Mary go to the dentist's.", 
@@ -6691,7 +6715,7 @@ const quizDataset = [
     explanation: "使役動詞 make は ＜make ＋ 目的語 ＋ 原形不定詞＞で「人に（強制的に）〜させる」を表します。Mr. Jones made Mary go to the dentist’s. となります。to go を使うのは受動態（Mary was made to go）のときで、この能動態の文では誤りです。going と have gone も、この形に合いません。",
     difficulty: "基礎", school: "鶴見大" },
 
-  { page: 35, no: "12-3", category: "不定詞（2）", type: "4choice",
+  { page: 35, no: "12-4", category: "不定詞（2）", type: "4choice",
     question: "Why did you go there ?<br>➔ What ( &nbsp; &nbsp; &nbsp; ) you go there ?<br><small>同意文完成</small>",
     choices: ["caused", "let", "made", "had"],
     answer: "made", audioText: "What made you go there?", 
@@ -6699,7 +6723,7 @@ const quizDataset = [
     explanation: "Why did you go there? を、無生物主語の What を使って書き換えます。空欄の後ろが ＜目的語（you）＋ 原形不定詞（go）＞ で、過去の文なので made が入ります（What made you go there?）。caused は後ろに to 不定詞をとり、let は「許す」の意味になります。had は、この形では不自然です。",
     difficulty: "標準", school: "東京国際大" },
 
-  { page: 35, no: "12-4", category: "不定詞（2）", type: "4choice",
+  { page: 35, no: "12-5", category: "不定詞（2）", type: "4choice",
     question: "This photograph makes her ( &nbsp; &nbsp; &nbsp; ) very young.",
     choices: ["look", "to look", "looked", "to looking"],
     answer: "look", audioText: "This photograph makes her look very young.", 
@@ -6707,7 +6731,7 @@ const quizDataset = [
     explanation: "使役動詞 make は ＜make ＋ 目的語 ＋ 原形不定詞＞ の形で、「（主語が）人を〜に見せる、〜させる」を表します。This photograph makes her look very young. となります。to look は make のあとでは使えず、looked は過去形、to looking は形が誤りです。",
     difficulty: "基礎", school: "関西大" },
 
-  { page: 35, no: "12-5", category: "不定詞（2）", type: "sort",
+  { page: 35, no: "12-6", category: "不定詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>This photo makes ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) really is.<br><small>この写真だと彼は年よりずっと若く見える。</small>",
     words: ["he", "him", "look", "much younger", "than"],
     answer: "him look much younger than he", audioText: "This photo makes him look much younger than he really is.",
@@ -6715,7 +6739,7 @@ const quizDataset = [
     explanation: "無生物主語 This photo に、使役動詞 ＜make ＋ 目的語 ＋ 原形不定詞＞ をつなげた形で、「この写真が彼を若く見せる」という意味になります。makes の後ろに him look を置き、「ずっと若く」は比較級 younger を much で強めた much younger です。「年よりも」は than he really is（本当の彼よりも）で表し、than の後ろでは主語になる he を使います。This photo makes him look much younger than he really is. の順に並べます。",
     difficulty: "標準", school: "九州産業大", added: "2026-11-13"  },
 
-  { page: 35, no: "12-6", category: "不定詞（2）", type: "sort",
+  { page: 35, no: "12-7", category: "不定詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) run away.<br><small>ほんのひと目ヘビを見ただけで、その少年は逃げ出した。</small>",
     words: ["the little boy", "the mere sight", "made", "the snake", "of"],
     answer: "the mere sight of the snake made the little boy", audioText: "The mere sight of the snake made the little boy run away.", 
@@ -6723,7 +6747,7 @@ const quizDataset = [
     explanation: "無生物主語 ＜the mere sight of ~＞（〜をほんの一目見ること）を主語にして、使役動詞 ＜make ＋ 目的語 ＋ 原形不定詞＞ につなげます。The mere sight of the snake made the little boy run away. の順に並べます。",
     difficulty: "標準", school: "大東文化大・改" },
 
-  { page: 35, no: "12-7", category: "不定詞（2）", type: "sort",
+  { page: 35, no: "12-8", category: "不定詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) a thing ?<br><small>どうしてそんなことをしようとしたのですか。</small>",
     words: ["do", "made", "such", "to", "try", "what", "you"],
     answer: "what made you try to do such", audioText: "What made you try to do such a thing?", 
@@ -6731,7 +6755,7 @@ const quizDataset = [
     explanation: "無生物主語の疑問文 ＜What made ＋ 目的語 ＋ 動詞の原形 ...?＞（何があなたに〜させたのか → どうして〜したのか）の形です。made you のあとに、＜try to do＞（〜しようとする）と ＜such a thing＞（そんなこと）を続け、What made you try to do such a thing? の順に並べます。",
     difficulty: "標準", school: "梅花女子大" },
 
-  { page: 35, no: "12-8", category: "不定詞（2）", type: "sort",
+  { page: 35, no: "12-9", category: "不定詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) to him ?<br><small>どうして彼にそんなことを言ったのですか？</small>",
     words: ["a", "made", "such", "tell", "thing", "you", "what"],
     answer: "what made you tell such a thing", audioText: "What made you tell such a thing to him?", 
@@ -6739,7 +6763,7 @@ const quizDataset = [
     explanation: "無生物主語の疑問文 ＜What made ＋ 目的語 ＋ 動詞の原形 ...?＞ の形です。made you の後ろに tell を置き、＜tell ＋ 物（such a thing）＋ to ＋ 人（him）＞ の語順で続けて、What made you tell such a thing to him? の順に並べます。",
     difficulty: "標準", school: "高崎経済大" },
 
-  { page: 35, no: "12-9", category: "不定詞（2）", type: "sort",
+  { page: 35, no: "12-10", category: "不定詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>What ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) ?<br><small>彼はどうして留学する気になったのですか。</small>",
     words: ["want", "abroad", "him", "made", "to", "study"],
     answer: "made him want to study abroad", audioText: "What made him want to study abroad?", 
@@ -6747,7 +6771,7 @@ const quizDataset = [
     explanation: "無生物主語の疑問文 ＜What made ＋ 目的語 ＋ 動詞の原形 ...?＞ の形です。made him のあとに ＜want to do＞（〜したい）と ＜study abroad＞（留学する）を続け、What made him want to study abroad? の順になります。",
     difficulty: "標準", school: "九州国際大" },
 
-  { page: 35, no: "12-10", category: "不定詞（2）", type: "sort",
+  { page: 35, no: "12-11", category: "不定詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>コーヒーを一杯飲んだら、気分が良くなりますよ。</small>",
     words: ["cup", "coffee", "make", "of", "you", "better", "feel", "will", "a"],
     answer: "a cup of coffee will make you feel better", audioText: "A cup of coffee will make you feel better.", 
@@ -7590,6 +7614,14 @@ const quizDataset = [
     explanation: "be proud of ～ing（～を誇りに思う）の形で、前置詞 of の後ろに動名詞 getting が続きます。動名詞の意味上の主語 you は、動名詞の直前に置いて of you getting とし、「あなたが金賞をとったこと」を表します。したがって、proud of you getting the gold の語順になります。",
     difficulty: "標準", school: "九州国際大", added: "2026-11-02", round: 2  },
 
+  { page: 39, no: "11-8", category: "動名詞（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>The accident was ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) late.<br><small>事故のため、彼の乗った飛行機は3時間遅れてしまった。</small>",
+    words: ["being", "blame", "for", "his airplane", "three hours", "to"],
+    answer: "to blame for his airplane being three hours", audioText: "The accident was to blame for his airplane being three hours late.",
+    translation: "事故のため、彼の乗った飛行機は3時間遅れてしまった。",
+    explanation: "be to blame for ～ は「～に対して責任がある、～の原因である」という意味です。for の後ろは動名詞で、his airplane が動名詞 being の意味上の主語（his airplane being ～）です。three hours late は「3時間遅れて」という意味です。したがって、to blame for his airplane being three hours の語順になります。",
+    difficulty: "応用", school: "近畿大", added: "2026-12-15"  },
+
   { page: 39, no: "12-1", category: "動名詞（1）", type: "4choice",
     question: "We heard that you are going to help us. We are ( &nbsp; &nbsp; &nbsp; ) to your help.",
     choices: ["desiring", "expecting", "looking forward", "hoping"],
@@ -7849,6 +7881,30 @@ const quizDataset = [
     translation: "政府は貧富の差を縮める目的で、新しい税制を導入した。",
     explanation: "＜with a view to ～ing＞ の to は前置詞なので、後ろには動名詞を置きます。「the gap（差）を縮める」と能動の意味なので、narrowing（動名詞）が入ります。narrow（原形）、narrowed（過去形・過去分詞）は、前置詞 to の後ろに置けません。be narrowed は、to の後ろに原形を置く形で、動名詞になっていません。",
     difficulty: "応用", school: "慶應義塾大", added: "2026-12-14"  },
+
+  { page: 39, no: "17-e", category: "動名詞（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>They started the research ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) medicine.<br><small>彼らは新しい薬を開発する目的でその研究を始めた。</small>",
+    words: ["a", "a", "developing", "new", "to", "view", "with"],
+    answer: "with a view to developing a new", audioText: "They started the research with a view to developing a new medicine.",
+    translation: "彼らは新しい薬を開発する目的でその研究を始めた。",
+    explanation: "＜with a view to ～ing＞ は「～する目的で」という意味で、to は前置詞なので、後ろに動名詞（developing）を置きます。developing の目的語は a new medicine（新しい薬）です。したがって、with a view to developing a new の語順になります。",
+    difficulty: "応用", school: "西南学院大・改", added: "2026-12-15"  },
+
+  { page: 39, no: "17-f", category: "動名詞（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>He is saving money ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) company.<br><small>彼は自分の会社を設立するためにお金を貯めている。</small>",
+    words: ["a", "his", "own", "starting", "to", "view", "with"],
+    answer: "with a view to starting his own", audioText: "He is saving money with a view to starting his own company.",
+    translation: "彼は自分の会社を設立するためにお金を貯めている。",
+    explanation: "＜with a view to ～ing＞ は「～する目的で」という意味で、to の後ろに動名詞（starting）を置きます。starting の目的語は his own company（自分自身の会社）で、own は his の後ろ、名詞 company の前に置きます。したがって、with a view to starting his own の語順になります。",
+    difficulty: "応用", school: "関西大", added: "2026-12-15"  },
+
+  { page: 39, no: "17-g", category: "動名詞（1）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>I will go to ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) future.<br><small>私は近い将来、経済学を研究するためにオックスフォードへ行くつもりだ。</small>",
+    words: ["a", "economics", "in", "near", "Oxford", "studying", "the", "to", "view", "with"],
+    answer: "Oxford with a view to studying economics in the near", audioText: "I will go to Oxford with a view to studying economics in the near future.",
+    translation: "私は近い将来、経済学を研究するためにオックスフォードへ行くつもりだ。",
+    explanation: "＜with a view to ～ing＞ は「～する目的で」という意味で、to は前置詞なので、後ろに動名詞（studying）を置きます。I will go to の後ろに、行き先の Oxford を置き、その後ろに with a view to studying economics（経済学を研究する目的で）が続きます。in the near future は「近い将来」という意味です。",
+    difficulty: "応用", school: "青山学院大", added: "2026-12-15"  },
 
   { page: 41, no: 3, category: "動名詞（2）", type: "rewrite",
     question: "He is very fond ( &nbsp; &nbsp; &nbsp; ) geography.<br><small>彼は地理学が大好きだ。</small>",
@@ -9153,6 +9209,14 @@ const quizDataset = [
     difficulty: "標準", school: "青山学院大" },
 
   { page: 43, no: "15-d", category: "分詞（1）", type: "4choice",
+    question: "( &nbsp; &nbsp; &nbsp; ) all that he loves her, still she remains cold.",
+    choices: ["For", "But", "And", "Since"],
+    answer: "For", audioText: "For all that he loves her, still she remains cold.",
+    translation: "彼が彼女を愛しているにもかかわらず、彼女は冷たいままだ。",
+    explanation: "＜for all that ＋ S ＋ V＞ は、「～にもかかわらず」という譲歩を表します（＜for all ＋ 名詞＞ の仲間で、for all his wealth（彼の富にもかかわらず）と同じ意味です）。But、And、Since は、all that he loves her の前に置いて、譲歩の意味を表せません。",
+    difficulty: "標準", school: "愛知大", added: "2026-12-15"  },
+
+  { page: 43, no: "15-e", category: "分詞（1）", type: "4choice",
     question: "( &nbsp; &nbsp; &nbsp; ) his good education, Taro knew little about Japan, because he had left Japan when he was very young.",
     choices: ["In place of", "Instead of", "Along with", "With all"],
     answer: "With all", audioText: "With all his good education, Taro knew little about Japan, because he had left Japan when he was very young.", 
@@ -11988,7 +12052,15 @@ const quizDataset = [
     explanation: "talking about の後ろに目的語がないので、about の目的語になる what が入ります。what he was talking about は「彼が話していたこと」という意味の名詞節です。that の後ろは完全な文が続くので不適切です。why は理由を表すので、about の目的語が欠けたままになります。nothing は、didn’t とともに二重否定になってしまいます。",
     difficulty: "基礎", school: "上智大", added: "2026-10-27" },
 
-  {  page: 55, no: "2-6", category: "関係詞（2）", type: "sort",
+  { page: 55, no: "2-6", category: "関係詞（2）", type: "4choice",
+    question: "No student could understand ( &nbsp; &nbsp; &nbsp; ) the English sentence meant.",
+    choices: ["what", "that", "how", "why"],
+    answer: "what", audioText: "No student could understand what the English sentence meant.",
+    translation: "どの学生も、その英文が何を意味しているのか、理解できなかった。",
+    explanation: "meant（意味した）の後ろには目的語がないので、meant の目的語になり、understand の目的語となる名詞節をつくる what が入ります（what the English sentence meant = その英文が意味していること）。that は、後ろに完全な文が続くので誤りです。how と why は副詞で、meant の目的語を表せません。",
+    difficulty: "基礎", school: "九州国際大", added: "2026-12-15"  },
+
+  {  page: 55, no: "2-7", category: "関係詞（2）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>What ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) understanding.<br><small>先生の言ったことは私には理解できなかった。</small>",
       words: ["said", "beyond", "the teacher", "my", "was"],
       answer: "the teacher said was beyond my", audioText: "What the teacher said was beyond my understanding.",
@@ -11996,7 +12068,7 @@ const quizDataset = [
       explanation: "先行詞を含む関係代名詞 What が the teacher said（先生が言ったこと）という節をまとめ、文全体の主語（S）を作ります。＜be beyond one's understanding＞で「〜の理解を超えている」という意味の重要表現です。",
       difficulty: "標準", school: "拓殖大"   },
 
-  {  page: 55, no: "2-7", category: "関係詞（2）", type: "sort",
+  {  page: 55, no: "2-8", category: "関係詞（2）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) a sense.<br><small>彼女が言ったことは、ある意味では本当だ。</small>",
       words: ["in", "is", "she", "true", "what", "said"],
       answer: "what she said is true in", audioText: "What she said is true in a sense.",
@@ -12004,7 +12076,7 @@ const quizDataset = [
       explanation: "先行詞を含む関係代名詞 what が she said（彼女が言ったこと）という節をまとめ、文全体の主語（S）を作ります。＜in a sense＞で「ある意味では」という意味の重要表現です。",
       difficulty: "標準", school: "関西学院大"   },
 
-  {  page: 55, no: "2-8", category: "関係詞（2）", type: "sort",
+  {  page: 55, no: "2-9", category: "関係詞（2）", type: "sort",
       question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>She doesn't seem ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>彼女は自分のしたことを悪いと思っていないようです。</small>",
       words: ["she", "has", "for", "sorry", "done", "what"],
       answer: "sorry for what she has done", audioText: "She doesn't seem sorry for what she has done.",
@@ -12012,7 +12084,7 @@ const quizDataset = [
       explanation: "＜be sorry for 〜＞（〜をすまなく思う）の for の目的語を、関係代名詞 what が導く節（what she has done＝彼女がしたこと）で表します。has done は「（現在までに）したこと」という現在完了形です。",
       difficulty: "標準", school: "東京家政大"   },
 
-  { page: 55, no: "2-9", category: "関係詞（2）", type: "sort",
+  { page: 55, no: "2-10", category: "関係詞（2）", type: "sort",
     question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>There are several ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) on one’s mind.<br><small>人が心に思うことを他人に知らせるには、いくつかの方法があります。</small>",
     words: ["has", "inform", "of", "others", "one", "to", "ways", "what"],
     answer: "ways to inform others of what one has", audioText: "There are several ways to inform others of what one has on one’s mind.",
@@ -13540,6 +13612,14 @@ const quizDataset = [
     translation: "彼女の当惑はひどいもので、彼女は自分を抑えられなくなった。",
     explanation: "＜S ＋ be ＋ such that ～＞ は、「Sはとても（そのようなもの）なので～」という意味で、such が補語の位置にあり、that 以下が結果を表します。Her embarrassment was such that she lost control of herself. で、「彼女の当惑は、自分を抑えられなくなるほどのものだった」となります。as は such as ～（～のような）の形で使います。but と what は、such の後ろに置いて結果を表すことができません。",
     difficulty: "標準", school: "学習院大", added: "2026-12-12"  },
+
+  { page: 59, no: "1-8", category: "接続詞（2）", type: "sort",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Ann is such ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ) .<br><small>アンは大変優しい女性で、いつもお客さんを和ませるように気を配っています。</small>",
+    words: ["to make", "a gentle woman", "her guests comfortable", "that she always", "takes great care"],
+    answer: "a gentle woman that she always takes great care to make her guests comfortable", audioText: "Ann is such a gentle woman that she always takes great care to make her guests comfortable.",
+    translation: "アンは大変優しい女性で、いつもお客さんを和ませるように気を配っています。",
+    explanation: "＜such ＋ a ＋ 形容詞 ＋ 名詞 ＋ that ～＞ は、「とても…なので～」という意味です。such の後ろに a gentle woman を置き、that she always takes great care ～ で結果を表します。takes great care to make ～ は「～するように気を配る」で、＜make ＋ O ＋ C＞（O を C の状態にする）を使った to make her guests comfortable が続きます。したがって、a gentle woman that she always takes great care to make her guests comfortable の語順になります。",
+    difficulty: "標準", school: "桜美林大・改", added: "2026-12-15"  },
 
   {  page: 59, no: "1-a", category: "接続詞（2）", type: "4choice",
       question: "It's ( &nbsp; &nbsp; &nbsp; ) a long time since I started to teach at this school.",
