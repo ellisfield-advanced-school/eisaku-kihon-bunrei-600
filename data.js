@@ -508,7 +508,7 @@ const quizDataset = [
       choices: ["married", "married to", "married with", "married for"],
       answer: "married", audioText: "Jack married Betty in a little church around the corner.",
       translation: "ジャックは街の角にある小さな教会でベティと結婚した。",
-      explanation: "marry は「～と結婚する」という意味の他動詞で、前置詞を付けず、目的語 Betty を直接続けます。日本語の「～と」につられて with や to を入れないよう注意しましょう。married to や married with は誤りで、for も意味が合いません。※ 受動態の be married to ～（～と結婚している）では to を使うので、合わせて整理しておきましょう。",
+      explanation: "marry は「～と結婚する」という意味の他動詞で、前置詞を付けず、目的語 Betty を直接続けます。日本語の「～と」につられて with や to を入れないよう注意しましょう。married to や married with は誤りで、for も意味が合いません。※ 受動態の be married to ～（～と結婚している）では to を使うので、合わせて整理しておきましょう。※ marry ～ は get married to ～ に言い換えられます（Jack married Betty. ＝ Jack got married to Betty.）。",
       difficulty: "基礎", school: "駿河台大"   },
 
   {  page: 5, no: "16-4", category: "文型（2）", type: "4choice",
@@ -11933,14 +11933,6 @@ const quizDataset = [
     difficulty: "基礎", school: "立命館大", added: "2026-12-19"  },
 
   { page: 53, no: "12-d", category: "関係詞（1）", type: "4choice",
-    question: "Last summer we visited Kyoto, ( &nbsp; &nbsp; &nbsp; ) there are many famous old temples.",
-    choices: ["which", "that", "where", "what"],
-    answer: "where", audioText: "Last summer we visited Kyoto, where there are many famous old temples.",
-    translation: "昨年の夏、私たちは京都を訪れたが、そこには有名な古い寺がたくさんある。",
-    explanation: "空所の前の Kyoto（場所）を先行詞として、「そして、そこには有名な古い寺がたくさんある」と説明を加えるので、関係副詞 where の継続用法が入ります。場所を表す名詞（先行詞）のあとにコンマを置き、＜, where ～＞ で「そして、そこで～」という意味を表す関係副詞の継続用法です（＜, and there ～＞ と同じ意味です）。which は関係代名詞で、後ろに主語や目的語が欠けた文が続くので誤りです。that は、コンマのあとの継続用法で使えません。what は先行詞をとらないので誤りです。",
-    difficulty: "標準", school: "青山学院大", added: "2026-12-19"  },
-
-  { page: 53, no: "12-e", category: "関係詞（1）", type: "4choice",
     question: "He finally reached the top of the mountain, ( &nbsp; &nbsp; &nbsp; ) he could see the whole city below.",
     choices: ["which", "where", "why", "that"],
     answer: "where", audioText: "He finally reached the top of the mountain, where he could see the whole city below.",
@@ -11948,13 +11940,21 @@ const quizDataset = [
     explanation: "空所の前の the top of the mountain（場所）を先行詞として、「そして、そこで町全体を見渡すことができた」と説明を加えるので、関係副詞 where の継続用法が入ります。場所を表す名詞（先行詞）のあとにコンマを置き、＜, where ～＞ で「そして、そこで～」という意味を表す関係副詞の継続用法です（＜, and there ～＞ と同じ意味です）。which は関係代名詞で、後ろに主語や目的語が欠けた文が続くので誤りです。why は理由を表す関係副詞で、場所を先行詞にできません。that は、コンマのあとの継続用法で使えません。",
     difficulty: "標準", school: "明治大・改", added: "2026-12-19"  },
 
-  { page: 53, no: "12-f", category: "関係詞（1）", type: "4choice",
+  { page: 53, no: "12-e", category: "関係詞（1）", type: "4choice",
     question: "Yoko is leaving for Brazil next week, ( &nbsp; &nbsp; &nbsp; ) she will work as a volunteer helping people learn Japanese.",
     choices: ["that", "there", "which", "where"],
     answer: "where", audioText: "Yoko is leaving for Brazil next week, where she will work as a volunteer helping people learn Japanese.",
     translation: "ヨウコは来週ブラジルへ出発し、そこでボランティアとして、人々が日本語を学ぶのを手伝う予定だ。",
     explanation: "空所の前の Brazil（場所）を先行詞として、「そして、そこでボランティアとして働く」と説明を加えるので、関係副詞 where の継続用法が入ります。場所を表す名詞（先行詞）のあとにコンマを置き、＜, where ～＞ で「そして、そこで～」という意味を表す関係副詞の継続用法です（＜, and there ～＞ と同じ意味です）。that は、コンマのあとの継続用法で使えません。there は副詞で、接続詞の働きがなく、このままでは文をつなげません（and there なら成り立ちます）。which は関係代名詞で、後ろに主語や目的語が欠けた文が続くので誤りです。",
     difficulty: "標準", school: "桜美林大・改", added: "2026-12-19"  },
+
+  { page: 53, no: "12-f", category: "関係詞（1）", type: "4choice",
+    question: "Last summer we visited Kyoto, ( &nbsp; &nbsp; &nbsp; ) there are many famous old temples.",
+    choices: ["which", "that", "where", "what"],
+    answer: "where", audioText: "Last summer we visited Kyoto, where there are many famous old temples.",
+    translation: "昨年の夏、私たちは京都を訪れたが、そこには有名な古い寺がたくさんある。",
+    explanation: "空所の前の Kyoto（場所）を先行詞として、「そして、そこには有名な古い寺がたくさんある」と説明を加えるので、関係副詞 where の継続用法が入ります。場所を表す名詞（先行詞）のあとにコンマを置き、＜, where ～＞ で「そして、そこで～」という意味を表す関係副詞の継続用法です（＜, and there ～＞ と同じ意味です）。which は関係代名詞で、後ろに主語や目的語が欠けた文が続くので誤りです。that は、コンマのあとの継続用法で使えません。what は先行詞をとらないので誤りです。",
+    difficulty: "標準", school: "青山学院大", added: "2026-12-19"  },
 
   {  page: 53, no: "13-1", category: "関係詞（1）", type: "4choice",
       question: "This is the same coat ( &nbsp; &nbsp; &nbsp; ) I lost yesterday.",
@@ -19052,11 +19052,11 @@ const quizDataset = [
     difficulty: "基礎", school: "四天王寺国際仏教大"  },
 
   { page: 77, no: "1-2", category: "成句（1）", type: "4choice",
-    question: "<small class='instruction-note'>下線部とほぼ同じ意味を表すものを選びなさい。</small><br>The drink machine is <u>out of order</u>.",
+    question: "<small class='instruction-note'>下線部とほぼ同じ意味を表すものを選びなさい。</small><br>The drink machine <u>is out of order</u>.",
     choices: ["has sold all its drinks", "is not working at all", "works well and quickly", "is old and not fashionable"],
     answer: "is not working at all", audioText: "The drink machine is out of order.",
     translation: "その飲み物の自動販売機は故障している。",
-    explanation: "out of order は「故障して、調子が悪くて」という意味の熟語で、is not working（正常に動いていない）とほぼ同じ意味を表します。したがって、is not working at all が正解です。has sold all its drinks は「飲み物をすべて売った」、works well and quickly は「うまく速く動く」、is old and not fashionable は「古くて流行遅れだ」という意味で、いずれも out of order とは意味が違います。",
+    explanation: "out of order は「故障して、調子が悪くて」という意味の熟語で、下線部の is out of order（故障している）は、is not working（正常に動いていない）とほぼ同じ意味を表します。したがって、is not working at all が正解です。has sold all its drinks は「飲み物をすべて売った」、works well and quickly は「うまく速く動く」、is old and not fashionable は「古くて流行遅れだ」という意味で、いずれも out of order とは意味が違います。",
     difficulty: "基礎", school: "東海大"  },
 
   { page: 77, no: "1-a", category: "成句（1）", type: "4choice",
