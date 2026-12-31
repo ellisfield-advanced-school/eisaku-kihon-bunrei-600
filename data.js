@@ -5013,7 +5013,7 @@ const quizDataset = [
     difficulty: "標準", school: "流通経済大・改" },
 
   { page: 27, no: "15-j", category: "受動態（2）", type: "sort",
-    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Carrier pigeons ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>昔のエジプトやギリシャの水夫達は伝書鳩を利用していたと言われている。</small><br>※ carrier pigeon <small>伝書鳩</small>",
+    question: "<small class='instruction-note'>日本文に合うように、次の語句を並び替えなさい。</small><br>Carrier pigeons ( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; )( &nbsp; &nbsp; &nbsp; ).<br><small>昔のエジプトやギリシャの水夫達は伝書鳩を利用していたと言われている。</small><br>※ carrier pigeon <small style='display:inline;margin-top:0;'>伝書鳩</small>",
     words: ["to have", "by", "and Greek sailors", "are said", "early Egyptian", "been used"],
     answer: "are said to have been used by early Egyptian and Greek sailors", audioText: "Carrier pigeons are said to have been used by early Egyptian and Greek sailors.", translation: "昔のエジプトやギリシャの水夫達は伝書鳩を利用していたと言われている。",
     explanation: "Carrier pigeons に続けて、「～と言われている」の are said を置き、そのあとに不定詞を続けます。伝書鳩が「利用されていた」のは、「言われている」より前の出来事なので、完了不定詞の受け身 to have been used を使います。最後に、動作主を by early Egyptian and Greek sailors で表します。",
